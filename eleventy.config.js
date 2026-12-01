@@ -4,6 +4,7 @@ import site from "./src/_data/site.js";
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
+  eleventyConfig.addPassthroughCopy("src/*.txt");
   eleventyConfig.addWatchTarget("data/cities/");
 
   eleventyConfig.addFilter("displayDate", (value) => {

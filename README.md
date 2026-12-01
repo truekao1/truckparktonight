@@ -8,3 +8,4 @@ Static Eleventy directory of overnight truck parking around big metros, built fr
 - `npm ci && npm run check` validates data, builds to `dist/`, checks links, sitemap and JSON-LD.
 - Deploy: push to `main`; GitHub Actions publishes to Pages.
 - Affiliates: `AFFILIATES.md`
+- IndexNow: `npm run indexnow` after deploy (key in src/_data/indexnow.js, file src/<key>.txt).
