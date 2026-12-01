@@ -1,0 +1,10 @@
+<aside class="cta-box" aria-label="Booking options">
+  <h2>{{ site.ctaHeading }}</h2>
+  <p>{{ site.ctaText }}</p>
+  <ul>
+  {% for key, a in site.affiliates %}
+    <li><a href="{{ a.url if a.url else a.publicUrl }}" rel="{{ 'sponsored noopener' if a.url else 'noopener' }}">{{ a.name }}</a> — {{ a.blurb }}{% if not a.url %} <span class="small muted">(public link, not an affiliate link)</span>{% endif %}</li>
+  {% endfor %}
+  </ul>
+  <p class="small muted">{{ site.disclosure }} <a href="/affiliate-disclosure/">Details</a>.</p>
+</aside>

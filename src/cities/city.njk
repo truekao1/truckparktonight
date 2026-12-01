@@ -1,0 +1,67 @@
+---
+layout: base.njk
+pagination:
+  data: cities
+  size: 1
+  alias: city
+permalink: "/{{ city.state | lower }}/{{ city.citySlug }}/"
+eleventyComputed:
+  title: "{{ site.listingNoun }} in {{ city.city }}, {{ city.state }} · {{ site.name }}"
+  description: "{{ city.metaDescription }}"
+  ogType: "article"
+  breadcrumbs:
+    - name: Home
+      url: /
+    - name: "{{ city.city }}, {{ city.state }}"
+      url: "/{{ city.state | lower }}/{{ city.citySlug }}/"
+---
+<article class="city-page">
+  <header class="page-hero wrap">
+    {% include "partials/breadcrumbs.njk" %}
+    <p class="eyebrow">{{ city.stateName }}</p>
+    <h1>{{ site.listingNoun }} in {{ city.city }}, {{ city.state }}</h1>
+    <p class="lede">{{ city.intro }}</p>
+    <p class="meta">{{ city.listings | length }} verified listings · Last updated {{ city.lastUpdated | displayDate }}</p>
+  </header>
+
+  <section class="wrap" aria-labelledby="listings-heading">
+    <h2 id="listings-heading">Listings</h2>
+    <p class="muted">{{ site.listingCaveat }}</p>
+    <div class="cards">
+      {% for l in city.listings %}
+      <div class="card" id="{{ l.name | slugifyId }}">
+        <h3>{% if l.website %}<a href="{{ l.website }}" rel="noopener">{{ l.name }}</a>{% else %}{{ l.name }}{% endif %}</h3>
+        <dl>
+          {% if l.address %}<dt>Address</dt><dd>{{ l.address.street }}, {{ l.address.locality }}, {{ l.address.region }} {{ l.address.postalCode }}</dd>{% endif %}
+          {% if l.locationNote %}<dt>Where</dt><dd>{{ l.locationNote }}</dd>{% endif %}
+          {% if l.phone %}<dt>Phone</dt><dd>{{ l.phone }}</dd>{% endif %}
+          <dt>Hours</dt><dd>{{ l.hours or "Not published on the source page — call first" }}</dd>
+          {% for f in l.facts %}<dt>{{ f.label }}</dt><dd>{{ f.value }}</dd>{% endfor %}
+        </dl>
+        {% if l.notes %}<p class="small">{{ l.notes }}</p>{% endif %}
+        <p class="small muted">Source{% if l.sources.length > 1 %}s{% endif %}: {% for s in l.sources %}<a href="{{ s.url }}" rel="noopener">{{ s.label }}</a>{% if not loop.last %}; {% endif %}{% endfor %} · checked {{ l.lastChecked | displayDate }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  {% if city.tips %}
+  <section class="wrap prose" aria-labelledby="tips-heading">
+    <h2 id="tips-heading">{{ city.city }} notes</h2>
+    <ul>{% for t in city.tips %}<li>{{ t }}</li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+
+  <section class="wrap">{% include "partials/affiliate.njk" %}</section>
+
+  {% if city.faqs %}
+  <section class="wrap prose" aria-labelledby="faq-heading">
+    <h2 id="faq-heading">Questions</h2>
+    {% for f in city.faqs %}<h3>{{ f.q }}</h3><p>{{ f.a }}</p>{% endfor %}
+  </section>
+  {% endif %}
+
+  <section class="wrap prose">
+    <p class="small muted">Something wrong or out of date? Email <a href="mailto:{{ site.email }}">{{ site.email }}</a> with the listing name and a link to the corrected public source. See also: <a href="{{ site.guide.url }}">{{ site.guide.title }}</a>.</p>
+  </section>
+</article>

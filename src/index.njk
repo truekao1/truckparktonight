@@ -1,0 +1,36 @@
+---
+layout: base.njk
+permalink: /
+eleventyComputed:
+  title: "{{ site.name }} · {{ site.tagline }}"
+  description: "{{ site.description }}"
+  pageJsonLd:
+    "@context": "https://schema.org"
+    "@type": "WebSite"
+    name: "{{ site.name }}"
+    url: "{{ site.url }}/"
+    description: "{{ site.description }}"
+---
+<section class="page-hero wrap">
+  <p class="eyebrow">{{ site.eyebrow }}</p>
+  <h1>{{ site.homeHeading }}</h1>
+  <p class="lede">{{ site.description }}</p>
+</section>
+
+<section class="wrap" aria-labelledby="cities-heading">
+  <h2 id="cities-heading">City pages</h2>
+  <ul class="city-list">
+    {% for c in cities %}
+    <li><a href="{{ c | cityPath }}"><strong>{{ c.city }}, {{ c.state }}</strong><br><span class="small muted">{{ c.listings | length }} verified listings · updated {{ c.lastUpdated | displayDate }}</span></a></li>
+    {% endfor %}
+  </ul>
+  <p class="muted small">New cities are added as listings are verified from public sources. Every listing links to the page we copied it from.</p>
+</section>
+
+<section class="wrap prose" aria-labelledby="how-heading">
+  <h2 id="how-heading">How this directory works</h2>
+  {% for p in site.homeHow %}<p>{{ p }}</p>{% endfor %}
+  <p>Read the guide: <a href="{{ site.guide.url }}">{{ site.guide.title }}</a>.</p>
+</section>
+
+<section class="wrap">{% include "partials/affiliate.njk" %}</section>

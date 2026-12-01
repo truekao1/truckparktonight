@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <link rel="canonical" href="{{ page.url | absoluteUrl(site.url) }}">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="{{ ogType or 'website' }}">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:url" content="{{ page.url | absoluteUrl(site.url) }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="/assets/styles.css">
+  {% if breadcrumbs %}<script type="application/ld+json">{{ breadcrumbs | breadcrumbJsonLd | jsonLd | safe }}</script>{% endif %}
+  {% if city %}<script type="application/ld+json">{{ city | cityJsonLd | jsonLd | safe }}</script>{% endif %}
+  {% if city and city.faqs %}<script type="application/ld+json">{{ city.faqs | faqJsonLd | jsonLd | safe }}</script>{% endif %}
+  {% if pageJsonLd %}<script type="application/ld+json">{{ pageJsonLd | jsonLd | safe }}</script>{% endif %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% include "partials/header.njk" %}
+  <main id="main">
+    {{ content | safe }}
+  </main>
+  {% include "partials/footer.njk" %}
+</body>
+</html>

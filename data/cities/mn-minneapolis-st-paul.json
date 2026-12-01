@@ -1,0 +1,90 @@
+{
+  "city": "Minneapolis–St. Paul",
+  "state": "MN",
+  "stateName": "Minnesota",
+  "citySlug": "minneapolis-st-paul",
+  "lastUpdated": "2026-12-01",
+  "metaDescription": "Overnight truck parking around Minneapolis–St. Paul: truck stops on I-94, I-35 and US-52 with space counts and reservable parking, copied from operator pages and dated.",
+  "intro": "MnDOT's November 2026 truck parking study found Minnesota about 1,600 truck spaces short, roughly 700 of them in the Twin Cities. Inside the metro there are few big lots, so most drivers stage on I-94 to the northwest, I-35 to the north or south, or US-52 to the southeast.",
+  "listings": [
+    {
+      "name": "TA Rogers #0525",
+      "website": "https://www.ta-petro.com/location/mn/ta-rogers/",
+      "address": { "street": "13400 Rogers Drive", "locality": "Rogers", "region": "MN", "postalCode": "55374" },
+      "phone": "763-428-2277",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        { "label": "Highway", "value": "I-94 & Hwy 101, Exit 207 (northwest metro)" },
+        { "label": "Truck spaces", "value": "80" },
+        { "label": "Reservable", "value": "Reserve-It! truck parking link on the location page" }
+      ],
+      "sources": [{ "label": "TA Rogers location page", "url": "https://www.ta-petro.com/location/mn/ta-rogers/" }],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Pilot Travel Center #581 (Inver Grove Heights)",
+      "website": "https://pilotcompany.com/locations/us/mn/inver-grove-heights/11650-courthouse-blvd",
+      "address": { "street": "11650 Courthouse Blvd", "locality": "Inver Grove Heights", "region": "MN", "postalCode": "55077" },
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        { "label": "Highway", "value": "US-52 & 117th St (south-east metro)" },
+        { "label": "Truck spaces", "value": "18 general spaces plus 22 Prime Parking (reservable) spaces" },
+        { "label": "Reserved rate", "value": "Prime Parking semi $20.00, bobtail $7.00, as listed on December 1, 2026" }
+      ],
+      "notes": "A small lot for a metro location. Reserve ahead if you plan to arrive after the afternoon rush.",
+      "sources": [{ "label": "Pilot #581 location page", "url": "https://pilotcompany.com/locations/us/mn/inver-grove-heights/11650-courthouse-blvd" }],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Love's Travel Stop #832 (Columbus)",
+      "website": "https://www.loves.com/locations/mn/columbus/loves-travel-stop-columbus-832",
+      "address": { "street": "15402 Hornsby Street NE", "locality": "Columbus", "region": "MN", "postalCode": "55025" },
+      "phone": "(651) 846-1007",
+      "hours": "Store open 24 hours; truck care open 24 hours (per location page)",
+      "facts": [
+        { "label": "Highway", "value": "I-35, Exit 129 (north of the metro)" },
+        { "label": "Truck spaces", "value": "87" },
+        { "label": "Showers", "value": "10" }
+      ],
+      "sources": [{ "label": "Love's #832 location page", "url": "https://www.loves.com/locations/mn/columbus/loves-travel-stop-columbus-832" }],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Flying J Travel Center #576 (Northfield)",
+      "website": "https://pilotcompany.com/locations/us/mn/northfield/8051-bagley-ave",
+      "address": { "street": "8051 Bagley Ave", "locality": "Northfield", "region": "MN", "postalCode": "55057" },
+      "phone": "(507) 645-6082",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        { "label": "Highway", "value": "I-35, Exit 69 (about 40 miles south of downtown Minneapolis)" },
+        { "label": "Truck spaces", "value": "61 general spaces plus 19 Prime Parking (reservable) spaces" },
+        { "label": "Reserved rate", "value": "Prime Parking semi $18.00, as listed on December 1, 2026" }
+      ],
+      "sources": [{ "label": "Flying J #576 location page", "url": "https://pilotcompany.com/locations/us/mn/northfield/8051-bagley-ave" }],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Petro Clearwater #0389",
+      "website": "https://www.ta-petro.com/location/mn/petro-clearwater/",
+      "address": { "street": "950 State Highway 24", "locality": "Clearwater", "region": "MN", "postalCode": "55320" },
+      "phone": "320-558-2261",
+      "facts": [
+        { "label": "Highway", "value": "I-94 & Hwy 24 (northwest, past St. Cloud direction)" },
+        { "label": "Truck spaces", "value": "200" },
+        { "label": "Reservable", "value": "Reserve-It! truck parking link on the location page" }
+      ],
+      "notes": "The largest lot on this page. A fallback if the I-94 stops closer to the metro are full.",
+      "sources": [{ "label": "Petro Clearwater location page", "url": "https://www.ta-petro.com/location/mn/petro-clearwater/" }],
+      "lastChecked": "2026-12-01"
+    }
+  ],
+  "tips": [
+    "Inside I-494/I-694 there are very few big truck lots. Plan to stage outside the ring, on the interstate you will leave on in the morning.",
+    "Reserved spaces at Pilot Flying J (Prime Parking) are priced per night on the location page and can sell out; book before you start the last leg.",
+    "MnDOT's study (November 2026) recommends new regional truck-parking facilities; until they exist, private reservable lots are the main way to add capacity."
+  ],
+  "faqs": [
+    { "q": "Where can I park a semi overnight near Minneapolis?", "a": "The listed truck stops on I-94 (Rogers, Clearwater), I-35 (Columbus, Northfield) and US-52 (Inver Grove Heights) publish their truck space counts. Lots close to the metro fill early, so reserve a space or plan a fallback farther out." },
+    { "q": "Can I reserve truck parking in the Twin Cities?", "a": "Yes, at some locations. Pilot #581 and Flying J #576 list Prime Parking reservable spaces, and TA/Petro locations link to Reserve-It!. Private lots can also be booked through networks such as Truck Parking Club." }
+  ]
+}

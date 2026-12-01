@@ -1,0 +1,14 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ "/" | absoluteUrl(site.url) }}</loc><lastmod>{{ site.updated }}</lastmod></url>
+  <url><loc>{{ site.guide.url | absoluteUrl(site.url) }}</loc><lastmod>{{ site.updated }}</lastmod></url>
+  {% for c in cities %}<url><loc>{{ c | cityPath | absoluteUrl(site.url) }}</loc><lastmod>{{ c.lastUpdated }}</lastmod></url>
+  {% endfor %}<url><loc>{{ "/about/" | absoluteUrl(site.url) }}</loc></url>
+  <url><loc>{{ "/affiliate-disclosure/" | absoluteUrl(site.url) }}</loc></url>
+  <url><loc>{{ "/privacy/" | absoluteUrl(site.url) }}</loc></url>
+  <url><loc>{{ "/list-your-business/" | absoluteUrl(site.url) }}</loc></url>
+</urlset>

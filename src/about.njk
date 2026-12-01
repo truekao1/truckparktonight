@@ -1,0 +1,25 @@
+---
+layout: base.njk
+permalink: /about/
+eleventyComputed:
+  title: "About · {{ site.name }}"
+  description: "How {{ site.name }} collects and checks its listings."
+  breadcrumbs:
+    - name: Home
+      url: /
+    - name: About
+      url: /about/
+---
+<section class="page-hero wrap prose">
+  {% include "partials/breadcrumbs.njk" %}
+  <h1>About {{ site.name }}</h1>
+  {% for p in site.about %}<p>{{ p }}</p>{% endfor %}
+  <h2>Our rules</h2>
+  <ul>
+    <li>Every listing comes from a public page (the operator's own site or an official airport, station, or agency page), and each card links to it.</li>
+    <li>Each listing shows the date we last checked it. We never invent hours, prices, or capacity.</li>
+    <li>Live prices and availability change by the hour; if a number appears, it is labeled as listed on a date.</li>
+    <li>Affiliate links are marked. Listings are not paid placements.</li>
+  </ul>
+  <p>Contact: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+</section>

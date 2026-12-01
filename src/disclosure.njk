@@ -1,0 +1,14 @@
+---
+layout: base.njk
+permalink: /affiliate-disclosure/
+eleventyComputed:
+  title: "Affiliate disclosure · {{ site.name }}"
+  description: "How {{ site.name }} may earn money, and which links are affiliate links."
+---
+<section class="page-hero wrap prose">
+  <h1>Affiliate disclosure</h1>
+  <p>{{ site.disclosure }}</p>
+  <p>Programs we have applied to or may apply to:</p>
+  <ul>{% for key, a in site.affiliates %}<li>{{ a.name }} — {% if a.url %}tracked affiliate link active{% else %}not an affiliate link yet; the button goes to the public website{% endif %}.</li>{% endfor %}</ul>
+  <p>Listings on city pages are ordinary public links and are never paid placements. Questions: <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+</section>

@@ -1,0 +1,56 @@
+---
+layout: base.njk
+permalink: /guides/where-to-park-a-semi-overnight-near-a-big-city/
+eleventyComputed:
+  title: "Where to park a semi overnight near a big city · {{ site.name }}"
+  description: "A practical plan for finding legal overnight truck parking near metro areas: when lots fill, how reserved spaces work, and what to check before you commit."
+  ogType: "article"
+  pageJsonLd:
+    "@context": "https://schema.org"
+    "@type": "Article"
+    headline: "Where to park a semi overnight near a big city"
+    datePublished: "2026-12-01"
+    dateModified: "2026-12-01"
+    author:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+    publisher:
+      "@type": "Organization"
+      name: "{{ site.name }}"
+  breadcrumbs:
+    - name: Home
+      url: /
+    - name: Overnight parking guide
+      url: /guides/where-to-park-a-semi-overnight-near-a-big-city/
+---
+<article class="page-hero wrap prose">
+  {% include "partials/breadcrumbs.njk" %}
+  <h1>Where to park a semi overnight near a big city</h1>
+  <p class="lede">The parking problem is worst exactly where freight goes: the ring of warehouses around a metro. Here is a plan that does not depend on luck.</p>
+
+  <h2>Why metro lots fill early</h2>
+  <p>Truck stops near big cities serve drivers who deliver or pick up in the morning, so they fill in the late afternoon and stay full overnight. Minnesota's statewide truck parking study (<a href="https://content.govdelivery.com/accounts/MNDOT/bulletins/433f170" rel="noopener">MnDOT, November 2026</a>) put the state's shortfall at about 1,600 spaces, with roughly 700 of that in the Twin Cities area. Drivers on forums and X describe the same pattern almost everywhere: be parked by mid-to-late afternoon, or plan to drive out of the metro to find a space.</p>
+
+  <h2>Plan the stop before you pick up the load</h2>
+  <ul>
+    <li><strong>Pick two stops, not one.</strong> Use a city page to choose a primary stop and a fallback on a different interstate or farther out of the metro, where lots are larger.</li>
+    <li><strong>Check the space count.</strong> A stop with 400 spaces (for example, the Petro on I-285 in Atlanta) gives better odds than one with 40.</li>
+    <li><strong>Know the reservable share.</strong> Pilot Flying J's Prime Parking and TA/Petro's Reserve-It! let you pay to hold a space at some locations. The operator's location page shows whether it is offered there.</li>
+    <li><strong>Look at private lots.</strong> Networks such as Truck Parking Club list secured private lots you can book by the night. They are often in industrial areas close to customers.</li>
+  </ul>
+
+  <h2>What to check on the location page</h2>
+  <ul>
+    <li>Total truck spaces and whether some are paid or reserved.</li>
+    <li>Whether the store is open 24 hours (showers and food matter on a 10-hour break).</li>
+    <li>The exact exit and which side of the highway, so you are not hunting at night.</li>
+  </ul>
+
+  <h2>What not to do</h2>
+  <p>Ramps, shoulders, and closed shopping centers are where tickets, break-ins, and crashes happen. If the plan fails, it is usually safer and cheaper to pay for a reserved space or drive to the next stop outside the metro than to park somewhere illegal.</p>
+
+  <h2>City pages</h2>
+  <ul>{% for c in cities %}<li><a href="{{ c | cityPath }}">{{ c.city }}, {{ c.state }}</a></li>{% endfor %}</ul>
+
+  {% include "partials/affiliate.njk" %}
+</article>

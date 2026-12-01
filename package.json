@@ -1,0 +1,15 @@
+{
+  "name": "truckparktonight",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TruckParkTonight: overnight truck parking near big metros, from official truck-stop pages.",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2"
+  }
+}
