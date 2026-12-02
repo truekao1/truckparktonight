@@ -1,0 +1,317 @@
+{
+  "city": "Chicago",
+  "state": "IL",
+  "stateName": "Illinois",
+  "citySlug": "chicago",
+  "lastUpdated": "2026-12-01",
+  "metaDescription": "Overnight truck parking around Chicago: TA and Petro truck stops on I-80/I-94, I-55, I-57, I-90 and I-94 with space counts and reservable parking, copied from operator pages and dated.",
+  "intro": "Chicago is one of the country's biggest freight hubs, and there is almost no big truck-stop parking inside the city. The large lots sit on the edges: the Borman Expressway (I-80/I-94) in north-west Indiana, I-55 and I-80 around Joliet, I-57 in the south suburbs, and I-90 and I-94 toward Wisconsin.",
+  "listings": [
+    {
+      "name": "Petro Gary #0369",
+      "website": "https://www.ta-petro.com/location/in/petro-gary/",
+      "address": {
+        "street": "3001 Grant Street",
+        "locality": "Gary",
+        "region": "IN",
+        "postalCode": "46408"
+      },
+      "phone": "219-884-1133",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-80/I-94 (Borman Expwy), Exit 9 at Grant St"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "405"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "notes": "The largest lot we found within about 30 miles of the Loop.",
+      "sources": [
+        {
+          "label": "Petro Gary location page",
+          "url": "https://www.ta-petro.com/location/in/petro-gary/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "TA Gary #0010",
+      "website": "https://www.ta-petro.com/location/in/ta-gary/",
+      "address": {
+        "street": "2510 Burr St.",
+        "locality": "Gary",
+        "region": "IN",
+        "postalCode": "46406"
+      },
+      "phone": "219-845-3721",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-80/I-94, Exit 6 at Burr St"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "318"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "notes": "Three exits west of Petro Gary on the same corridor.",
+      "sources": [
+        {
+          "label": "TA Gary location page",
+          "url": "https://www.ta-petro.com/location/in/ta-gary/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "TA Lake Station #0543",
+      "website": "https://www.ta-petro.com/location/in/ta-lake-station/",
+      "address": {
+        "street": "1201 Ripley Street",
+        "locality": "Lake Station",
+        "region": "IN",
+        "postalCode": "46405"
+      },
+      "phone": "219-962-6552",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-80/I-94, Exit 15B"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "252"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TA Lake Station location page",
+          "url": "https://www.ta-petro.com/location/in/ta-lake-station/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "TA Porter #0220",
+      "website": "https://www.ta-petro.com/location/in/ta-porter/",
+      "address": {
+        "street": "1600 West US Hwy 20",
+        "locality": "Porter",
+        "region": "IN",
+        "postalCode": "46304"
+      },
+      "phone": "219-926-8566",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-94, Exit 22B"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "212"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TA Porter location page",
+          "url": "https://www.ta-petro.com/location/in/ta-porter/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Petro Monee #0367",
+      "website": "https://www.ta-petro.com/location/il/petro-monee/",
+      "address": {
+        "street": "5915 Monee Road",
+        "locality": "Monee",
+        "region": "IL",
+        "postalCode": "60449"
+      },
+      "phone": "708-534-0400",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-57, Exit 335 (south suburbs)"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "90"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Petro Monee location page",
+          "url": "https://www.ta-petro.com/location/il/petro-monee/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "Petro Wilmington #0402",
+      "website": "https://www.ta-petro.com/location/il/petro-wilmington/",
+      "address": {
+        "street": "24225 W. Lorenzo Road",
+        "locality": "Wilmington",
+        "region": "IL",
+        "postalCode": "60481"
+      },
+      "phone": "779-232-7975",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-55, Exit 240 (south-west, past Joliet)"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "229"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Petro Wilmington location page",
+          "url": "https://www.ta-petro.com/location/il/petro-wilmington/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "TA Morris #0236",
+      "website": "https://www.ta-petro.com/location/il/ta-morris/",
+      "address": {
+        "street": "21 Romines Drive",
+        "locality": "Morris",
+        "region": "IL",
+        "postalCode": "60450"
+      },
+      "phone": "815-942-5690",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-80 & Route 47, Exit 112B (west of Joliet)"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "292"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TA Morris location page",
+          "url": "https://www.ta-petro.com/location/il/ta-morris/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "TA Elgin #0044",
+      "website": "https://www.ta-petro.com/location/il/ta-elgin/",
+      "address": {
+        "street": "19 N. 430 US Hwy 20",
+        "locality": "Hampshire",
+        "region": "IL",
+        "postalCode": "60140"
+      },
+      "phone": "847-683-4550",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-90, Exit 42 (north-west)"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "92"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TA Elgin location page",
+          "url": "https://www.ta-petro.com/location/il/ta-elgin/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "name": "TA Chicago North #0030",
+      "website": "https://www.ta-petro.com/location/il/ta-chicago-north/",
+      "address": {
+        "street": "16650 W. Russell Road",
+        "locality": "Zion",
+        "region": "IL",
+        "postalCode": "60099"
+      },
+      "phone": "847-395-5580",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-94 at Russell Rd, Illinois/Wisconsin line"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "215"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TA Chicago North location page",
+          "url": "https://www.ta-petro.com/location/il/ta-chicago-north/"
+        }
+      ],
+      "lastChecked": "2026-12-01"
+    }
+  ],
+  "tips": [
+    "For loads into the city from the east or south, the Borman corridor in Indiana (Gary, Lake Station, Porter) has four large TA/Petro lots within about 20 miles of each other.",
+    "Coming from the south-west on I-55 or west on I-80, Wilmington (229 spaces) and Morris (292 spaces) are the big options before Joliet traffic.",
+    "The two Thorntons-branded TA locations in Cicero and Romeoville on I-55 did not list a truck-space count on their pages when we checked (December 1, 2026), so they are not listed here."
+  ],
+  "faqs": [
+    {
+      "q": "Where can I park a semi overnight near Chicago?",
+      "a": "The largest lots are on I-80/I-94 in Indiana: Petro Gary (Exit 9) lists 405 truck spaces and TA Gary (Exit 6) lists 318. In Illinois, TA Morris on I-80 lists 292 and Petro Wilmington on I-55 lists 229 (checked December 1, 2026)."
+    },
+    {
+      "q": "Can I reserve truck parking near Chicago?",
+      "a": "Yes. Every TA and Petro location listed here links to Reserve-It! reservable truck parking on its location page. Private lots can also be booked through networks such as Truck Parking Club."
+    }
+  ]
+}
