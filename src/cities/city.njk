@@ -9,11 +9,6 @@ eleventyComputed:
   title: "{{ site.listingNoun }} in {{ city.city }}, {{ city.state }} · {{ site.name }}"
   description: "{{ city.metaDescription }}"
   ogType: "article"
-  breadcrumbs:
-    - name: Home
-      url: /
-    - name: "{{ city.city }}, {{ city.state }}"
-      url: "/{{ city.state | lower }}/{{ city.citySlug }}/"
 ---
 <article class="city-page">
   <header class="page-hero wrap">
