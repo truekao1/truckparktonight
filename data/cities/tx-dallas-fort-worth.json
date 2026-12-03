@@ -1,0 +1,658 @@
+{
+  "city": "Dallas–Fort Worth",
+  "state": "TX",
+  "stateName": "Texas",
+  "citySlug": "dallas-fort-worth",
+  "lastUpdated": "2026-12-02",
+  "metaDescription": "Overnight truck parking around Dallas–Fort Worth: TA, Petro, Pilot and Love's truck stops on I-20, I-35, I-45, I-30 and US-287 with space counts, reservable parking and listed Prime Parking rates, copied from operator pages and dated.",
+  "intro": "Dallas–Fort Worth is one of the busiest freight markets in the country, and most of the big truck-stop lots sit on the edges of the metro rather than in the middle. The densest cluster is on I-20 in south Dallas (Exits 470–472) and on I-45 in Hutchins; Fort Worth's main options are at Alliance on I-35W and out west on I-20 in Weatherford, with more large lots at Denton, Rockwall and Terrell.",
+  "listings": [
+    {
+      "name": "TA Dallas South #0150",
+      "website": "https://www.ta-petro.com/location/tx/ta-dallas-south/",
+      "address": {
+        "street": "7751 Bonnie View Rd",
+        "locality": "Dallas",
+        "region": "TX",
+        "postalCode": "75241"
+      },
+      "phone": "469-941-3150",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-20 & I-635, Exit 472"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "136"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "notes": "One of three big stops at the I-20 Exits 470–472 cluster in south Dallas.",
+      "sources": [
+        {
+          "label": "TA Dallas South location page",
+          "url": "https://www.ta-petro.com/location/tx/ta-dallas-south/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Pilot Travel Center #726 (Bonnie View Rd)",
+      "website": "https://pilotcompany.com/locations/us/tx/dallas/7425-bonnie-view-rd",
+      "address": {
+        "street": "7425 Bonnie View Rd",
+        "locality": "Dallas",
+        "region": "TX",
+        "postalCode": "75241"
+      },
+      "phone": "(972) 225-3566",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-20, Exit 472"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "144 (amenities list); the page also shows 84 Prime Parking reservable spaces"
+        },
+        {
+          "label": "Reserved rate",
+          "value": "Prime Parking semi $25.00, bobtail $7.00, as listed on December 2, 2026"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pilot Travel Center #726 location page",
+          "url": "https://pilotcompany.com/locations/us/tx/dallas/7425-bonnie-view-rd"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Pilot Travel Center #433 (S Lancaster Rd)",
+      "website": "https://pilotcompany.com/locations/us/tx/dallas/8787-s-lancaster-rd",
+      "address": {
+        "street": "8787 S Lancaster Rd",
+        "locality": "Dallas",
+        "region": "TX",
+        "postalCode": "75241"
+      },
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-20, Exit 470"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "146 (amenities list); the page also shows 86 Prime Parking reservable spaces"
+        },
+        {
+          "label": "Reserved rate",
+          "value": "Prime Parking semi $20.00, as listed on December 2, 2026"
+        }
+      ],
+      "notes": "The location page said store enhancements were underway and some amenities were temporarily unavailable when we checked.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #433 location page",
+          "url": "https://pilotcompany.com/locations/us/tx/dallas/8787-s-lancaster-rd"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Love's Travel Stop #331 (Hutchins)",
+      "website": "https://www.loves.com/locations/tx/hutchins/loves-travel-stop-hutchins-331",
+      "address": {
+        "street": "2500 S. I-45",
+        "locality": "Hutchins",
+        "region": "TX",
+        "postalCode": "75141"
+      },
+      "phone": "(972) 225-3560",
+      "hours": "Store open 24 hours; truck care 6 a.m.–11 p.m. (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-45, Exit 272 at Fulghum Rd"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "110"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "South-east of downtown on I-45, a few miles from the south Dallas I-20 cluster.",
+      "sources": [
+        {
+          "label": "Love's #331 location page",
+          "url": "https://www.loves.com/locations/tx/hutchins/loves-travel-stop-hutchins-331"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Love's Travel Stop #294 (Dallas)",
+      "website": "https://www.loves.com/locations/tx/dallas/loves-travel-stop-dallas-294",
+      "address": {
+        "street": "8800 S. Polk Street",
+        "locality": "Dallas",
+        "region": "TX",
+        "postalCode": "75232"
+      },
+      "phone": "(972) 224-5970",
+      "hours": "Store open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-20, Exit 466"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "27"
+        },
+        {
+          "label": "Showers",
+          "value": "3"
+        }
+      ],
+      "notes": "Small lot; closest Love's to central Dallas.",
+      "sources": [
+        {
+          "label": "Love's #294 location page",
+          "url": "https://www.loves.com/locations/tx/dallas/loves-travel-stop-dallas-294"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Pilot Travel Center #434 (Alliance)",
+      "website": "https://pilotcompany.com/locations/us/tx/fort-worth/2400-alliance-gateway-fwy",
+      "address": {
+        "street": "2400 Alliance Gateway Fwy",
+        "locality": "Fort Worth",
+        "region": "TX",
+        "postalCode": "76177"
+      },
+      "phone": "(817) 337-5337",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35W, Exit 65 (Alliance Gateway / SH-170)"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "181 (amenities list); the page also shows 136 Prime Parking reservable spaces"
+        },
+        {
+          "label": "Reserved rate",
+          "value": "Prime Parking semi $20.00, bobtail $7.00, as listed on December 2, 2026"
+        }
+      ],
+      "notes": "At Alliance, north of Fort Worth; the largest count we found on a Pilot page in the metro.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #434 location page",
+          "url": "https://pilotcompany.com/locations/us/tx/fort-worth/2400-alliance-gateway-fwy"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Love's Travel Stop #281 (Fort Worth)",
+      "website": "https://www.loves.com/locations/tx/fort-worth/loves-travel-stop-fort-worth-281",
+      "address": {
+        "street": "200 Garden Acres Dr.",
+        "locality": "Fort Worth",
+        "region": "TX",
+        "postalCode": "76140"
+      },
+      "phone": "(817) 293-5118",
+      "hours": "Store open 24 hours; truck care 6 a.m.–11 p.m. (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35W, Exit 40 (south Fort Worth)"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "88"
+        },
+        {
+          "label": "Showers",
+          "value": "5"
+        }
+      ],
+      "notes": "The location page notes limited services.",
+      "sources": [
+        {
+          "label": "Love's #281 location page",
+          "url": "https://www.loves.com/locations/tx/fort-worth/loves-travel-stop-fort-worth-281"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Pilot Dealer #1319 (Alvarado)",
+      "website": "https://pilotcompany.com/locations/us/tx/alvarado/3313-s-burleson-blvd",
+      "address": {
+        "street": "3313 S Burleson Blvd",
+        "locality": "Alvarado",
+        "region": "TX",
+        "postalCode": "76009"
+      },
+      "phone": "(817) 783-3917",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35, Exit 30 (south of Fort Worth)"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "58 (amenities list); the page also shows 15 Prime Parking reservable spaces"
+        },
+        {
+          "label": "Reserved rate",
+          "value": "Prime Parking semi $15.00, as listed on December 2, 2026"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pilot Dealer #1319 location page",
+          "url": "https://pilotcompany.com/locations/us/tx/alvarado/3313-s-burleson-blvd"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Petro Weatherford #0302",
+      "website": "https://www.ta-petro.com/location/tx/petro-weatherford/",
+      "address": {
+        "street": "2001 Santa Fe Dr",
+        "locality": "Weatherford",
+        "region": "TX",
+        "postalCode": "76086"
+      },
+      "phone": "817-599-9411",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-20, Exit 409 at Clear Lake Road"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "275"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "notes": "The big west-side option, about 30 miles west of downtown Fort Worth.",
+      "sources": [
+        {
+          "label": "Petro Weatherford location page",
+          "url": "https://www.ta-petro.com/location/tx/petro-weatherford/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Pilot Travel Center #206 (Weatherford)",
+      "website": "https://pilotcompany.com/locations/us/tx/weatherford/1201-w-i-20",
+      "address": {
+        "street": "1201 W I-20",
+        "locality": "Weatherford",
+        "region": "TX",
+        "postalCode": "76087"
+      },
+      "phone": "(817) 341-4600",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-20, Exit 406"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "110 (amenities list); the page also shows 28 Prime Parking reservable spaces"
+        },
+        {
+          "label": "Reserved rate",
+          "value": "Prime Parking semi $18.00, as listed on December 2, 2026"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pilot Travel Center #206 location page",
+          "url": "https://pilotcompany.com/locations/us/tx/weatherford/1201-w-i-20"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "TA Denton #0266",
+      "website": "https://www.ta-petro.com/location/tx/ta-denton/",
+      "address": {
+        "street": "6420 North I-35",
+        "locality": "Denton",
+        "region": "TX",
+        "postalCode": "76207"
+      },
+      "phone": "940-383-1458",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35 & U.S. 77, Exit 471"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "138"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "notes": "Across I-35 from Love's #609 at the same exit.",
+      "sources": [
+        {
+          "label": "TA Denton location page",
+          "url": "https://www.ta-petro.com/location/tx/ta-denton/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Love's Travel Stop #609 (Denton)",
+      "website": "https://www.loves.com/locations/tx/denton/loves-travel-stop-denton-609",
+      "address": {
+        "street": "6421 N I-35",
+        "locality": "Denton",
+        "region": "TX",
+        "postalCode": "76207"
+      },
+      "phone": "(940) 320-1457",
+      "hours": "Store open 24 hours; truck care open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35, Exit 471 / US-77"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "149"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "The location page notes limited services.",
+      "sources": [
+        {
+          "label": "Love's #609 location page",
+          "url": "https://www.loves.com/locations/tx/denton/loves-travel-stop-denton-609"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Pilot Travel Center #1140 (Rhome)",
+      "website": "https://pilotcompany.com/locations/us/tx/rhome/8221-us-287",
+      "address": {
+        "street": "8221 US-287",
+        "locality": "Rhome",
+        "region": "TX",
+        "postalCode": "76078"
+      },
+      "phone": "(817) 636-5630",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "US-287 & Illinois St (north-west of Fort Worth)"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "52 (amenities list); the page also shows 16 Prime Parking reservable spaces"
+        },
+        {
+          "label": "Reserved rate",
+          "value": "Prime Parking semi $18.00, as listed on December 2, 2026"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pilot Travel Center #1140 location page",
+          "url": "https://pilotcompany.com/locations/us/tx/rhome/8221-us-287"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "TA Express Decatur #0456",
+      "website": "https://www.ta-petro.com/location/tx/ta-express-decatur/",
+      "address": {
+        "street": "3400 S US Highway 287",
+        "locality": "Decatur",
+        "region": "TX",
+        "postalCode": "76234"
+      },
+      "phone": "940-245-8146",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "US-287 & US-81 (about 40 miles north-west of Fort Worth)"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "77"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TA Express Decatur location page",
+          "url": "https://www.ta-petro.com/location/tx/ta-express-decatur/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "TA Rockwall #0049",
+      "website": "https://www.ta-petro.com/location/tx/ta-rockwall/",
+      "address": {
+        "street": "2105 South Goliad St.",
+        "locality": "Rockwall",
+        "region": "TX",
+        "postalCode": "75032"
+      },
+      "phone": "972-722-7450",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-30 at Route 205, Exit 68"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "100"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "sources": [
+        {
+          "label": "TA Rockwall location page",
+          "url": "https://www.ta-petro.com/location/tx/ta-rockwall/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Love's Travel Stop #283 (Rockwall)",
+      "website": "https://www.loves.com/locations/tx/rockwall/loves-travel-stop-rockwall-283",
+      "address": {
+        "street": "1990 E. I-30",
+        "locality": "Rockwall",
+        "region": "TX",
+        "postalCode": "75075"
+      },
+      "phone": "(972) 722-3178",
+      "hours": "Store open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-30, Exit 70"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "50"
+        },
+        {
+          "label": "Showers",
+          "value": "5"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Love's #283 location page",
+          "url": "https://www.loves.com/locations/tx/rockwall/loves-travel-stop-rockwall-283"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "TA Terrell #0233",
+      "website": "https://www.ta-petro.com/location/tx/ta-terrell/",
+      "address": {
+        "street": "1700 Wilson Road",
+        "locality": "Terrell",
+        "region": "TX",
+        "postalCode": "75161"
+      },
+      "phone": "972-563-6939",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-20 & Wilson Rd., Exit 503"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "300"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "notes": "The largest count we found in the metro, about 35 miles east of downtown Dallas.",
+      "sources": [
+        {
+          "label": "TA Terrell location page",
+          "url": "https://www.ta-petro.com/location/tx/ta-terrell/"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Pilot Dealer #1290 (Red Oak)",
+      "website": "https://pilotcompany.com/locations/us/tx/red-oak/200-s-i-35-service-rd",
+      "address": {
+        "street": "200 S I-35 Service Rd",
+        "locality": "Red Oak",
+        "region": "TX",
+        "postalCode": "75154"
+      },
+      "phone": "(972) 617-7477",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35E, Exit 410"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "51 (amenities list)"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Pilot Dealer #1290 location page",
+          "url": "https://pilotcompany.com/locations/us/tx/red-oak/200-s-i-35-service-rd"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    },
+    {
+      "name": "Love's Travel Stop #216 (Midlothian)",
+      "website": "https://www.loves.com/locations/tx/midlothian/loves-travel-stop-midlothian-216",
+      "address": {
+        "street": "1501 W Highway 287",
+        "locality": "Midlothian",
+        "region": "TX",
+        "postalCode": "76065"
+      },
+      "phone": "(972) 775-2820",
+      "hours": "Store open 24 hours; truck care 6 a.m.–11 p.m. (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "US-287 at US-67 N / Bus. 287"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "40"
+        },
+        {
+          "label": "Showers",
+          "value": "5"
+        }
+      ],
+      "notes": "The location page notes limited services.",
+      "sources": [
+        {
+          "label": "Love's #216 location page",
+          "url": "https://www.loves.com/locations/tx/midlothian/loves-travel-stop-midlothian-216"
+        }
+      ],
+      "lastChecked": "2026-12-02"
+    }
+  ],
+  "tips": [
+    "South Dallas has three large stops within two exits of each other on I-20 (TA Dallas South and Pilot #726 at Exit 472, Pilot #433 at Exit 470), plus Love's Hutchins on I-45 a few miles east — a good place to try a second lot if the first is full.",
+    "For Fort Worth and the Alliance area, Pilot #434 on I-35W (Exit 65) lists 181 truck spaces; west of town, Petro Weatherford (275) and Pilot #206 (110) are a few exits apart on I-20.",
+    "The biggest counts are on the outer ring: TA Terrell (300) on I-20 east and Petro Weatherford (275) on I-20 west, each roughly 30–35 miles from downtown.",
+    "Several smaller ONE9 dealer stops inside the metro (Dallas Mountain Creek Pkwy, Fort Worth NE Loop 820 and Markum Ranch Rd, Wilmer, Terrell FM 148) list only 12–22 truck spaces on their pages, so they are not listed here (checked December 2, 2026)."
+  ],
+  "faqs": [
+    {
+      "q": "Where can I park a semi overnight in Dallas?",
+      "a": "The closest large lots are on I-20 in south Dallas: Pilot #433 (Exit 470) lists 146 truck spaces, Pilot #726 (Exit 472) lists 144 and TA Dallas South (Exit 472) lists 136. Love's Hutchins on I-45 (Exit 272) lists 110 (checked December 2, 2026)."
+    },
+    {
+      "q": "Where can I park a truck overnight near Fort Worth?",
+      "a": "Pilot #434 at Alliance on I-35W (Exit 65) lists 181 truck spaces and Love's #281 on I-35W (Exit 40) lists 88. On I-20 west, Petro Weatherford (Exit 409) lists 275 and Pilot #206 (Exit 406) lists 110 (checked December 2, 2026)."
+    },
+    {
+      "q": "Can I reserve truck parking in Dallas–Fort Worth?",
+      "a": "Yes. Every TA and Petro listed here links to Reserve-It! on its location page, and the Pilot pages show Prime Parking reservable spaces — for example, $20.00 for a semi at Pilot #434 and $25.00 at Pilot #726, as listed on December 2, 2026."
+    }
+  ]
+}
