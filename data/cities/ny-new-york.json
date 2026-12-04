@@ -1,0 +1,343 @@
+{
+ "city": "New York City",
+ "state": "NY",
+ "stateName": "New York",
+ "citySlug": "new-york",
+ "lastUpdated": "2026-12-03",
+ "metaDescription": "Overnight truck parking around New York City: Pilot and TA truck stops in North Jersey, the Hudson Valley and on I-95 in Connecticut, with space counts, reservable parking and listed Prime Parking rates, dated.",
+ "intro": "There is almost no truck-stop parking inside New York City itself, so drivers headed into the five boroughs usually stage outside the metro and run in. This page lists the operator-published truck stops around the edges: Pilot Express in the Port Newark area, smaller stops on NJ-17 in Mahwah and I-80 in Ledgewood, the I-78 cluster at Bloomsbury and Hampton, two large lots on I-84 in the Hudson Valley (Newburgh and Maybrook), and Pilot Milford on I-95 in Connecticut. Counts and rates are copied from each operator's location page on December 3, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "Pilot Express #1098 (Newark, Doremus Ave)",
+   "website": "https://pilotcompany.com/locations/us/nj/newark/400-doremus-ave",
+   "address": {
+    "street": "400 Doremus Ave",
+    "locality": "Newark",
+    "region": "NJ",
+    "postalCode": "07105"
+   },
+   "phone": "(862) 445-0056",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95 (NJ Turnpike), Exit 15E"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "33 truck parking spaces (amenities list); the page also shows 67 Prime Parking reservable spaces split between semis and bobtails"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $25.00, bobtail $15.00, as listed on December 3, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "The closest listed truck stop to Manhattan, in the Port Newark area. The page also lists a service center."
+    }
+   ],
+   "notes": "2",
+   "sources": [
+    {
+     "label": "Pilot Express #1098 location page",
+     "url": "https://pilotcompany.com/locations/us/nj/newark/400-doremus-ave"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Pilot Travel Center #210 (Mahwah)",
+   "website": "https://pilotcompany.com/locations/us/nj/mahwah/230-nj-17-s",
+   "address": {
+    "street": "230 NJ-17 S",
+    "locality": "Mahwah",
+    "region": "NJ",
+    "postalCode": "07430"
+   },
+   "phone": "(201) 529-2704",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "NJ-17 S (near I-287 and the NY Thruway)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "8 truck parking spaces (amenities list)"
+    }
+   ],
+   "notes": "A very small lot by the page's own count; treat it as a fuel stop rather than an overnight plan.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #210 location page",
+     "url": "https://pilotcompany.com/locations/us/nj/mahwah/230-nj-17-s"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Pilot Dealer #891 (Ledgewood)",
+   "website": "https://pilotcompany.com/locations/us/nj/ledgewood/1470-route-46-east",
+   "address": {
+    "street": "1470 Route 46 East",
+    "locality": "Ledgewood",
+    "region": "NJ",
+    "postalCode": "07852"
+   },
+   "phone": "(973) 347-1145",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-80, Exit 27B / Exit 27 A&B"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "15 truck parking spaces (amenities list)"
+    }
+   ],
+   "notes": "The page lists a truck wash. No Prime Parking reservable spaces are shown.",
+   "sources": [
+    {
+     "label": "Pilot Dealer #891 location page",
+     "url": "https://pilotcompany.com/locations/us/nj/ledgewood/1470-route-46-east"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Pilot Travel Center #190 (Hampton)",
+   "website": "https://pilotcompany.com/locations/us/nj/hampton/66-nj-173",
+   "address": {
+    "street": "66 NJ-173",
+    "locality": "Hampton",
+    "region": "NJ",
+    "postalCode": "08827"
+   },
+   "phone": "(908) 735-7711",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-78, Exit 12"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "50 truck parking spaces (amenities list); the page says it offers 15 general parking spaces and shows 35 Prime Parking reservable spaces"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $29.00, as listed on December 3, 2026"
+    }
+   ],
+   "notes": "6",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #190 location page",
+     "url": "https://pilotcompany.com/locations/us/nj/hampton/66-nj-173"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Pilot Travel Center #280 (Bloomsbury)",
+   "website": "https://pilotcompany.com/locations/us/nj/bloomsbury/979-rt-173",
+   "address": {
+    "street": "979 RT-173",
+    "locality": "Bloomsbury",
+    "region": "NJ",
+    "postalCode": "08804"
+   },
+   "phone": "(908) 479-6443",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-78, Exit 7"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "11 truck parking spaces (amenities list), all shown as Prime Parking reservable spaces"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $29.00, as listed on December 3, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "Next door to TA Bloomsbury at the same I-78 exit."
+    }
+   ],
+   "notes": "5",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #280 location page",
+     "url": "https://pilotcompany.com/locations/us/nj/bloomsbury/979-rt-173"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "TA Bloomsbury #0048",
+   "website": "https://www.ta-petro.com/location/nj/ta-bloomsbury/",
+   "address": {
+    "street": "975 State Route 173",
+    "locality": "Bloomsbury",
+    "region": "NJ",
+    "postalCode": "08804-3113"
+   },
+   "phone": "908-479-4136",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-78, Bloomsbury Exit 7"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "122"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "The largest listed lot on the New Jersey side, about an hour west of New York City on I-78.",
+   "sources": [
+    {
+     "label": "TA Bloomsbury location page",
+     "url": "https://www.ta-petro.com/location/nj/ta-bloomsbury/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Pilot Travel Center #394 (Newburgh)",
+   "website": "https://pilotcompany.com/locations/us/ny/newburgh/239-route-17k",
+   "address": {
+    "street": "239 Route 17K",
+    "locality": "Newburgh",
+    "region": "NY",
+    "postalCode": "12550"
+   },
+   "phone": "(845) 567-1722",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-84, Exit 34"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "106 truck parking spaces (amenities list); the page says it offers 67 general parking spaces and shows 39 Prime Parking reservable spaces"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $29.00, bobtail $7.00, as listed on December 3, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "Near the I-84 / I-87 (NY Thruway) junction in the Hudson Valley."
+    }
+   ],
+   "notes": "6",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #394 location page",
+     "url": "https://pilotcompany.com/locations/us/ny/newburgh/239-route-17k"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "TA Maybrook #0210",
+   "website": "https://www.ta-petro.com/location/ny/ta-maybrook/",
+   "address": {
+    "street": "125 Neelytown Road",
+    "locality": "Montgomery",
+    "region": "NY",
+    "postalCode": "12549-2823"
+   },
+   "phone": "845-457-3163",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-84, Exit 28"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "160"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "The location is branded Maybrook; the street address on the page is in Montgomery, NY. Biggest listed count in this sample.",
+   "sources": [
+    {
+     "label": "TA Maybrook location page",
+     "url": "https://www.ta-petro.com/location/ny/ta-maybrook/"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  },
+  {
+   "name": "Pilot Travel Center #255 (Milford, CT)",
+   "website": "https://pilotcompany.com/locations/us/ct/milford/433-old-gate-ln",
+   "address": {
+    "street": "433 Old Gate Ln",
+    "locality": "Milford",
+    "region": "CT",
+    "postalCode": "06460"
+   },
+   "phone": "(203) 876-1266",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 40"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "150 truck parking spaces (amenities list); the page says it offers 89 general parking spaces and shows 61 Prime Parking reservable spaces"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $29.00, as listed on December 3, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "On I-95 in Connecticut, between Bridgeport and New Haven — the nearest large listed lot northeast of the city."
+    }
+   ],
+   "notes": "9",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #255 location page",
+     "url": "https://pilotcompany.com/locations/us/ct/milford/433-old-gate-ln"
+    }
+   ],
+   "lastChecked": "2026-12-03"
+  }
+ ],
+ "tips": [
+  "Inside the metro, the only listed truck stop is Pilot Express #1098 in Newark (I-95 Exit 15E): 33 truck spaces plus Prime Parking you can reserve (semi $25.00 as listed on December 3, 2026). Reserve ahead if you need it.",
+  "The big counts are 50–70 miles out: TA Maybrook (160) and Pilot Newburgh (106) on I-84, TA Bloomsbury (122) on I-78, and Pilot Milford (150) on I-95 in Connecticut.",
+  "Pilot Mahwah (8), Pilot Bloomsbury (11) and Pilot Ledgewood (15) list very few truck spaces, so have a second lot planned.",
+  "We did not find official truck-parking counts for New Jersey Turnpike or Garden State Parkway service areas on the NJ Turnpike Authority's service-area page (checked December 3, 2026), so they are not listed."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight near New York City?",
+   "a": "The closest listed truck stop is Pilot Express #1098 at 400 Doremus Ave in Newark (I-95 Exit 15E), which lists 33 truck spaces and reservable Prime Parking. Larger lots are farther out: TA Bloomsbury (122 spaces) on I-78 in New Jersey, TA Maybrook (160) and Pilot Newburgh (106) on I-84 in New York, and Pilot Milford (150) on I-95 in Connecticut (checked December 3, 2026)."
+  },
+  {
+   "q": "Can I reserve truck parking near New York City?",
+   "a": "Yes. Pilot pages show Prime Parking reservable spaces at Newark (semi $25.00), Hampton, Bloomsbury, Newburgh and Milford (semi $29.00), as listed on December 3, 2026, and both TA locations link to Reserve-It! on their pages."
+  },
+  {
+   "q": "Is there truck parking in Manhattan, Brooklyn or Queens?",
+   "a": "We did not find any operator-published truck stop inside the five boroughs. Most drivers park in New Jersey, the Hudson Valley or Connecticut and drive in."
+  }
+ ]
+}
