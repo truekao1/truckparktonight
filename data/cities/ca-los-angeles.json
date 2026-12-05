@@ -1,0 +1,362 @@
+{
+ "city": "Los Angeles",
+ "state": "CA",
+ "stateName": "California",
+ "citySlug": "los-angeles",
+ "lastUpdated": "2026-12-04",
+ "metaDescription": "Overnight truck parking around Los Angeles: TA, Petro, Pilot and Flying J truck stops in the Inland Empire, on I-5 and in the High Desert, with space counts and listed Prime Parking rates, dated.",
+ "intro": "There is almost no truck-stop parking in the Los Angeles basin itself; the Pilot-branded fuel sites near the ports and in central LA are cardlock lanes that list zero parking spaces. Drivers stage in the Inland Empire instead, where TA and Petro Ontario share the I-10 Milliken Avenue exit and Pilot and Flying J run stops in Mira Loma, Fontana, Colton and Rialto, or north on I-5 (Castaic, Lebec) and I-15 (Hesperia). Counts and rates are copied from each operator's location page on December 4, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "Petro Ontario #0026",
+   "website": "https://www.ta-petro.com/location/ca/petro-ontario/",
+   "address": {
+    "street": "4325 E. Guasti Rd.",
+    "locality": "Ontario",
+    "region": "CA",
+    "postalCode": "91761-7807"
+   },
+   "phone": "909-390-7800",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10 & Milliken Ave., Exit 57"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "559"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "The largest listed lot around Los Angeles. Next door to TA Ontario on Guasti Road; the page lists 24-hour truck service.",
+   "sources": [
+    {
+     "label": "Petro Ontario location page",
+     "url": "https://www.ta-petro.com/location/ca/petro-ontario/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "TA Ontario #0162",
+   "website": "https://www.ta-petro.com/location/ca/ta-ontario/",
+   "address": {
+    "street": "4265 East Guasti Road",
+    "locality": "Ontario",
+    "region": "CA",
+    "postalCode": "91761-1571"
+   },
+   "phone": "909-390-2525",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10 at Milliken Avenue"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "549"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "Shares the Milliken Avenue exit with Petro Ontario, so the two together list over 1,100 spaces.",
+   "sources": [
+    {
+     "label": "TA Ontario location page",
+     "url": "https://www.ta-petro.com/location/ca/ta-ontario/"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Flying J Travel Center #1009 (Mira Loma)",
+   "website": "https://pilotcompany.com/locations/us/ca/mira-loma/11053-riverside-dr",
+   "address": {
+    "street": "11053 Riverside Dr",
+    "locality": "Mira Loma",
+    "region": "CA",
+    "postalCode": "91752"
+   },
+   "phone": "(951) 681-1032",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "CA-60, Exit 42"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "119 Prime Parking reservable spaces shown on the page (semi and bobtail); no separate general parking count is listed"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $25.00, bobtail $19.00, as listed on December 4, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "11"
+    }
+   ],
+   "notes": "Parking here appears to be reservable Prime Parking; reserve before you arrive.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #1009 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/mira-loma/11053-riverside-dr"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Flying J Travel Center #1177 (Fontana)",
+   "website": "https://pilotcompany.com/locations/us/ca/fontana/14320-slover-ave",
+   "address": {
+    "street": "14320 Slover Ave",
+    "locality": "Fontana",
+    "region": "CA",
+    "postalCode": "92337"
+   },
+   "phone": "(909) 574-4866",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 61"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "69 Prime Parking reservable spaces shown on the page (semi and bobtail); no separate general parking count is listed"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $25.00, bobtail $20.00, as listed on December 4, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "Parking here appears to be reservable Prime Parking; reserve before you arrive.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #1177 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/fontana/14320-slover-ave"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Pilot Travel Center #1326 (Colton)",
+   "website": "https://pilotcompany.com/locations/us/ca/colton/2300-e-steel-rd",
+   "address": {
+    "street": "2300 E Steel Rd",
+    "locality": "Colton",
+    "region": "CA",
+    "postalCode": "92324"
+   },
+   "phone": "(909) 780-1019",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 73A eastbound / 72 westbound"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "9 general parking spaces plus 41 Prime Parking reservable spaces (semi and bobtail), per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $25.00, bobtail $25.00, as listed on December 4, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "Not listed on the page"
+    }
+   ],
+   "notes": "Small general lot; most spaces are reservable.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #1326 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/colton/2300-e-steel-rd"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Pilot Travel Center #1328 (Rialto)",
+   "website": "https://pilotcompany.com/locations/us/ca/rialto/2325-sierra-lakes-pkwy",
+   "address": {
+    "street": "2325 Sierra Lakes Pkwy",
+    "locality": "Rialto",
+    "region": "CA",
+    "postalCode": "92377"
+   },
+   "phone": "(909) 903-3641",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "CA-210, Exit 68"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "63 general parking spaces plus 28 Prime Parking reservable spaces, per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $25.00, as listed on December 4, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Pilot Travel Center #1328 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/rialto/2325-sierra-lakes-pkwy"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Pilot Travel Center #372 (Castaic)",
+   "website": "https://pilotcompany.com/locations/us/ca/castaic/31642-castiac-rd",
+   "address": {
+    "street": "31642 Castiac Rd",
+    "locality": "Castaic",
+    "region": "CA",
+    "postalCode": "91384"
+   },
+   "phone": "(661) 243-0487",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 176"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "4 general parking spaces plus 50 Prime Parking reservable spaces, per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $25.00, as listed on December 4, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "The closest listed truck stop on I-5 north of the city, at the foot of the Grapevine. Almost all spaces are reservable.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #372 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/castaic/31642-castiac-rd"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Pilot Travel Center #381 (Hesperia)",
+   "website": "https://pilotcompany.com/locations/us/ca/hesperia/8701-us-395",
+   "address": {
+    "street": "8701 US-395",
+    "locality": "Hesperia",
+    "region": "CA",
+    "postalCode": "92344"
+   },
+   "phone": "(760) 956-2844",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-15/US-395, Exit 141"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "174 general parking spaces plus 43 Prime Parking reservable spaces, per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $22.00, as listed on December 4, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "10"
+    }
+   ],
+   "notes": "Up the Cajon Pass in the High Desert, about 35 miles north of San Bernardino; a big general lot for I-15 traffic.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #381 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/hesperia/8701-us-395"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  },
+  {
+   "name": "Flying J Travel Center #616 (Lebec)",
+   "website": "https://pilotcompany.com/locations/us/ca/lebec/42810-frazier-mountain-park-rd",
+   "address": {
+    "street": "42810 Frazier Mountain Park Rd",
+    "locality": "Lebec",
+    "region": "CA",
+    "postalCode": "93243"
+   },
+   "phone": "(661) 248-6510",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 205"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "230 general parking spaces plus 47 Prime Parking reservable spaces, per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $15.00, as listed on December 4, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "12"
+    }
+   ],
+   "notes": "At the top of the Grapevine on I-5, roughly 70 miles north of downtown Los Angeles. The biggest general lot on the I-5 side.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #616 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/lebec/42810-frazier-mountain-park-rd"
+    }
+   ],
+   "lastChecked": "2026-12-04"
+  }
+ ],
+ "tips": [
+  "The two biggest lots are side by side: Petro Ontario (559 spaces) and TA Ontario (549) at I-10 and Milliken Avenue, Exit 57. Both link to Reserve-It! on their pages.",
+  "Flying J Mira Loma and Flying J Fontana show only reservable Prime Parking on their pages (semi $25.00 as listed on December 4, 2026), so reserve ahead rather than counting on a free spot.",
+  "Coming down I-5, Pilot Castaic lists only 4 general spaces; Flying J Lebec at the top of the Grapevine lists 230. Coming down I-15, Pilot Hesperia lists 174 before the Cajon Pass.",
+  "The Pilot/SC Fuels cardlock sites in Vernon, Carson, Compton, Los Angeles and elsewhere list 0 parking spaces on their pages (checked December 4, 2026), so they are not listed here."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight near Los Angeles?",
+   "a": "The largest listed lots are Petro Ontario (559 spaces) and TA Ontario (549) at I-10 and Milliken Avenue in Ontario. Pilot Rialto (63 general plus 28 reservable), Pilot Hesperia (174 general plus 43 reservable) and Flying J Lebec (230 general plus 47 reservable) also list large lots (checked December 4, 2026)."
+  },
+  {
+   "q": "Can I reserve truck parking near Los Angeles?",
+   "a": "Yes. Pilot and Flying J pages show Prime Parking reservable spaces at Mira Loma, Fontana, Colton, Rialto and Castaic (semi $25.00), Hesperia (semi $22.00) and Lebec (semi $15.00), as listed on December 4, 2026. TA and Petro Ontario link to Reserve-It! on their pages."
+  },
+  {
+   "q": "Is there truck parking near the Port of Los Angeles or Long Beach?",
+   "a": "We did not find an operator-published truck stop with parking near the ports. The Pilot-network fuel sites in Carson, Long Beach, Vernon and central Los Angeles are cardlock lanes that list 0 parking spaces (checked December 4, 2026)."
+  }
+ ]
+}
