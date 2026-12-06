@@ -1,0 +1,600 @@
+{
+ "city": "Houston",
+ "state": "TX",
+ "stateName": "Texas",
+ "citySlug": "houston",
+ "lastUpdated": "2026-12-05",
+ "metaDescription": "Overnight truck parking around Houston: Pilot, Flying J, TA and TA Express truck stops on I-10, I-45, I-69, TX-225 and the 610 loop, with space counts and listed Prime Parking rates, dated.",
+ "intro": "Houston's truck stops cluster where freight comes and goes: I-10 east toward Baytown and the Ship Channel, I-45 north near Bush Intercontinental, and I-10 and I-69 heading west and southwest. The biggest listed lots are at the I-10 Thompson Road exit in Baytown, where Pilot and TA sit side by side. Counts and rates are copied from each operator's location page on December 5, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "Pilot Travel Center #725 (Baytown)",
+   "website": "https://pilotcompany.com/locations/us/tx/baytown/1876-east-fwy",
+   "address": {
+    "street": "1876 East Fwy",
+    "locality": "Baytown",
+    "region": "TX",
+    "postalCode": "77521"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 789"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "150 general parking spaces plus 50 Prime Parking reservable spaces, per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $18.00, as listed on December 5, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "15"
+    }
+   ],
+   "notes": "The largest general lot listed around Houston. The page noted fuel-lane work with limited lanes on December 5, 2026.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #725 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/baytown/1876-east-fwy"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "TA Baytown #0017",
+   "website": "https://www.ta-petro.com/location/tx/ta-baytown/",
+   "address": {
+    "street": "6800 Thompson Road",
+    "locality": "Baytown",
+    "region": "TX",
+    "postalCode": "77521-1334"
+   },
+   "phone": "281-424-7772",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10 & Thompson Rd., Exit 789"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "173"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "Same I-10 exit as Pilot Baytown, so the two together list over 370 spaces east of the city. The page lists a truck service shop.",
+   "sources": [
+    {
+     "label": "TA Baytown location page",
+     "url": "https://www.ta-petro.com/location/tx/ta-baytown/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Flying J Travel Center #729 (Houston North)",
+   "website": "https://pilotcompany.com/locations/us/tx/houston/15919-north-fwy",
+   "address": {
+    "street": "15919 North Fwy",
+    "locality": "Houston",
+    "region": "TX",
+    "postalCode": "77090"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-45, Exit 64"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "24 general parking spaces plus 159 Prime Parking reservable spaces (semi and bobtail), per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $25.00, bobtail $7.00, as listed on December 5, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "15"
+    }
+   ],
+   "notes": "Near Bush Intercontinental on I-45 north. Almost all spaces are reservable, so reserve before you arrive.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #729 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/houston/15919-north-fwy"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Flying J Travel Center #734 (New Caney)",
+   "website": "https://pilotcompany.com/locations/us/tx/new-caney/23412-tx-242",
+   "address": {
+    "street": "23412 TX-242",
+    "locality": "New Caney",
+    "region": "TX",
+    "postalCode": "77357"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-69/US-59, Exit 161"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "113 general parking spaces plus 37 Prime Parking reservable spaces, per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $18.00, as listed on December 5, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "9"
+    }
+   ],
+   "notes": "The biggest general lot on I-69 north of the city.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #734 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/new-caney/23412-tx-242"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Flying J Travel Center #740 (Brookshire)",
+   "website": "https://pilotcompany.com/locations/us/tx/brookshire/204-waller-ave",
+   "address": {
+    "street": "204 Waller Ave",
+    "locality": "Brookshire",
+    "region": "TX",
+    "postalCode": "77423"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 732"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "65 general parking spaces plus 52 Prime Parking reservable spaces (semi and bobtail), per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $20.00, bobtail $7.00, as listed on December 5, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "9"
+    }
+   ],
+   "notes": "On I-10 west of Katy, about 35 miles from downtown.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #740 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/brookshire/204-waller-ave"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Pilot Travel Center #375 (Houston, I-610)",
+   "website": "https://pilotcompany.com/locations/us/tx/houston/4440-n-mccarty-st",
+   "address": {
+    "street": "4440 N McCarty St",
+    "locality": "Houston",
+    "region": "TX",
+    "postalCode": "77013"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-610, Exit 24A"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "39 general parking spaces plus 59 Prime Parking reservable spaces (semi and bobtail), per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $18.00, bobtail $18.00, as listed on December 5, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "Inside the loop near the Ship Channel, a few doors from TA Express Houston.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #375 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/houston/4440-n-mccarty-st"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "TA Express Houston #0978",
+   "website": "https://www.ta-petro.com/location/tx/ta-express-houston/",
+   "address": {
+    "street": "4808 N McCarty Street",
+    "locality": "Houston",
+    "region": "TX",
+    "postalCode": "77013"
+   },
+   "phone": "832-993-7704",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-610, Exit 24"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "70"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "On North McCarty Street near Pilot #375; between them about 170 spaces on the east side of the 610 loop.",
+   "sources": [
+    {
+     "label": "TA Express Houston location page",
+     "url": "https://www.ta-petro.com/location/tx/ta-express-houston/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "TA Express North Houston #0510",
+   "website": "https://www.ta-petro.com/location/tx/ta-express-north-houston/",
+   "address": {
+    "street": "1104 N Sam Houston Pkwy E",
+    "locality": "Houston",
+    "region": "TX",
+    "postalCode": "77032"
+   },
+   "phone": "346-740-1066",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Beltway 8 (Sam Houston Pkwy) north, near Bush Intercontinental"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "80"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "sources": [
+    {
+     "label": "TA Express North Houston location page",
+     "url": "https://www.ta-petro.com/location/tx/ta-express-north-houston/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Flying J Travel Center #1025 (Channelview)",
+   "website": "https://pilotcompany.com/locations/us/tx/channelview/102-sheldon-rd",
+   "address": {
+    "street": "102 Sheldon Rd",
+    "locality": "Channelview",
+    "region": "TX",
+    "postalCode": "77530"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 783"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "59 general parking spaces plus 21 Prime Parking reservable spaces (semi and bobtail), per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $18.00, bobtail $7.00, as listed on December 5, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Flying J Travel Center #1025 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/channelview/102-sheldon-rd"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Flying J Travel Center #1057 (Pasadena)",
+   "website": "https://pilotcompany.com/locations/us/tx/pasadena/1305-pasadena-fwy",
+   "address": {
+    "street": "1305 Pasadena Fwy",
+    "locality": "Pasadena",
+    "region": "TX",
+    "postalCode": "77506"
+   },
+   "phone": "(713) 534-0038",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "TX-225 & Red Bluff Rd"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "56 general parking spaces plus 24 Prime Parking reservable spaces, per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $18.00, as listed on December 5, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "On TX-225 toward the Port of Houston's Bayport and Barbours Cut terminals.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #1057 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/pasadena/1305-pasadena-fwy"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "TA Express Baytown South #0277",
+   "website": "https://www.ta-petro.com/location/tx/ta-express-baytown-south/",
+   "address": {
+    "street": "5490 N Hwy 146",
+    "locality": "Baytown",
+    "region": "TX",
+    "postalCode": "77523"
+   },
+   "phone": "409-277-3841",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "TX-146"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "29"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "A small lot on TX-146 on the east side of Baytown.",
+   "sources": [
+    {
+     "label": "TA Express Baytown South location page",
+     "url": "https://www.ta-petro.com/location/tx/ta-express-baytown-south/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "TA Express Almeda #0282",
+   "website": "https://www.ta-petro.com/location/tx/ta-express-almeda/",
+   "address": {
+    "street": "12602 South Freeway",
+    "locality": "Almeda",
+    "region": "TX",
+    "postalCode": "77047"
+   },
+   "phone": "713-788-8639",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "State Hwy 288, Almeda Genoa Rd exit"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "50"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "The listed truck stop closest to the south side of the city, on TX-288.",
+   "sources": [
+    {
+     "label": "TA Express Almeda location page",
+     "url": "https://www.ta-petro.com/location/tx/ta-express-almeda/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "TA Express Rosenberg #0560",
+   "website": "https://www.ta-petro.com/location/tx/ta-express-rosenberg/",
+   "address": {
+    "street": "2801 US-59",
+    "locality": "Rosenberg",
+    "region": "TX",
+    "postalCode": "77471"
+   },
+   "phone": "832-712-5950",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-69, Exit 94"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "96"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "On I-69/US-59 southwest of Sugar Land.",
+   "sources": [
+    {
+     "label": "TA Express Rosenberg location page",
+     "url": "https://www.ta-petro.com/location/tx/ta-express-rosenberg/"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Pilot Travel Center #472 (Beasley)",
+   "website": "https://pilotcompany.com/locations/us/tx/beasley/525-s-1st-st",
+   "address": {
+    "street": "525 S 1st St",
+    "locality": "Beasley",
+    "region": "TX",
+    "postalCode": "77417"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "US-59 & Isleib Rd"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "45 general parking spaces plus 11 Prime Parking reservable spaces, per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $18.00, as listed on December 5, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "Further out on I-69/US-59, past Rosenberg.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #472 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/beasley/525-s-1st-st"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Pilot Travel Center #573 (Hempstead)",
+   "website": "https://pilotcompany.com/locations/us/tx/hempstead/2000-fm-1488",
+   "address": {
+    "street": "2000 FM 1488",
+    "locality": "Hempstead",
+    "region": "TX",
+    "postalCode": "77445"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "US-290 & FM 1488"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "38 general parking spaces plus 8 Prime Parking reservable spaces, per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $18.00, as listed on December 5, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    }
+   ],
+   "notes": "Northwest on US-290, about 50 miles from downtown.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #573 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/hempstead/2000-fm-1488"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  },
+  {
+   "name": "Pilot Travel Center #234 (Huntsville)",
+   "website": "https://pilotcompany.com/locations/us/tx/huntsville/639-tx-75",
+   "address": {
+    "street": "639 TX-75",
+    "locality": "Huntsville",
+    "region": "TX",
+    "postalCode": "77320"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-45, Exit 118"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "63 general parking spaces plus 27 Prime Parking reservable spaces, per the page"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $18.00, as listed on December 5, 2026"
+    },
+    {
+     "label": "Showers",
+     "value": "6"
+    }
+   ],
+   "notes": "About 70 miles north of downtown on I-45; an option if the lots near the city are full.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #234 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/huntsville/639-tx-75"
+    }
+   ],
+   "lastChecked": "2026-12-05"
+  }
+ ],
+ "tips": [
+  "East of the city, Pilot Baytown (150 general plus 50 reservable) and TA Baytown (173 spaces) share I-10 Exit 789, the largest concentration of listed spaces around Houston.",
+  "Flying J Houston North on I-45 lists 159 of its 183 spaces as reservable Prime Parking (semi $25.00 as listed on December 5, 2026), so reserve ahead there rather than counting on a free spot.",
+  "Most Pilot and Flying J stops here list semi Prime Parking at $18.00 (as listed on December 5, 2026); Brookshire lists $20.00 and Houston North $25.00.",
+  "The ONE9 dealer fuel sites in La Porte, Humble and Waller list 0 general parking spaces on their pages (checked December 5, 2026), so they are not listed here."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight near Houston?",
+   "a": "The largest listed lots are Pilot Baytown (150 general plus 50 reservable) and TA Baytown (173 spaces) at I-10 Exit 789, Flying J Houston North on I-45 (183 total, mostly reservable) and Flying J New Caney on I-69 (113 general plus 37 reservable), checked December 5, 2026."
+  },
+  {
+   "q": "Can I reserve truck parking in Houston?",
+   "a": "Yes. Every Pilot and Flying J stop listed here shows Prime Parking reservable spaces (semi $18.00 to $25.00 as listed on December 5, 2026), and the TA and TA Express pages link to Reserve-It! truck parking."
+  },
+  {
+   "q": "Is there truck parking near the Port of Houston?",
+   "a": "Pilot #375 and TA Express Houston on North McCarty Street (I-610 Exit 24) are closest to the Ship Channel; Flying J Pasadena on TX-225 and TA Express Baytown South on TX-146 are on the way to the Bayport and Barbours Cut side."
+  }
+ ]
+}
