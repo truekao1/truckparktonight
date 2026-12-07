@@ -1,0 +1,346 @@
+{
+  "city": "Philadelphia",
+  "state": "PA",
+  "stateName": "Pennsylvania",
+  "citySlug": "philadelphia",
+  "lastUpdated": "2026-12-06",
+  "metaDescription": "Overnight truck parking around Philadelphia: TA, Petro, Pilot and Flying J truck stops on I-295, the NJ Turnpike, I-95 and US-30, with space counts and listed Prime Parking rates, dated.",
+  "intro": "There are no big chain truck stops inside Philadelphia itself; the listed lots sit across the river in South Jersey on I-295 and the NJ Turnpike, and down I-95 at the Maryland line. Petro Bordentown alone lists 490 spaces, and TA Paulsboro is the closest large lot to Center City. Counts and rates are copied from each operator's location page on December 6, 2026; they are not live availability.",
+  "listings": [
+    {
+      "name": "TA Paulsboro #0529",
+      "website": "https://www.ta-petro.com/location/nj/ta-paulsboro/",
+      "address": {
+        "street": "171 Berkley Road",
+        "locality": "Paulsboro",
+        "region": "NJ",
+        "postalCode": "08066"
+      },
+      "phone": "856-423-5500",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-295, Exit 18A (Mt. Royal)"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "175"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "notes": "The closest large listed lot to Philadelphia, across the Delaware River in Gloucester County. The page lists a truck service shop.",
+      "sources": [
+        {
+          "label": "TA Paulsboro location page",
+          "url": "https://www.ta-petro.com/location/nj/ta-paulsboro/"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Pilot Licensed Location #1315 (Cinnaminson)",
+      "website": "https://pilotcompany.com/locations/us/nj/cinnaminson/2601-us-130",
+      "address": {
+        "street": "2601 US-130",
+        "locality": "Cinnaminson",
+        "region": "NJ",
+        "postalCode": "08077"
+      },
+      "phone": "(856) 389-5382",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "US-130 & Union Landing Rd"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "66 truck and bobtail parking spaces (amenities list); the page also shows 0 general parking spaces and no Prime Parking"
+        },
+        {
+          "label": "Showers",
+          "value": "4"
+        }
+      ],
+      "notes": "On US-130 just across the Tacony-Palmyra Bridge area from Northeast Philadelphia. The two counts on the page disagree, so call ahead.",
+      "sources": [
+        {
+          "label": "Pilot Licensed Location #1315 location page",
+          "url": "https://pilotcompany.com/locations/us/nj/cinnaminson/2601-us-130"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Petro Bordentown #0314",
+      "website": "https://www.ta-petro.com/location/nj/petro-bordentown/",
+      "address": {
+        "street": "402 Rising Sun Square Road",
+        "locality": "Bordentown",
+        "region": "NJ",
+        "postalCode": "08505-4709"
+      },
+      "phone": "609-298-6070",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-295, Exit 57; NJ Turnpike, Exit 7"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "490"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "notes": "By far the biggest listed lot around Philadelphia, about 30 miles northeast where I-295 meets the NJ Turnpike. The page lists gated parking, a truck service shop and an Iron Skillet restaurant (6:00 AM - 10:00 PM per the page).",
+      "sources": [
+        {
+          "label": "Petro Bordentown location page",
+          "url": "https://www.ta-petro.com/location/nj/petro-bordentown/"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Pilot Travel Center #688 (Carneys Point)",
+      "website": "https://pilotcompany.com/locations/us/nj/carneys-point/326-slapes-corner-rd",
+      "address": {
+        "street": "326 Slapes Corner Rd",
+        "locality": "Carneys Point",
+        "region": "NJ",
+        "postalCode": "08069"
+      },
+      "phone": "(856) 299-6904",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-295, Exit 2C"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "213 truck parking spaces (amenities list); the page says it offers 163 general parking spaces and shows 50 Prime Parking reservable spaces"
+        },
+        {
+          "label": "Reserved rate",
+          "value": "Prime Parking semi $18.00, as listed on December 6, 2026"
+        },
+        {
+          "label": "Showers",
+          "value": "16"
+        }
+      ],
+      "notes": "Near the Delaware Memorial Bridge, about 30 miles southwest of Center City. The page lists a Southern Tire Mart shop (Mon - Sun 6 AM - 10 PM, after-hours on-call).",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #688 location page",
+          "url": "https://pilotcompany.com/locations/us/nj/carneys-point/326-slapes-corner-rd"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Pilot Travel Center #253 (Carneys Point)",
+      "website": "https://pilotcompany.com/locations/us/nj/carneys-point/600-pennsville-auburn-rd",
+      "address": {
+        "street": "600 Pennsville Auburn Rd",
+        "locality": "Carneys Point",
+        "region": "NJ",
+        "postalCode": "08069"
+      },
+      "phone": "(856) 290-7769",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-295, Exit 2B"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "25 truck parking spaces (amenities list); the page also shows 0 general parking spaces"
+        },
+        {
+          "label": "Showers",
+          "value": "2"
+        }
+      ],
+      "notes": "A small lot one exit from Pilot #688; treat it as a backup and call ahead.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #253 location page",
+          "url": "https://pilotcompany.com/locations/us/nj/carneys-point/600-pennsville-auburn-rd"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Flying J Travel Center #875 (Elkton)",
+      "website": "https://pilotcompany.com/locations/us/md/elkton/221-belle-hill-rd",
+      "address": {
+        "street": "221 Belle Hill Rd",
+        "locality": "Elkton",
+        "region": "MD",
+        "postalCode": "21921"
+      },
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-95, Exit 109A"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "230 truck parking spaces (amenities list); the page says it offers 184 general parking spaces and shows 46 Prime Parking reservable spaces"
+        },
+        {
+          "label": "Reserved rate",
+          "value": "Prime Parking semi $18.00, as listed on December 6, 2026"
+        },
+        {
+          "label": "Showers",
+          "value": "12"
+        }
+      ],
+      "notes": "On I-95 just past the Delaware line, about 50 miles southwest of Philadelphia; across the exit from TA Elkton.",
+      "sources": [
+        {
+          "label": "Flying J Travel Center #875 location page",
+          "url": "https://pilotcompany.com/locations/us/md/elkton/221-belle-hill-rd"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "TA Elkton #0019",
+      "website": "https://www.ta-petro.com/location/md/ta-elkton/",
+      "address": {
+        "street": "1400 Elkton Road",
+        "locality": "Elkton",
+        "region": "MD",
+        "postalCode": "21921-4154"
+      },
+      "phone": "410-398-7000",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-95, Exit 109B"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "151"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "notes": "Same I-95 interchange as Flying J Elkton, so the two together list about 380 spaces. The page lists gated parking and a truck service shop.",
+      "sources": [
+        {
+          "label": "TA Elkton location page",
+          "url": "https://www.ta-petro.com/location/md/ta-elkton/"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "Flying J Travel Center #784 (North East)",
+      "website": "https://pilotcompany.com/locations/us/md/north-east/1-center-dr",
+      "address": {
+        "street": "1 Center Dr",
+        "locality": "North East",
+        "region": "MD",
+        "postalCode": "21901"
+      },
+      "phone": "(410) 287-7110",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-95, Exit 100"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "185 truck parking spaces (amenities list); the page says it offers 135 general parking spaces and shows 50 Prime Parking reservable spaces (semi and bobtail)"
+        },
+        {
+          "label": "Reserved rate",
+          "value": "Prime Parking semi $22.00, bobtail $7.00, as listed on December 6, 2026"
+        },
+        {
+          "label": "Showers",
+          "value": "15"
+        }
+      ],
+      "notes": "The next big lot south on I-95, about 60 miles from Philadelphia.",
+      "sources": [
+        {
+          "label": "Flying J Travel Center #784 location page",
+          "url": "https://pilotcompany.com/locations/us/md/north-east/1-center-dr"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    },
+    {
+      "name": "TA Express Ronks #0437",
+      "website": "https://www.ta-petro.com/location/pa/ta-express-ronks/",
+      "address": {
+        "street": "2622 Lincoln Hwy East",
+        "locality": "Ronks",
+        "region": "PA",
+        "postalCode": "17527"
+      },
+      "phone": "717-687-6112",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "US-30 (Lincoln Hwy East), east of Lancaster"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "41"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "notes": "About 60 miles west of Philadelphia in Lancaster County. The page does not name a highway exit and shows \"Call For Hours\" for some services.",
+      "sources": [
+        {
+          "label": "TA Express Ronks location page",
+          "url": "https://www.ta-petro.com/location/pa/ta-express-ronks/"
+        }
+      ],
+      "lastChecked": "2026-12-06"
+    }
+  ],
+  "tips": [
+    "Petro Bordentown (I-295 Exit 57 / NJ Turnpike Exit 7) lists 490 truck spaces, the largest count around Philadelphia by far.",
+    "TA Paulsboro on I-295 Exit 18A (175 spaces) is the closest large listed lot to the city and the stadium/port area.",
+    "Down I-95 at the Maryland line, Flying J Elkton (230) and TA Elkton (151) share Exit 109, and Flying J North East (185) is at Exit 100.",
+    "Pilot and Flying J Prime Parking for semis was $18.00 at Carneys Point #688 and Elkton, and $22.00 at North East (as listed on December 6, 2026).",
+    "We found no Pilot, Flying J, TA or Petro truck stop in Delaware or inside Philadelphia on the operators' state directory pages (checked December 6, 2026)."
+  ],
+  "faqs": [
+    {
+      "q": "Where can I park a semi overnight near Philadelphia?",
+      "a": "The largest listed lots are Petro Bordentown (490 spaces) on I-295 and the NJ Turnpike, Pilot Carneys Point #688 (213) near the Delaware Memorial Bridge, and TA Paulsboro (175) on I-295 Exit 18A, checked December 6, 2026."
+    },
+    {
+      "q": "Can I reserve truck parking around Philadelphia?",
+      "a": "Yes. Pilot #688 Carneys Point, Flying J Elkton and Flying J North East show Prime Parking reservable spaces (semi $18.00 to $22.00 as listed on December 6, 2026), and the TA and Petro pages link to Reserve-It! truck parking."
+    },
+    {
+      "q": "Is there truck parking in Philadelphia city limits?",
+      "a": "Not at the chains we checked. The closest listed stops are across the river in New Jersey: TA Paulsboro on I-295 and Pilot #1315 on US-130 in Cinnaminson."
+    }
+  ]
+}
