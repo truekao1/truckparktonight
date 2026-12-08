@@ -1,0 +1,430 @@
+{
+  "city": "Phoenix",
+  "state": "AZ",
+  "stateName": "Arizona",
+  "citySlug": "phoenix",
+  "lastUpdated": "2026-12-07",
+  "metaDescription": "Overnight truck parking around Phoenix: Flying J, Pilot, TA and Petro truck stops on I-10 west to Tonopah and southeast to Eloy, with listed space counts, dated.",
+  "intro": "Inside Phoenix the big listed lots cluster on I-10 on the west side, where Flying J #611 and Pilot #459 list about 300 spaces between them. Farther out, TA Tonopah lists 407 spaces 45 miles west, and Eloy, about an hour southeast toward Tucson, has six truck stops with over 700 listed spaces. Counts are copied from each operator's location page on December 7, 2026; they are not live availability.",
+  "listings": [
+    {
+      "name": "Flying J Travel Center #611 (Phoenix)",
+      "website": "https://pilotcompany.com/locations/us/az/phoenix/6700-w-latham-st",
+      "address": {
+        "street": "6700 W Latham St",
+        "locality": "Phoenix",
+        "region": "AZ",
+        "postalCode": "85043"
+      },
+      "phone": "(623) 936-1118",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-10, Exit 137"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "144 truck parking spaces (amenities list)"
+        },
+        {
+          "label": "Showers",
+          "value": "15"
+        }
+      ],
+      "notes": "The closest large listed lot to downtown Phoenix, on the west side near 67th Ave. The page lists a Southern Tire Mart shop (open 24 hours) and says hours may vary, so call to confirm.",
+      "sources": [
+        {
+          "label": "Flying J Travel Center #611 location page",
+          "url": "https://pilotcompany.com/locations/us/az/phoenix/6700-w-latham-st"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Pilot Travel Center #459 (Avondale)",
+      "website": "https://pilotcompany.com/locations/us/az/avondale/900-n-99th-ave",
+      "address": {
+        "street": "900 N 99th Ave",
+        "locality": "Avondale",
+        "region": "AZ",
+        "postalCode": "85323"
+      },
+      "phone": "(623) 936-1770",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-10, Exit 133"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "154 truck parking spaces (amenities list); the amenities also list bobtail parking"
+        },
+        {
+          "label": "Showers",
+          "value": "13"
+        }
+      ],
+      "notes": "Four exits west of Flying J #611 on I-10, so the two together list about 300 spaces on the west side.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #459 location page",
+          "url": "https://pilotcompany.com/locations/us/az/avondale/900-n-99th-ave"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Pilot Dealer #1399 (Litchfield Park)",
+      "website": "https://pilotcompany.com/locations/us/az/litchfield-park/15112-west-camelback-road",
+      "address": {
+        "street": "15112 West Camelback Road",
+        "locality": "Litchfield Park",
+        "region": "AZ",
+        "postalCode": "85340"
+      },
+      "phone": "(480) 261-4674",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Loop 303 & Camelback Road"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "18 truck parking spaces, including 4 Prime Parking spaces (amenities list)"
+        }
+      ],
+      "notes": "A small dealer stop on Loop 303 in the West Valley; the page shows no showers.",
+      "sources": [
+        {
+          "label": "Pilot Dealer #1399 location page",
+          "url": "https://pilotcompany.com/locations/us/az/litchfield-park/15112-west-camelback-road"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Pilot Dealer #1433 (Phoenix, Ahwatukee)",
+      "website": "https://pilotcompany.com/locations/us/az/phoenix/17405-s-40th-st",
+      "address": {
+        "street": "17405 S 40th St",
+        "locality": "Phoenix",
+        "region": "AZ",
+        "postalCode": "85048"
+      },
+      "phone": "(623) 777-8712",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Loop 202, Exit 56 (the page labels it TX-202)"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "10 truck parking spaces (amenities list)"
+        }
+      ],
+      "notes": "The only listed chain stop on the south/east side of the city; only 10 spaces, so call ahead.",
+      "sources": [
+        {
+          "label": "Pilot Dealer #1433 location page",
+          "url": "https://pilotcompany.com/locations/us/az/phoenix/17405-s-40th-st"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Pilot Travel Center #1180 (Tonopah)",
+      "website": "https://pilotcompany.com/locations/us/az/tonopah/41112-w-indian-school-rd",
+      "address": {
+        "street": "41112 W Indian School Rd",
+        "locality": "Tonopah",
+        "region": "AZ",
+        "postalCode": "85354"
+      },
+      "phone": "(623) 386-5386",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-10, Exit 94"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "66 truck parking spaces (amenities list)"
+        },
+        {
+          "label": "Showers",
+          "value": "3 (automated)"
+        }
+      ],
+      "notes": "About 50 miles west of downtown Phoenix on I-10 toward Los Angeles.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #1180 location page",
+          "url": "https://pilotcompany.com/locations/us/az/tonopah/41112-w-indian-school-rd"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "TA Tonopah #0225",
+      "website": "https://www.ta-petro.com/location/az/ta-tonopah/",
+      "address": {
+        "street": "1010 N. 339th Avenue",
+        "locality": "Tonopah",
+        "region": "AZ",
+        "postalCode": "85354-7434"
+      },
+      "phone": "623-386-6443",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-10 & 339th Ave., Exit 103"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "407"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "notes": "The biggest listed lot west of Phoenix, about 45 miles out on I-10. The page lists gated parking, a truck service shop and a Black Bear Diner (6:00 AM - 10:00 PM per the page).",
+      "sources": [
+        {
+          "label": "TA Tonopah location page",
+          "url": "https://www.ta-petro.com/location/az/ta-tonopah/"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "TA Eloy #0007",
+      "website": "https://www.ta-petro.com/location/az/ta-eloy/",
+      "address": {
+        "street": "2949 North Toltec Road",
+        "locality": "Eloy",
+        "region": "AZ",
+        "postalCode": "85131-9601"
+      },
+      "phone": "520-466-7363",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-10, Exit 203, Toltec Rd."
+        },
+        {
+          "label": "Truck spaces",
+          "value": "234"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "notes": "About 65 miles southeast of Phoenix where I-10 heads to Tucson; Eloy has six listed truck stops within 8 exits. The page lists gated parking and a truck service shop.",
+      "sources": [
+        {
+          "label": "TA Eloy location page",
+          "url": "https://www.ta-petro.com/location/az/ta-eloy/"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Petro Eloy #0306",
+      "website": "https://www.ta-petro.com/location/az/petro-eloy/",
+      "address": {
+        "street": "5235 N. Sunland Gin Rd.",
+        "locality": "Casa Grande",
+        "region": "AZ",
+        "postalCode": "85131-9080"
+      },
+      "phone": "520-836-3983",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-10, Exit 200 at Sunland Gin Rd."
+        },
+        {
+          "label": "Truck spaces",
+          "value": "175"
+        },
+        {
+          "label": "Reservable",
+          "value": "Reserve-It! truck parking link on the location page"
+        }
+      ],
+      "notes": "The page lists gated parking, a truck service shop and a Black Bear Diner (6:00 AM - 10:00 PM per the page).",
+      "sources": [
+        {
+          "label": "Petro Eloy location page",
+          "url": "https://www.ta-petro.com/location/az/petro-eloy/"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Pilot Travel Center #609 (Eloy)",
+      "website": "https://pilotcompany.com/locations/us/az/eloy/16189-s-sunshine-blvd",
+      "address": {
+        "street": "16189 S Sunshine Blvd",
+        "locality": "Eloy",
+        "region": "AZ",
+        "postalCode": "85131"
+      },
+      "phone": "(520) 466-9204",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-10, Exit 208"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "122 truck parking spaces (amenities list)"
+        },
+        {
+          "label": "Showers",
+          "value": "10"
+        }
+      ],
+      "notes": "Shares Exit 208 with Pilot #458. The page says hours may vary, so call to confirm.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #609 location page",
+          "url": "https://pilotcompany.com/locations/us/az/eloy/16189-s-sunshine-blvd"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Pilot Travel Center #458 (Eloy)",
+      "website": "https://pilotcompany.com/locations/us/az/eloy/619-s-sunshine-blvd",
+      "address": {
+        "street": "619 S Sunshine Blvd",
+        "locality": "Eloy",
+        "region": "AZ",
+        "postalCode": "85131"
+      },
+      "phone": "(833) 260-7867",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-10, Exit 208"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "82 truck parking spaces (amenities list)"
+        },
+        {
+          "label": "Showers",
+          "value": "5"
+        }
+      ],
+      "notes": "The phone on the page is the Southern Tire Mart service line; the page lists a 24-hour Southern Tire Mart shop.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #458 location page",
+          "url": "https://pilotcompany.com/locations/us/az/eloy/619-s-sunshine-blvd"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Xpress Fuel Travel Center #1264 (Eloy)",
+      "website": "https://pilotcompany.com/locations/us/az/eloy/3105-n-toltec-rd",
+      "address": {
+        "street": "3105 N Toltec Rd",
+        "locality": "Eloy",
+        "region": "AZ",
+        "postalCode": "85131"
+      },
+      "phone": "(520) 709-4058",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-10, Exit 203"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "77 truck parking spaces (amenities list)"
+        },
+        {
+          "label": "Showers",
+          "value": "8"
+        }
+      ],
+      "notes": "Same Toltec Rd exit as TA Eloy.",
+      "sources": [
+        {
+          "label": "Xpress Fuel Travel Center #1264 location page",
+          "url": "https://pilotcompany.com/locations/us/az/eloy/3105-n-toltec-rd"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "name": "Pride Travel Center #1216 (Eloy)",
+      "website": "https://pilotcompany.com/locations/us/az/eloy/5240-s-sunland-gin-rd",
+      "address": {
+        "street": "5240 S Sunland Gin Rd",
+        "locality": "Eloy",
+        "region": "AZ",
+        "postalCode": "85131"
+      },
+      "phone": "(520) 451-5657",
+      "hours": "Open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-10, Exit 200"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "54 truck parking spaces (amenities list)"
+        },
+        {
+          "label": "Showers",
+          "value": "3"
+        }
+      ],
+      "notes": "Same Sunland Gin Rd exit as Petro Eloy.",
+      "sources": [
+        {
+          "label": "Pride Travel Center #1216 location page",
+          "url": "https://pilotcompany.com/locations/us/az/eloy/5240-s-sunland-gin-rd"
+        }
+      ],
+      "lastChecked": "2026-12-07"
+    }
+  ],
+  "tips": [
+    "The closest large lots to downtown are Flying J #611 (I-10 Exit 137, 144 spaces) and Pilot #459 (I-10 Exit 133, 154 spaces) on the west side.",
+    "TA Tonopah (I-10 Exit 103) lists 407 truck spaces, the largest single lot around Phoenix; Pilot #1180 Tonopah is nine exits west.",
+    "Eloy, between Phoenix and Tucson, has TA Eloy (234), Petro Eloy (175), Pilot #609 (122), Pilot #458 (82), Xpress Fuel #1264 (77) and Pride #1216 (54) on I-10 Exits 200-208.",
+    "East and south Phoenix have little listed truck parking: Pilot Dealer #1433 on Loop 202 lists 10 spaces and Pilot #1194 on S 40th St lists 2.",
+    "The TA Phoenix page showed no address or parking details when we checked on December 7, 2026, so it is not listed here."
+  ],
+  "faqs": [
+    {
+      "q": "Where can I park a semi overnight in Phoenix?",
+      "a": "Inside the metro, the largest listed lots are Pilot #459 in Avondale (154 spaces) and Flying J #611 on W Latham St (144 spaces), both on I-10 on the west side, checked December 7, 2026."
+    },
+    {
+      "q": "What is the biggest truck stop near Phoenix?",
+      "a": "TA Tonopah on I-10 Exit 103 lists 407 truck parking spaces, about 45 miles west of downtown. TA Eloy, about 65 miles southeast, lists 234."
+    },
+    {
+      "q": "Can I reserve truck parking around Phoenix?",
+      "a": "The TA Tonopah, TA Eloy and Petro Eloy pages link to Reserve-It! truck parking, and Pilot Dealer #1399 in Litchfield Park lists 4 Prime Parking spaces. Pilot did not show Prime Parking prices for these Phoenix-area stops when we checked on December 7, 2026."
+    }
+  ]
+}
