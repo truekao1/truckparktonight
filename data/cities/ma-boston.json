@@ -1,0 +1,414 @@
+{
+ "city": "Boston",
+ "state": "MA",
+ "stateName": "Massachusetts",
+ "citySlug": "boston",
+ "lastUpdated": "2026-12-08",
+ "metaDescription": "Overnight truck parking around Boston: Flynn's (300 spaces), Interstate Travel Plaza, Pilot Sturbridge, MassDOT Mass Pike and I-95 rest areas, and TA stops in NH, RI and CT, dated.",
+ "intro": "Boston has no chain truck stop inside the metro, so most parking is independent or public. Flynn's Truck Plaza in Shrewsbury lists 300 spaces and Interstate Travel Plaza in Wrentham 50, and MassDOT lists truck spaces at Mass Pike service plazas and I-95/128 rest areas. The nearest chain stops are Pilot #222 in Sturbridge (108 spaces) and TA stops about an hour or more away in New Hampshire, Rhode Island and Connecticut. Counts come from each operator's page or MassDOT's rest-area data, checked on December 8, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "Flynn's Truck Plaza (Shrewsbury)",
+   "website": "http://www.flynnsplaza.com/",
+   "address": {
+    "street": "307 Hartford Tpke",
+    "locality": "Shrewsbury",
+    "region": "MA",
+    "postalCode": "01545"
+   },
+   "phone": "(508) 753-9698 (fuel desk)",
+   "hours": "24-hour fueling (per Flynn's website)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Route 20 (Hartford Turnpike), Shrewsbury, west of Boston near Worcester"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "Parking for 300 trucks and trailers in three lots (per Flynn's website); MassDOT's dataset also lists 300 truck spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "Yes, restricted to CDL drivers (per Flynn's website)"
+    }
+   ],
+   "notes": "An independent truck stop and the largest listed lot in the Boston-Worcester area. Its website lists a restaurant (Brody's) and Dunkin', repair and tire service at (508) 791-9521, a laundromat, a truckers lounge and Transflo scanning. MassDOT lists trucks as allowed 24 hours.",
+   "sources": [
+    {
+     "label": "MassDOT rest areas dataset (truck parking spaces, truck hours)",
+     "url": "https://gis.massdot.state.ma.us/arcgis/rest/services/Roads/RestAreas/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Interstate Travel Plaza (Wrentham)",
+   "website": "https://www.itptruckstop.com/",
+   "address": {
+    "street": "580 Washington St.",
+    "locality": "Wrentham",
+    "region": "MA",
+    "postalCode": "02093"
+   },
+   "phone": "508-384-9501",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-495, Exit 14A, Route 1 North"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "50 (MassDOT dataset); the truck stop's site lists truck parking"
+    },
+    {
+     "label": "Parking price",
+     "value": "Free truck parking with a diesel purchase of 100 gallons or more, as listed on 2026-12-08 (per the truck stop's site)"
+    }
+   ],
+   "notes": "An independent stop on the south side between Boston and Providence. Its site also lists food/coffee, showers, free WiFi and a lounge. MassDOT lists trucks as allowed 24 hours, with a 24-hour maximum.",
+   "sources": [
+    {
+     "label": "Interstate Travel Plaza site",
+     "url": "https://www.itptruckstop.com/"
+    },
+    {
+     "label": "MassDOT rest areas dataset (truck parking spaces, truck hours)",
+     "url": "https://gis.massdot.state.ma.us/arcgis/rest/services/Roads/RestAreas/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "Pilot Travel Center #222 (Sturbridge)",
+   "website": "https://pilotcompany.com/locations/us/ma/sturbridge/400-haynes-st",
+   "address": {
+    "street": "400 Haynes St",
+    "locality": "Sturbridge",
+    "region": "MA",
+    "postalCode": "01566"
+   },
+   "phone": "(508) 347-9104",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-84, Exit 3"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "108 truck parking spaces (amenities list): 52 general spaces plus 56 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "12"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "56 reservable Prime Parking spaces; semi price $29.00, as listed on 2026-12-08"
+    }
+   ],
+   "notes": "About 60 miles southwest of Boston near the I-84/I-90 junction. The page lists a service center.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #222 location page",
+     "url": "https://pilotcompany.com/locations/us/ma/sturbridge/400-haynes-st"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "J&H Best Auto/Truckstop (Peabody)",
+   "locationNote": "Peabody, MA, north of Boston (MassDOT lists this private truck stop by town only)",
+   "facts": [
+    {
+     "label": "Truck spaces",
+     "value": "28 (MassDOT dataset)"
+    },
+    {
+     "label": "Maximum stay",
+     "value": "Varies, per MassDOT"
+    }
+   ],
+   "notes": "The only private truck stop MassDOT lists north of Boston. We did not find an operator website, so call or check before you go.",
+   "sources": [
+    {
+     "label": "MassDOT rest areas dataset (truck parking spaces, truck hours)",
+     "url": "https://gis.massdot.state.ma.us/arcgis/rest/services/Roads/RestAreas/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "MassDOT I-90 WB Westborough Service Plaza",
+   "locationNote": "I-90 (Mass Pike) westbound, Westborough (MassDOT rest area; MassDOT lists it by highway and town, not street address)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-90 (Mass Pike) westbound, Westborough"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "38"
+    },
+    {
+     "label": "Truck hours",
+     "value": "MassDOT lists trucks as allowed 24 hours"
+    }
+   ],
+   "notes": "The largest public lot on the Mass Pike near Boston, westbound only. MassDOT lists it as staffed.",
+   "sources": [
+    {
+     "label": "MassDOT rest areas dataset (truck parking spaces, truck hours)",
+     "url": "https://gis.massdot.state.ma.us/arcgis/rest/services/Roads/RestAreas/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "MassDOT I-90 WB Framingham Service Plaza",
+   "locationNote": "I-90 (Mass Pike) westbound, Framingham (MassDOT rest area; MassDOT lists it by highway and town, not street address)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-90 (Mass Pike) westbound, Framingham"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "24 truck (plus 2 bus)"
+    },
+    {
+     "label": "Truck hours",
+     "value": "MassDOT lists trucks as allowed 24 hours"
+    }
+   ],
+   "notes": "About 20 miles west of downtown, westbound only. MassDOT lists it as staffed.",
+   "sources": [
+    {
+     "label": "MassDOT rest areas dataset (truck parking spaces, truck hours)",
+     "url": "https://gis.massdot.state.ma.us/arcgis/rest/services/Roads/RestAreas/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "MassDOT I-90 EB Natick Service Plaza",
+   "locationNote": "I-90 (Mass Pike) eastbound, Natick (MassDOT rest area; MassDOT lists it by highway and town, not street address)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-90 (Mass Pike) eastbound, Natick"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "6 truck (plus 2 bus)"
+    },
+    {
+     "label": "Truck hours",
+     "value": "MassDOT lists trucks as allowed 24 hours"
+    }
+   ],
+   "notes": "The eastbound Mass Pike plaza closest to Boston; only 6 truck spaces listed.",
+   "sources": [
+    {
+     "label": "MassDOT rest areas dataset (truck parking spaces, truck hours)",
+     "url": "https://gis.massdot.state.ma.us/arcgis/rest/services/Roads/RestAreas/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "MassDOT I-95 SB Newton Rest Area",
+   "locationNote": "I-95 (Route 128) southbound, Newton (MassDOT rest area; MassDOT lists it by highway and town, not street address)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95 (Route 128) southbound, Newton"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "18"
+    },
+    {
+     "label": "Truck hours",
+     "value": "MassDOT lists trucks as allowed 24 hours"
+    }
+   ],
+   "notes": "The closest listed public truck parking to Boston on the I-95/128 ring road.",
+   "sources": [
+    {
+     "label": "MassDOT rest areas dataset (truck parking spaces, truck hours)",
+     "url": "https://gis.massdot.state.ma.us/arcgis/rest/services/Roads/RestAreas/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "MassDOT I-95 NB Lexington Rest Area",
+   "locationNote": "I-95 (Route 128) northbound, Lexington (MassDOT rest area; MassDOT lists it by highway and town, not street address)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95 (Route 128) northbound, Lexington"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "12"
+    },
+    {
+     "label": "Truck hours",
+     "value": "MassDOT lists trucks as allowed 24 hours"
+    }
+   ],
+   "notes": null,
+   "sources": [
+    {
+     "label": "MassDOT rest areas dataset (truck parking spaces, truck hours)",
+     "url": "https://gis.massdot.state.ma.us/arcgis/rest/services/Roads/RestAreas/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "MassDOT I-95 NB Mansfield Visitor Center",
+   "locationNote": "I-95 northbound, Mansfield (MassDOT rest area; MassDOT lists it by highway and town, not street address)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95 northbound, Mansfield"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "27"
+    }
+   ],
+   "notes": "MassDOT's dataset does not give truck hours for this visitor center, so check posted signs before parking overnight.",
+   "sources": [
+    {
+     "label": "MassDOT rest areas dataset (truck parking spaces, truck hours)",
+     "url": "https://gis.massdot.state.ma.us/arcgis/rest/services/Roads/RestAreas/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "TA Greenland #0211",
+   "website": "https://www.ta-petro.com/location/nh/ta-greenland/",
+   "address": {
+    "street": "108 Ocean Road",
+    "locality": "Greenland",
+    "region": "NH",
+    "postalCode": "03840"
+   },
+   "phone": "603-436-3636",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 3 Northbound; Exit 3B Southbound"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "72"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "About 55 miles north of Boston, just over the New Hampshire line near Portsmouth. The page lists gated parking, showers and laundry.",
+   "sources": [
+    {
+     "label": "TA Greenland location page",
+     "url": "https://www.ta-petro.com/location/nh/ta-greenland/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "TA West Greenwich #0253",
+   "website": "https://www.ta-petro.com/location/ri/ta-west-greenwich/",
+   "address": {
+    "street": "849 Victory Hwy West",
+    "locality": "West Greenwich",
+    "region": "RI",
+    "postalCode": "02817-2111"
+   },
+   "phone": "401-397-7774",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 5B"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "180"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "About 75 miles southwest of Boston on I-95 past Providence. The page lists gated parking and a truck service shop.",
+   "sources": [
+    {
+     "label": "TA West Greenwich location page",
+     "url": "https://www.ta-petro.com/location/ri/ta-west-greenwich/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  },
+  {
+   "name": "TA Willington #0022",
+   "website": "https://www.ta-petro.com/location/ct/ta-willington/",
+   "address": {
+    "street": "327 Ruby Road",
+    "locality": "Willington",
+    "region": "CT",
+    "postalCode": "06279-2415"
+   },
+   "phone": "860-684-0499",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-84, Exit 71 Ruby Rd."
+    },
+    {
+     "label": "Truck spaces",
+     "value": "240"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "About 75 miles southwest of Boston on I-84, the biggest TA lot in reach of the metro. The page lists gated parking and a truck service shop.",
+   "sources": [
+    {
+     "label": "TA Willington location page",
+     "url": "https://www.ta-petro.com/location/ct/ta-willington/"
+    }
+   ],
+   "lastChecked": "2026-12-08"
+  }
+ ],
+ "tips": [
+  "Flynn's Truck Plaza on Route 20 in Shrewsbury (300 spaces in three lots) is the biggest listed lot near Boston; it is about 40 miles west of downtown.",
+  "Interstate Travel Plaza (I-495 Exit 14A, Wrentham) says truck parking is free with a diesel purchase of 100 gallons or more (as listed on December 8, 2026).",
+  "On the Mass Pike, the westbound Westborough (38) and Framingham (24) plazas list the most truck spaces; eastbound Natick lists only 6.",
+  "Pilot #222 in Sturbridge (I-84 Exit 3) has 56 reservable Prime Parking spaces at $29.00 for a semi, as listed on December 8, 2026.",
+  "For a guaranteed spot farther out, TA Greenland NH (72), TA West Greenwich RI (180) and TA Willington CT (240) all link to Reserve-It! parking."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight near Boston?",
+   "a": "The largest listed lots are Flynn's Truck Plaza in Shrewsbury (300 spaces) and Pilot #222 in Sturbridge (108), both west of the city, plus Interstate Travel Plaza in Wrentham (50) to the south, checked December 8, 2026."
+  },
+  {
+   "q": "Are there truck stops inside Boston?",
+   "a": "We found no chain truck stop inside the metro. MassDOT lists truck spaces at public rest areas close in, such as I-95 southbound in Newton (18) and northbound in Lexington (12), and on the Mass Pike in Framingham and Natick."
+  },
+  {
+   "q": "Can I reserve truck parking near Boston?",
+   "a": "Pilot #222 in Sturbridge lists 56 Prime Parking spaces ($29.00 for a semi, as listed on December 8, 2026), and TA Greenland, TA West Greenwich and TA Willington link to Reserve-It! truck parking."
+  }
+ ]
+}
