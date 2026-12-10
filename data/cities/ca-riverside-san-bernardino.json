@@ -1,0 +1,570 @@
+{
+ "city": "Riverside–San Bernardino",
+ "state": "CA",
+ "stateName": "California",
+ "citySlug": "riverside-san-bernardino",
+ "lastUpdated": "2026-12-09",
+ "metaDescription": "Overnight truck parking in the Inland Empire (Riverside–San Bernardino): Petro and TA Ontario, Flying J, Pilot and One9 stops on I-10, CA-60, I-215 and I-15, with listed space counts, dated.",
+ "intro": "The Inland Empire is where Southern California freight stages overnight. Petro and TA share the I-10 Milliken Avenue exit in Ontario and list over 1,100 spaces between them, and Flying J, Pilot and One9 stops line I-10 and CA-60 through Mira Loma, Fontana, Bloomington, Colton and Rialto, with one Pilot dealer on I-215 in Perris. Farther out, Hesperia and Barstow on I-15 and the Coachella Valley on I-10 add big lots. Counts and rates are copied from each operator's location page on December 9, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "Petro Ontario #0026",
+   "website": "https://www.ta-petro.com/location/ca/petro-ontario/",
+   "address": {
+    "street": "4325 E. Guasti Rd.",
+    "locality": "Ontario",
+    "region": "CA",
+    "postalCode": "91761-7807"
+   },
+   "phone": "909-390-7800",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10 & Milliken Ave., Exit 57"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "559"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "The largest listed lot in the Inland Empire, next door to TA Ontario on Guasti Road. The page lists truck service.",
+   "sources": [
+    {
+     "label": "Petro Ontario location page",
+     "url": "https://www.ta-petro.com/location/ca/petro-ontario/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "TA Ontario #0162",
+   "website": "https://www.ta-petro.com/location/ca/ta-ontario/",
+   "address": {
+    "street": "4265 East Guasti Road",
+    "locality": "Ontario",
+    "region": "CA",
+    "postalCode": "91761-1571"
+   },
+   "phone": "909-390-2525",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10 at Milliken Avenue"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "549"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "Shares the Milliken Avenue exit with Petro Ontario, so the pair list over 1,100 spaces. The page lists gated parking, laundry and TA Truck Service.",
+   "sources": [
+    {
+     "label": "TA Ontario location page",
+     "url": "https://www.ta-petro.com/location/ca/ta-ontario/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Flying J Travel Center #1009 (Mira Loma)",
+   "website": "https://pilotcompany.com/locations/us/ca/mira-loma/11053-riverside-dr",
+   "address": {
+    "street": "11053 Riverside Dr",
+    "locality": "Mira Loma",
+    "region": "CA",
+    "postalCode": "91752"
+   },
+   "phone": "(951) 681-1032",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "CA-60, Exit 42"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "107 truck parking spaces (amenities list)"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "119 reservable Prime Parking spaces; semi price $25.00, as listed on Dec 9, 2026"
+    }
+   ],
+   "notes": "On CA-60 in Jurupa Valley (Mira Loma), the closest chain stop to Riverside's warehouse district.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #1009 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/mira-loma/11053-riverside-dr"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Flying J Travel Center #1177 (Fontana)",
+   "website": "https://pilotcompany.com/locations/us/ca/fontana/14320-slover-ave",
+   "address": {
+    "street": "14320 Slover Ave",
+    "locality": "Fontana",
+    "region": "CA",
+    "postalCode": "92337"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 61"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "45 truck parking spaces (amenities list)"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "69 reservable Prime Parking spaces; semi price $25.00, as listed on Dec 9, 2026"
+    }
+   ],
+   "notes": "On Slover Avenue next to ONE9 Dealer #1434. The page does not list a phone number.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #1177 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/fontana/14320-slover-ave"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "ONE9 Dealer #1434 (Fontana)",
+   "website": "https://pilotcompany.com/locations/us/ca/fontana/14416-slover-ave",
+   "address": {
+    "street": "14416 Slover Ave",
+    "locality": "Fontana",
+    "region": "CA",
+    "postalCode": "92337"
+   },
+   "phone": "(909) 822-4415",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10 area, Slover Avenue, Fontana"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "183 truck and bobtail parking spaces (amenities list)"
+    }
+   ],
+   "notes": "A One9 dealer stop next to Flying J #1177. The amenities list IdleAir, laundry, a drivers lounge and a CAT scale.",
+   "sources": [
+    {
+     "label": "ONE9 Dealer #1434 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/fontana/14416-slover-ave"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Pilot Dealer #1385 (Bloomington)",
+   "website": "https://pilotcompany.com/locations/us/ca/bloomington/10951-cedar-ave",
+   "address": {
+    "street": "10951 Cedar Ave",
+    "locality": "Bloomington",
+    "region": "CA",
+    "postalCode": "92316"
+   },
+   "phone": "(909) 237-8085",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 66"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "20 truck parking spaces (amenities list)"
+    }
+   ],
+   "notes": "A small dealer stop on I-10 between Fontana and Colton. The amenities list automated showers and a CAT scale.",
+   "sources": [
+    {
+     "label": "Pilot Dealer #1385 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/bloomington/10951-cedar-ave"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Pilot Travel Center #1326 (Colton)",
+   "website": "https://pilotcompany.com/locations/us/ca/colton/2300-e-steel-rd",
+   "address": {
+    "street": "2300 E Steel Rd",
+    "locality": "Colton",
+    "region": "CA",
+    "postalCode": "92324"
+   },
+   "phone": "(909) 780-1019",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 73A East or 72 West"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "50 truck parking spaces (amenities list): 9 general spaces plus 41 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "Yes (amenities list)"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "41 reservable Prime Parking spaces; semi price $25.00, as listed on Dec 9, 2026"
+    }
+   ],
+   "notes": "Near the I-10/I-215 junction by San Bernardino. The page lists a service center at (909) 780-1019.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #1326 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/colton/2300-e-steel-rd"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Pilot Travel Center #1328 (Rialto)",
+   "website": "https://pilotcompany.com/locations/us/ca/rialto/2325-sierra-lakes-pkwy",
+   "address": {
+    "street": "2325 Sierra Lakes Pkwy",
+    "locality": "Rialto",
+    "region": "CA",
+    "postalCode": "92377"
+   },
+   "phone": "(909) 903-3641",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "CA-210, Exit 68"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "91 truck parking spaces (amenities list): 63 general spaces plus 28 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "28 reservable Prime Parking spaces; semi price $25.00, as listed on Dec 9, 2026"
+    }
+   ],
+   "notes": "On the 210 freeway in north Rialto, near the I-15 junction.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #1328 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/rialto/2325-sierra-lakes-pkwy"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Pilot Dealer #1458 (Perris)",
+   "website": "https://pilotcompany.com/locations/us/ca/perris/23261-cajalco-expressway",
+   "address": {
+    "street": "23261 Cajalco Expressway",
+    "locality": "Perris",
+    "region": "CA",
+    "postalCode": "92570"
+   },
+   "phone": "(951) 742-8060",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-215, Cajalco Expressway"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "36 truck parking spaces (amenities list)"
+    },
+    {
+     "label": "Showers",
+     "value": "Yes (amenities list)"
+    }
+   ],
+   "notes": "The only listed chain stop on I-215 south of Riverside, near the Perris and Moreno Valley warehouses.",
+   "sources": [
+    {
+     "label": "Pilot Dealer #1458 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/perris/23261-cajalco-expressway"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Pilot Travel Center #381 (Hesperia)",
+   "website": "https://pilotcompany.com/locations/us/ca/hesperia/8701-us-395",
+   "address": {
+    "street": "8701 US-395",
+    "locality": "Hesperia",
+    "region": "CA",
+    "postalCode": "92344"
+   },
+   "phone": "(760) 956-2844",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-15/US-395, Exit 141"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "217 truck parking spaces (amenities list): 174 general spaces plus 43 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "8"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "43 reservable Prime Parking spaces; semi price $22.00, as listed on Dec 9, 2026"
+    }
+   ],
+   "notes": "In the High Desert above Cajon Pass, about 35 miles north of San Bernardino; the biggest Pilot lot in the region.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #381 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/hesperia/8701-us-395"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Pilot Travel Center #307 (North Palm Springs)",
+   "website": "https://pilotcompany.com/locations/us/ca/north-palm-springs/6605-n-indian-canyon-dr",
+   "address": {
+    "street": "6605 N Indian Canyon Dr",
+    "locality": "North Palm Springs",
+    "region": "CA",
+    "postalCode": "92258"
+   },
+   "phone": "(760) 329-5562",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 120"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "57 truck parking spaces (amenities list): 40 general spaces plus 17 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "17 reservable Prime Parking spaces; semi price $18.00, as listed on Dec 9, 2026"
+    }
+   ],
+   "notes": "East of the Banning Pass on I-10, about 50 miles east of Riverside.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #307 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/north-palm-springs/6605-n-indian-canyon-dr"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Flying J Travel Center #765 (Thousand Palms)",
+   "website": "https://pilotcompany.com/locations/us/ca/thousand-palms/72235-varner-rd",
+   "address": {
+    "street": "72235 Varner Rd",
+    "locality": "Thousand Palms",
+    "region": "CA",
+    "postalCode": "92276"
+   },
+   "phone": "(760) 343-1500",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 130"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "44 truck parking spaces (amenities list): 34 general spaces plus 10 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "10 reservable Prime Parking spaces; semi price $22.00, as listed on Dec 9, 2026"
+    }
+   ],
+   "notes": "In the Coachella Valley on I-10, about 60 miles east of Riverside.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #765 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/thousand-palms/72235-varner-rd"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "TA Coachella #0041",
+   "website": "https://www.ta-petro.com/location/ca/ta-coachella/",
+   "address": {
+    "street": "46155 Dillon Road",
+    "locality": "Coachella",
+    "region": "CA",
+    "postalCode": "92236-2029"
+   },
+   "phone": "760-342-6200",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10 at Exit 146 (Dillon Rd.)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "205"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "The last big lot on I-10 before the desert stretch to Blythe, about 75 miles east of Riverside.",
+   "sources": [
+    {
+     "label": "TA Coachella location page",
+     "url": "https://www.ta-petro.com/location/ca/ta-coachella/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "TA Barstow #0227",
+   "website": "https://www.ta-petro.com/location/ca/ta-barstow/",
+   "address": {
+    "street": "2930 Lenwood Road",
+    "locality": "Barstow",
+    "region": "CA",
+    "postalCode": "92311-9571"
+   },
+   "phone": "760-253-2922",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-15 Exit 178/Lenwood Rd."
+    },
+    {
+     "label": "Truck spaces",
+     "value": "303"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "At the I-15/I-40 split in Barstow, about 70 miles north of San Bernardino, sharing Exit 178 with Flying J #614 and Pilot #282.",
+   "sources": [
+    {
+     "label": "TA Barstow location page",
+     "url": "https://www.ta-petro.com/location/ca/ta-barstow/"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Flying J Travel Center #614 (Barstow)",
+   "website": "https://pilotcompany.com/locations/us/ca/barstow/2611-fisher-blvd",
+   "address": {
+    "street": "2611 Fisher Blvd",
+    "locality": "Barstow",
+    "region": "CA",
+    "postalCode": "92311"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-15/40, Exit 178"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "162 truck parking spaces (amenities list): 129 general spaces plus 33 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "33 reservable Prime Parking spaces; semi price $18.00, as listed on Dec 9, 2026"
+    }
+   ],
+   "notes": "Lenwood Road exit in Barstow, next to TA Barstow. The page does not list a phone number.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #614 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/barstow/2611-fisher-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  },
+  {
+   "name": "Pilot Travel Center #282 (Barstow)",
+   "website": "https://pilotcompany.com/locations/us/ca/barstow/2591-commerce-pkwy",
+   "address": {
+    "street": "2591 Commerce Pkwy",
+    "locality": "Barstow",
+    "region": "CA",
+    "postalCode": "92311"
+   },
+   "phone": "(760) 253-2861",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-15/40, Exit 178"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "18 truck parking spaces (amenities list)"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "A smaller Pilot at the same Barstow exit; the page lists 7 showers.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #282 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/barstow/2591-commerce-pkwy"
+    }
+   ],
+   "lastChecked": "2026-12-09"
+  }
+ ],
+ "tips": [
+  "Petro Ontario (559) and TA Ontario (549) at I-10 Milliken Avenue are the two biggest listed lots in the region and both link to Reserve-It! parking.",
+  "Flying J #1009 in Mira Loma lists 119 reservable Prime Parking spaces at $25.00 for a semi, as listed on December 9, 2026, the most Prime spaces in the Inland Empire.",
+  "Several Pilot-network fuel sites in Riverside, Corona, Chino, Ontario and Perris are SC Fuels cardlock lanes that list zero parking spaces, so check the location page before you exit.",
+  "If the basin is full, Pilot #381 in Hesperia (217 spaces) and the three stops at Barstow's Lenwood Road exit (over 480 spaces combined) are the next big options on I-15.",
+  "Heading east on I-10, Pilot #307 North Palm Springs, Flying J #765 Thousand Palms and TA Coachella (205) are the last listed stops before the desert."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight in the Inland Empire?",
+   "a": "The largest listed lots are Petro Ontario (559 spaces) and TA Ontario (549) at I-10 Milliken Avenue, plus ONE9 Dealer #1434 in Fontana (183) and Flying J #1009 in Mira Loma, checked December 9, 2026."
+  },
+  {
+   "q": "Is there truck parking near Riverside or Moreno Valley?",
+   "a": "Flying J #1009 on CA-60 in Mira Loma (Jurupa Valley) and Pilot Dealer #1458 on I-215 at the Cajalco Expressway in Perris are the closest chain stops that list truck parking."
+  },
+  {
+   "q": "Can I reserve truck parking in the Inland Empire?",
+   "a": "Yes. Pilot and Flying J stops in Mira Loma, Fontana, Colton, Rialto and Hesperia list Prime Parking ($22.00 to $25.00 for a semi, as listed on December 9, 2026), and TA and Petro Ontario link to Reserve-It! parking."
+  }
+ ]
+}
