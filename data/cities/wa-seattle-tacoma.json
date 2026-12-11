@@ -1,0 +1,405 @@
+{
+ "city": "Seattle–Tacoma",
+ "state": "WA",
+ "stateName": "Washington",
+ "citySlug": "seattle-tacoma",
+ "lastUpdated": "2026-12-10",
+ "metaDescription": "Overnight truck parking near Seattle and Tacoma: TA North Bend, Pilot and Flying J on I-5 at Arlington and Olympia, I-90 stops in Ellensburg, and WSDOT weigh station and rest area lots, dated.",
+ "intro": "There is no full-size chain truck stop inside Seattle or Tacoma, so drivers stage on the edges. On I-5, Pilot #1103 in Arlington sits north of Everett and two Pilot-network stops share Exit 99 south of Olympia; WSDOT's SeaTac and Fort Lewis weigh stations and the Smokey Point and Maytown rest areas add public truck parking with live counts in the Drivewyze and ParkerTruck apps. On I-90, TA Seattle East in North Bend lists 140 spaces below Snoqualmie Pass, and Ellensburg has two more on the far side. Counts and rates are copied from each operator's or WSDOT's page on December 10, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "TA Seattle East (North Bend)",
+   "website": "https://www.ta-petro.com/location/wa/ta-seattle-east/",
+   "address": {
+    "street": "46630 North Bend Way",
+    "locality": "North Bend",
+    "region": "WA",
+    "postalCode": "98045-9730"
+   },
+   "phone": "425-888-1119",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-90, Exit 34"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "140"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    },
+    {
+     "label": "Truck service",
+     "value": "3 bays, in-bay service Mon-Sun 6:00 AM - 11:00 PM, 425-998-9898"
+    }
+   ],
+   "notes": "The only big chain lot on the Seattle side of Snoqualmie Pass, about 30 miles east of downtown. The page lists 24/7 fuel, showers and laundry.",
+   "sources": [
+    {
+     "label": "TA Seattle East location page",
+     "url": "https://www.ta-petro.com/location/wa/ta-seattle-east/"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Pilot Travel Center #1103 (Arlington)",
+   "website": "https://pilotcompany.com/locations/us/wa/arlington/2430-wa-530",
+   "address": {
+    "street": "2430 WA-530",
+    "locality": "Arlington",
+    "region": "WA",
+    "postalCode": "98223"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 208"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "78 truck parking spaces (amenities list): 50 general spaces plus 28 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "28 reservable Prime Parking spaces; semi price $22.00, as listed on Dec 10, 2026"
+    }
+   ],
+   "notes": "North of Everett at the SR 530 exit, next to the Smokey Point rest areas. The page does not list a phone number.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #1103 location page",
+     "url": "https://pilotcompany.com/locations/us/wa/arlington/2430-wa-530"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Pilot Travel Center #151 (Olympia)",
+   "website": "https://pilotcompany.com/locations/us/wa/olympia/2430-93rd-avenue-sw",
+   "address": {
+    "street": "2430 93rd Avenue SW",
+    "locality": "Olympia",
+    "region": "WA",
+    "postalCode": "98512"
+   },
+   "phone": "(360) 754-0156",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 99"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "86 truck parking spaces (amenities list): 64 general spaces plus 22 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "22 reservable Prime Parking spaces; semi price $22.00, as listed on Dec 10, 2026"
+    }
+   ],
+   "notes": "South of Olympia at the 93rd Avenue exit, about 60 miles south of Seattle, across the road from Flying J #1169.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #151 location page",
+     "url": "https://pilotcompany.com/locations/us/wa/olympia/2430-93rd-avenue-sw"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Flying J Travel Center #1169 (Olympia)",
+   "website": "https://pilotcompany.com/locations/us/wa/olympia/2725-93rd-ave-sw",
+   "address": {
+    "street": "2725 93rd Ave SW",
+    "locality": "Olympia",
+    "region": "WA",
+    "postalCode": "98512"
+   },
+   "phone": "(360) 790-4495",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 99"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "74 truck parking spaces (amenities list): 44 general spaces plus 30 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "30 reservable Prime Parking spaces; semi price $20.00, as listed on Dec 10, 2026"
+    }
+   ],
+   "notes": "The second stop at I-5 Exit 99; together with Pilot #151 the exit lists 160 truck spaces.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #1169 location page",
+     "url": "https://pilotcompany.com/locations/us/wa/olympia/2725-93rd-ave-sw"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Pilot Travel Center #1195 (Ellensburg)",
+   "website": "https://pilotcompany.com/locations/us/wa/ellensburg/1307-n-dolarway-rd",
+   "address": {
+    "street": "1307 N Dolarway Rd",
+    "locality": "Ellensburg",
+    "region": "WA",
+    "postalCode": "98926"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-90, Exit 106"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "48 truck parking spaces (amenities list); the parking section lists 38 general spaces and 16 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "16 reservable Prime Parking spaces; semi price $18.00, as listed on Dec 10, 2026"
+    }
+   ],
+   "notes": "East of Snoqualmie Pass, about 105 miles from Seattle; a common place to wait out pass closures. The page does not list a phone number.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #1195 location page",
+     "url": "https://pilotcompany.com/locations/us/wa/ellensburg/1307-n-dolarway-rd"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "ONE9 Dealer #965 (Ellensburg)",
+   "website": "https://pilotcompany.com/locations/us/wa/ellensburg/2300-s-canyon-rd",
+   "address": {
+    "street": "2300 S Canyon Rd",
+    "locality": "Ellensburg",
+    "region": "WA",
+    "postalCode": "98926"
+   },
+   "phone": "(509) 215-5014",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-90, Exit 109"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "100 general parking spaces (location page)"
+    }
+   ],
+   "notes": "A One9 dealer stop at the I-90/I-82 split in Ellensburg; the page lists bobtail parking and a CAT scale.",
+   "sources": [
+    {
+     "label": "ONE9 Dealer #965 location page",
+     "url": "https://pilotcompany.com/locations/us/wa/ellensburg/2300-s-canyon-rd"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "SeaTac Weigh Station truck parking",
+   "locationNote": "I-5 between Fife and Federal Way, milepost 140 (WSDOT lists it by milepost, not street address)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, MP 140"
+    },
+    {
+     "label": "Live availability",
+     "value": "In WSDOT's truck parking system (Drivewyze and ParkerTruck apps)"
+    }
+   ],
+   "notes": "The closest public truck parking to Seattle and Tacoma. WSDOT also lists a SeaTac northbound rest area at MP 140.",
+   "sources": [
+    {
+     "label": "WSDOT truck parking alerts page",
+     "url": "https://wsdot.wa.gov/travel/commercial-vehicles/maps-tools-commercial-vehicles/truck-parking-alerts"
+    },
+    {
+     "label": "WSDOT rest area list",
+     "url": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Fort Lewis Weigh Station truck parking",
+   "locationNote": "I-5 near DuPont, milepost 117 (WSDOT lists it by milepost)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, MP 117"
+    },
+    {
+     "label": "Live availability",
+     "value": "In WSDOT's truck parking system (Drivewyze and ParkerTruck apps)"
+    }
+   ],
+   "notes": "Public truck parking between Tacoma and Olympia, by Joint Base Lewis-McChord.",
+   "sources": [
+    {
+     "label": "WSDOT truck parking alerts page",
+     "url": "https://wsdot.wa.gov/travel/commercial-vehicles/maps-tools-commercial-vehicles/truck-parking-alerts"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Smokey Point Rest Area (I-5 northbound)",
+   "locationNote": "I-5 northbound, MP 207, 8.2 miles north of Marysville (WSDOT rest area)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5 northbound, MP 207"
+    },
+    {
+     "label": "Live availability",
+     "value": "In WSDOT's truck parking system (Drivewyze and ParkerTruck apps)"
+    },
+    {
+     "label": "Status",
+     "value": "Open, per WSDOT rest area list"
+    }
+   ],
+   "notes": "Free public parking north of Everett, near Pilot #1103 at Exit 208. WSDOT lists vending machines and an RV dump station.",
+   "sources": [
+    {
+     "label": "WSDOT Smokey Point northbound page",
+     "url": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/smokey-point-i-5-northbound"
+    },
+    {
+     "label": "WSDOT truck parking alerts page",
+     "url": "https://wsdot.wa.gov/travel/commercial-vehicles/maps-tools-commercial-vehicles/truck-parking-alerts"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Smokey Point Rest Area (I-5 southbound)",
+   "locationNote": "I-5 southbound, MP 207, 19.5 miles south of Mt. Vernon (WSDOT rest area)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5 southbound, MP 207"
+    },
+    {
+     "label": "Live availability",
+     "value": "In WSDOT's truck parking system (Drivewyze and ParkerTruck apps)"
+    },
+    {
+     "label": "Status",
+     "value": "Open, per WSDOT rest area list"
+    }
+   ],
+   "notes": "The southbound twin of the Smokey Point rest area, for trucks heading into Seattle from the north.",
+   "sources": [
+    {
+     "label": "WSDOT Smokey Point southbound page",
+     "url": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/smokey-point-i-5-southbound"
+    },
+    {
+     "label": "WSDOT truck parking alerts page",
+     "url": "https://wsdot.wa.gov/travel/commercial-vehicles/maps-tools-commercial-vehicles/truck-parking-alerts"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Maytown Rest Area (I-5 southbound)",
+   "locationNote": "I-5 southbound, MP 93, south of Olympia (WSDOT rest area)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5 southbound, MP 93"
+    },
+    {
+     "label": "Live availability",
+     "value": "In WSDOT's truck parking system (Drivewyze and ParkerTruck apps)"
+    }
+   ],
+   "notes": "Public parking a few miles south of the two Olympia truck stops at Exit 99.",
+   "sources": [
+    {
+     "label": "WSDOT Maytown southbound page",
+     "url": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/maytown-i-5-southbound"
+    },
+    {
+     "label": "WSDOT truck parking alerts page",
+     "url": "https://wsdot.wa.gov/travel/commercial-vehicles/maps-tools-commercial-vehicles/truck-parking-alerts"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  },
+  {
+   "name": "Silver Lake Weigh Station truck parking (I-5 southbound)",
+   "locationNote": "I-5 southbound near MP 188, about 6 miles south of Everett (WSDOT lists it by milepost)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5 southbound, MP 188"
+    },
+    {
+     "label": "Status",
+     "value": "Rest area closed since Sept. 24, 2021; WSDOT says truck parking remains open at the weigh station"
+    }
+   ],
+   "notes": "The Silver Lake rest area building is closed indefinitely, but WSDOT's page says truck parking stays open at the weigh station.",
+   "sources": [
+    {
+     "label": "WSDOT Silver Lake southbound page",
+     "url": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/silver-lake-i-5-southbound"
+    }
+   ],
+   "lastChecked": "2026-12-10"
+  }
+ ],
+ "tips": [
+  "TA Seattle East in North Bend (140 spaces, I-90 Exit 34) is the biggest listed lot near Seattle and links to Reserve It! parking.",
+  "Pilot #151 and Flying J #1169 share I-5 Exit 99 south of Olympia and list 160 truck spaces between them, with Prime Parking at $20.00 to $22.00 for a semi, as listed on December 10, 2026.",
+  "Pilot Express #1173 on Puyallup Avenue in Tacoma is a fuel stop only; its page lists no truck parking spaces.",
+  "WSDOT's truck parking system shows estimated open spaces up to four hours ahead at the SeaTac and Fort Lewis weigh stations and the Smokey Point and Maytown rest areas, through the Drivewyze and ParkerTruck apps.",
+  "If Snoqualmie Pass closes, Pilot #1195 and ONE9 #965 in Ellensburg (148 spaces combined) are the first big lots east of the pass."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight near Seattle?",
+   "a": "The closest listed options are WSDOT's SeaTac weigh station lot on I-5 at MP 140, TA Seattle East in North Bend (140 spaces, I-90 Exit 34) and Pilot #1103 in Arlington (78 spaces, I-5 Exit 208), checked December 10, 2026."
+  },
+  {
+   "q": "Is there truck parking near Tacoma?",
+   "a": "The SeaTac weigh station (MP 140, between Fife and Federal Way) and the Fort Lewis weigh station (MP 117, near DuPont) are public lots on I-5. The nearest chain stops with parking are the two at Olympia's Exit 99. Pilot Express in Tacoma lists no truck parking."
+  },
+  {
+   "q": "Can I reserve truck parking around Seattle?",
+   "a": "Yes. Pilot and Flying J stops in Arlington, Olympia and Ellensburg list Prime Parking ($18.00 to $22.00 for a semi, as listed on December 10, 2026), and TA Seattle East links to Reserve It! parking."
+  }
+ ]
+}
