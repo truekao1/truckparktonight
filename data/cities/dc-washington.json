@@ -1,0 +1,526 @@
+{
+ "city": "Washington",
+ "state": "DC",
+ "stateName": "District of Columbia",
+ "citySlug": "washington",
+ "lastUpdated": "2026-12-12",
+ "metaDescription": "Overnight truck parking around Washington, DC: TA Jessup (436 spaces), Laurel and Dale City rest areas, TA Baltimore, and Pilot, Flying J and Love's stops at Hagerstown and Ruther Glen, dated.",
+ "intro": "There is no chain truck stop inside Washington or the Capital Beltway, so drivers stage on I-95 north and south of the city. The big lot is TA Baltimore South in Jessup (436 spaces, I-95 Exit 41A); closer in, Maryland's I-95 welcome centers at Laurel and Virginia's truck-only Dale City rest areas offer public spaces. Farther out, Hagerstown (I-70/I-81) and Ruther Glen (I-95 Exit 104) each have clusters of Pilot, Flying J and Love's stops. Counts come from each operator's page or MDOT SHA and VDOT data, checked on December 12, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "TA Baltimore South #0151 (Jessup)",
+   "website": "https://www.ta-petro.com/location/md/ta-baltimore-south/",
+   "address": {
+    "street": "7401 Assateague Drive",
+    "locality": "Jessup",
+    "region": "MD",
+    "postalCode": "20794"
+   },
+   "phone": "410-799-3835",
+   "hours": "Fuel 24/7 (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95 & MD 175, Jessup Exit 41A (between Washington and Baltimore)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "436"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page; the page also lists gated parking"
+    }
+   ],
+   "notes": "The largest listed lot in the Washington–Baltimore corridor. MDOT SHA's truck-parking dataset also lists 436 spaces here. The page lists showers, laundry, a CAT scale, a driver lounge and TA Truck Service (410-709-3870).",
+   "sources": [
+    {
+     "label": "TA Baltimore South location page",
+     "url": "https://www.ta-petro.com/location/md/ta-baltimore-south/"
+    },
+    {
+     "label": "MDOT SHA truck parking locations dataset",
+     "url": "https://maps.roads.maryland.gov/arcgis/rest/services/parking/TruckParking/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Maryland I-95 South Welcome Center (Laurel)",
+   "locationNote": "Southbound I-95 between Exits 38 and 35, near Laurel, Howard County, MD",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Southbound I-95 near Laurel, between Exits 38 and 35 (Howard County)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "44 (MDOT SHA dataset)"
+    }
+   ],
+   "notes": "A public rest area and welcome center; the closest public truck parking on I-95 heading into Washington from the north.",
+   "sources": [
+    {
+     "label": "MDOT SHA truck parking locations dataset",
+     "url": "https://maps.roads.maryland.gov/arcgis/rest/services/parking/TruckParking/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Maryland I-95 North Welcome Center (Laurel)",
+   "locationNote": "Northbound I-95 between Exits 35 and 38, near Laurel, Howard County, MD",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Northbound I-95 near Laurel, between Exits 35 and 38 (Howard County)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "23 (MDOT SHA dataset)"
+    }
+   ],
+   "notes": "The northbound counterpart of the Laurel welcome center.",
+   "sources": [
+    {
+     "label": "MDOT SHA truck parking locations dataset",
+     "url": "https://maps.roads.maryland.gov/arcgis/rest/services/parking/TruckParking/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Dale City Truck-Only Safety Rest Area North (I-95 mile 154)",
+   "locationNote": "Northbound I-95 at mile marker 154, Dale City, Prince William County, VA",
+   "hours": "Open 24 hours a day, 365 days a year (per VDOT)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Northbound I-95 at mile marker 154, Dale City (Prince William County)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "59 RV, bus and truck spaces (VDOT)"
+    }
+   ],
+   "notes": "A truck-only public rest area on the Virginia side, south of the Beltway. VDOT lists picnic areas and vending machines.",
+   "sources": [
+    {
+     "label": "VDOT safety rest areas and welcome centers",
+     "url": "https://www.vdot.virginia.gov/about/our-system/highways/rest-areas/"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Dale City Truck-Only Safety Rest Area South (I-95 mile 154)",
+   "locationNote": "Southbound I-95 at mile marker 154, Dale City, Prince William County, VA",
+   "hours": "Open 24 hours a day, 365 days a year (per VDOT)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Southbound I-95 at mile marker 154, Dale City (Prince William County)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "62 RV, bus and truck spaces (VDOT)"
+    }
+   ],
+   "notes": "Truck-only; the car-only rest areas at mile 155 list no truck spaces.",
+   "sources": [
+    {
+     "label": "VDOT safety rest areas and welcome centers",
+     "url": "https://www.vdot.virginia.gov/about/our-system/highways/rest-areas/"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Manassas Safety Rest Areas (I-66 mile 48)",
+   "locationNote": "I-66 at mile marker 48 (both directions), near Manassas, VA",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-66 at mile marker 48, eastbound and westbound, west of Washington"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "9 eastbound and 9 westbound (VDOT)"
+    }
+   ],
+   "notes": "Small public rest areas, but the only ones VDOT lists on I-66 west of the city.",
+   "sources": [
+    {
+     "label": "VDOT safety rest areas and welcome centers",
+     "url": "https://www.vdot.virginia.gov/about/our-system/highways/rest-areas/"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "New Transit Truck Stop (Millersville)",
+   "locationNote": "Veterans Highway at I-97 Exit 11, Millersville, Anne Arundel County, MD",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Veterans Highway, Exit 11 off I-97, Millersville (Anne Arundel County)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "50 (MDOT SHA dataset)"
+    },
+    {
+     "label": "Parking price",
+     "value": "Paid truck parking only, $25 fee, first come first served, as listed on 2026-12-12 in MDOT SHA's dataset"
+    }
+   ],
+   "notes": "A private lot east of the I-95/I-97 corridor toward Annapolis. We did not find an operator website; details are from the state dataset only, so call ahead.",
+   "sources": [
+    {
+     "label": "MDOT SHA truck parking locations dataset",
+     "url": "https://maps.roads.maryland.gov/arcgis/rest/services/parking/TruckParking/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "TA Baltimore #0216",
+   "website": "https://www.ta-petro.com/location/md/ta-baltimore/",
+   "address": {
+    "street": "5501 O'Donnell Street",
+    "locality": "Baltimore",
+    "region": "MD",
+    "postalCode": "21224"
+   },
+   "phone": "410-633-4611",
+   "hours": "Fuel 24/7 (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 57 (east Baltimore, about 45 miles from Washington)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "181"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve-It! truck parking link on the location page"
+    }
+   ],
+   "notes": "The page lists a CAT scale, laundry, a driver lounge and TA Truck Service (410-650-5021). MDOT SHA's dataset also lists 181 spaces, open 24/7.",
+   "sources": [
+    {
+     "label": "TA Baltimore location page",
+     "url": "https://www.ta-petro.com/location/md/ta-baltimore/"
+    },
+    {
+     "label": "MDOT SHA truck parking locations dataset",
+     "url": "https://maps.roads.maryland.gov/arcgis/rest/services/parking/TruckParking/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Maryland I-70 Welcome Centers (Frederick County)",
+   "locationNote": "I-70 between Exits 35 and 42 (both directions), Frederick County, MD",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70 between Exits 35 and 42, eastbound and westbound (Frederick County)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "26 eastbound, 23 westbound (MDOT SHA dataset)"
+    }
+   ],
+   "notes": "Public welcome centers west of Frederick on the I-70 approach from Hagerstown.",
+   "sources": [
+    {
+     "label": "MDOT SHA truck parking locations dataset",
+     "url": "https://maps.roads.maryland.gov/arcgis/rest/services/parking/TruckParking/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Pilot Travel Center #150 (Hagerstown)",
+   "website": "https://pilotcompany.com/locations/us/md/hagerstown/11633-greencastle-pike",
+   "address": {
+    "street": "11633 Greencastle Pike",
+    "locality": "Hagerstown",
+    "region": "MD",
+    "postalCode": "21740"
+   },
+   "phone": "(301) 582-9004",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 24 (about 70 miles north-west of Washington)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "90 (amenities list); the page also says 50 general parking spaces plus 40 Prime Parking reservable spaces"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $18.00, as listed on 2026-12-12"
+    }
+   ],
+   "notes": "The page lists 8 showers, Subway and Cinnabon.",
+   "sources": [
+    {
+     "label": "Pilot #150 location page",
+     "url": "https://pilotcompany.com/locations/us/md/hagerstown/11633-greencastle-pike"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Pilot Travel Center #179 (Hagerstown)",
+   "website": "https://pilotcompany.com/locations/us/md/hagerstown/16921-halfway-blvd",
+   "address": {
+    "street": "16921 Halfway Blvd",
+    "locality": "Hagerstown",
+    "region": "MD",
+    "postalCode": "21740"
+   },
+   "phone": "(301) 582-6111",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-81, Exit 5B"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "85 (amenities list); the page also says 55 general parking spaces plus 35 Prime Parking reservable spaces"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $20.00, bobtail $7.00, as listed on 2026-12-12"
+    }
+   ],
+   "notes": "The page notes store enhancements underway with some amenities temporarily unavailable. It lists a service center and Southern Tire Mart at (301) 582-9041.",
+   "sources": [
+    {
+     "label": "Pilot #179 location page",
+     "url": "https://pilotcompany.com/locations/us/md/hagerstown/16921-halfway-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Love's Travel Stop #682 (Hagerstown)",
+   "website": "https://www.loves.com/locations/md/hagerstown/loves-travel-stop-hagerstown-682",
+   "address": {
+    "street": "14188 Perini Ave",
+    "locality": "Hagerstown",
+    "region": "MD",
+    "postalCode": "21742"
+   },
+   "phone": "(301) 393-3740",
+   "hours": "Store open 24 hours; truck care open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-81, Exit 10A"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "84 (Love's page); MDOT SHA's dataset lists 70"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "MDOT SHA notes parking here is first come, first served with no reserved truck parking.",
+   "sources": [
+    {
+     "label": "Love's #682 location page",
+     "url": "https://www.loves.com/locations/md/hagerstown/loves-travel-stop-hagerstown-682"
+    },
+    {
+     "label": "MDOT SHA truck parking locations dataset",
+     "url": "https://maps.roads.maryland.gov/arcgis/rest/services/parking/TruckParking/FeatureServer/0"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Flying J Travel Center #876 (Ruther Glen)",
+   "website": "https://pilotcompany.com/locations/us/va/ruther-glen/23866-rogers-clark-blvd",
+   "address": {
+    "street": "23866 Rogers Clark Blvd",
+    "locality": "Ruther Glen",
+    "region": "VA",
+    "postalCode": "22546"
+   },
+   "phone": "(804) 448-3077",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 104 (Carmel Church, about 75 miles south of Washington)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "250 (amenities list); the page also says 187 general parking spaces plus 63 Prime Parking reservable spaces"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $22.00, as listed on 2026-12-12"
+    }
+   ],
+   "notes": "One of four truck stops at Exit 104. The page lists 22 showers, Wendy's, Cinnabon, and a service center/Southern Tire Mart at (833) 260-7867.",
+   "sources": [
+    {
+     "label": "Flying J #876 location page",
+     "url": "https://pilotcompany.com/locations/us/va/ruther-glen/23866-rogers-clark-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Pilot Travel Center #749 (Ruther Glen)",
+   "website": "https://pilotcompany.com/locations/us/va/ruther-glen/24279-rogers-clark-blvd",
+   "address": {
+    "street": "24279 Rogers Clark Blvd",
+    "locality": "Ruther Glen",
+    "region": "VA",
+    "postalCode": "22546"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 104"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "199 (amenities list); the page also says 203 general parking spaces plus 21 Prime Parking reservable spaces"
+    },
+    {
+     "label": "Reserved rate",
+     "value": "Prime Parking semi $18.00, as listed on 2026-12-12"
+    }
+   ],
+   "notes": "The page lists 15 showers, Cinnabon and Denny's. No phone number is shown on the page.",
+   "sources": [
+    {
+     "label": "Pilot #749 location page",
+     "url": "https://pilotcompany.com/locations/us/va/ruther-glen/24279-rogers-clark-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Love's Travel Stop #435 (Ruther Glen)",
+   "website": "https://www.loves.com/locations/va/ruther-glen/loves-travel-stop-ruther-glen-435",
+   "address": {
+    "street": "23845 Rogers Clark Blvd.",
+    "locality": "Ruther Glen",
+    "region": "VA",
+    "postalCode": "22546"
+   },
+   "phone": "(804) 448-0102",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 104"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "52"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Love's #435 location page",
+     "url": "https://www.loves.com/locations/va/ruther-glen/loves-travel-stop-ruther-glen-435"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Mr. Fuel Travel Center #753 (Ruther Glen)",
+   "website": "https://pilotcompany.com/locations/us/va/ruther-glen/23818-rogers-clark-blvd",
+   "address": {
+    "street": "23818 Rogers Clark Blvd",
+    "locality": "Ruther Glen",
+    "region": "VA",
+    "postalCode": "22546"
+   },
+   "phone": "(804) 448-0410",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 104"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "35 truck and bobtail spaces (no Prime Parking listed)"
+    }
+   ],
+   "notes": "A smaller Pilot-network stop; the page lists 4 showers.",
+   "sources": [
+    {
+     "label": "Mr. Fuel #753 location page",
+     "url": "https://pilotcompany.com/locations/us/va/ruther-glen/23818-rogers-clark-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  },
+  {
+   "name": "Caroline Safety Rest Area South (Ladysmith, I-95 mile 107)",
+   "locationNote": "Southbound I-95 at mile marker 107, near Ladysmith, Caroline County, VA",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Southbound I-95 at mile marker 107, near Ladysmith (Caroline County)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "45 (VDOT)"
+    }
+   ],
+   "notes": "A public rest area just north of the Exit 104 truck stops, useful when those lots fill.",
+   "sources": [
+    {
+     "label": "VDOT safety rest areas and welcome centers",
+     "url": "https://www.vdot.virginia.gov/about/our-system/highways/rest-areas/"
+    }
+   ],
+   "lastChecked": "2026-12-12"
+  }
+ ],
+ "tips": [
+  "TA Baltimore South in Jessup (I-95 Exit 41A) lists 436 truck spaces and Reserve-It! parking; it is the largest listed lot between Washington and Baltimore.",
+  "Coming up I-95 from the south, the Dale City truck-only rest areas at mile 154 list 59 (northbound) and 62 (southbound) spaces; the car-only areas at mile 155 have none.",
+  "Ruther Glen (I-95 Exit 104) has four stops together: Flying J #876 (250), Pilot #749 (199), Love's #435 (52) and Mr. Fuel #753 (35). Prime Parking was $18.00–$22.00 for a semi, as listed on December 12, 2026.",
+  "On the I-70/I-81 side, Hagerstown has Pilot #150 and #179 and Love's #682, each with roughly 85–90 spaces.",
+  "We found no truck stop inside the Beltway; the closest public truck spaces are the Laurel welcome centers on I-95 (44 southbound, 23 northbound)."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight near Washington, DC?",
+   "a": "The largest listed lot is TA Baltimore South in Jessup, MD (436 spaces, I-95 Exit 41A). Public options closer in are the Maryland I-95 welcome centers at Laurel (44 southbound, 23 northbound) and Virginia's Dale City truck-only rest areas on I-95 (59 northbound, 62 southbound), checked December 12, 2026."
+  },
+  {
+   "q": "Are there truck stops inside Washington, DC?",
+   "a": "We found no chain truck stop inside the city or the Capital Beltway. The nearest chain stops are TA Jessup and TA Baltimore to the north-east, and the Pilot, Flying J and Love's clusters at Hagerstown, MD and Ruther Glen, VA, each about 70–75 miles out."
+  },
+  {
+   "q": "Can I reserve truck parking near Washington, DC?",
+   "a": "TA Baltimore South and TA Baltimore link to Reserve-It! parking. Pilot and Flying J list Prime Parking at Hagerstown #150 ($18.00) and #179 ($20.00) and at Ruther Glen #749 ($18.00) and #876 ($22.00) for a semi, as listed on December 12, 2026."
+  }
+ ]
+}
