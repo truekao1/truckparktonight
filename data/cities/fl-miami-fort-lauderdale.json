@@ -1,0 +1,471 @@
+{
+ "city": "Miami–Fort Lauderdale",
+ "state": "FL",
+ "stateName": "Florida",
+ "citySlug": "miami-fort-lauderdale",
+ "lastUpdated": "2026-12-13",
+ "metaDescription": "Overnight truck parking around Miami and Fort Lauderdale: TA Express Hialeah Gardens (87 spaces) and Medley (58), Florida 595 Truck Stop, Pompano Beach plaza, Alligator Alley rest areas and the Fort Pierce cluster, dated.",
+ "intro": "South Florida is short on truck parking: FDOT District 4 estimates an unmet need of about 1,500 spaces in Broward and Palm Beach counties. Inside Miami-Dade, the listed chain lots are TA Express Hialeah Gardens (87 spaces), Medley (58) and Miami Gardens (14), plus Pilot #874 on Tamiami Trail (26). Around Fort Lauderdale there is the paid Florida 595 Truck Stop and the public Pompano Beach Turnpike plaza and Alligator Alley rest areas. The big chain lots are about 125 miles north at Fort Pierce (I-95 Exits 129 and 131). Counts come from each operator's page or FDOT studies, checked on December 13, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "TA Express Hialeah Gardens #0558",
+   "website": "https://www.ta-petro.com/location/fl/ta-express-hialeah-gardens/",
+   "address": {
+    "street": "9101 W. Okeechobee Road",
+    "locality": "Hialeah Gardens",
+    "region": "FL",
+    "postalCode": "33016"
+   },
+   "phone": "786-561-2136",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "US 27 (Okeechobee Road), north-west Miami-Dade"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "87"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    }
+   ],
+   "notes": "The largest listed chain lot inside Miami-Dade. The page lists a laundry room and a CAT scale; the FillUP food counter is listed 6:00 AM - 6:00 PM daily.",
+   "sources": [
+    {
+     "label": "TA Express Hialeah Gardens location page",
+     "url": "https://www.ta-petro.com/location/fl/ta-express-hialeah-gardens/"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "TA Express Medley #0556",
+   "website": "https://www.ta-petro.com/location/fl/ta-express-medley/",
+   "address": {
+    "street": "12200 NW South River Drive",
+    "locality": "Medley",
+    "region": "FL",
+    "postalCode": "33178"
+   },
+   "phone": "786-697-6329",
+   "facts": [
+    {
+     "label": "Area",
+     "value": "Medley industrial district, west of Miami International Airport"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "58"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    }
+   ],
+   "notes": "Sits in the Medley warehouse belt near the Miami River. The page lists a laundry room; Miss J's Café is listed 6:00 AM - 8:00 PM daily.",
+   "sources": [
+    {
+     "label": "TA Express Medley location page",
+     "url": "https://www.ta-petro.com/location/fl/ta-express-medley/"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "TA Express Miami Gardens #0517",
+   "website": "https://www.ta-petro.com/location/fl/ta-express-miami-gardens/",
+   "address": {
+    "street": "16650 NW 27th Avenue",
+    "locality": "Miami Gardens",
+    "region": "FL",
+    "postalCode": "33054"
+   },
+   "phone": "786-770-5818",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "State Hwy 826 (Palmetto Expressway) area, NW 27th Avenue"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "14"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    }
+   ],
+   "notes": "A small lot in north Miami-Dade; with 14 listed spaces it fills quickly. The page lists Subway, Wingstop, Starbucks and Charleys counters.",
+   "sources": [
+    {
+     "label": "TA Express Miami Gardens location page",
+     "url": "https://www.ta-petro.com/location/fl/ta-express-miami-gardens/"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Pilot Dealer #874 (Miami, Tamiami Trail)",
+   "website": "https://pilotcompany.com/locations/us/fl/miami/17696-sw-8th-st",
+   "address": {
+    "street": "17696 SW 8th St",
+    "locality": "Miami",
+    "region": "FL",
+    "postalCode": "33194"
+   },
+   "phone": "(305) 553-4594",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "US-41 (Tamiami Trail) & FL-997 (Krome Avenue)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "26 general parking spaces"
+    }
+   ],
+   "notes": "On the western edge of Miami-Dade where Tamiami Trail meets Krome Avenue. The page lists showers, a CAT scale and a truck wash; no Prime Parking is listed.",
+   "sources": [
+    {
+     "label": "Pilot location page",
+     "url": "https://pilotcompany.com/locations/us/fl/miami/17696-sw-8th-st"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Florida 595 Truck Stop (Davie)",
+   "website": "https://www.595truckstop.com/",
+   "address": {
+    "street": "2705 Burris Road",
+    "locality": "Davie",
+    "region": "FL",
+    "postalCode": "33314"
+   },
+   "phone": "(954) 357-1480",
+   "hours": "Convenience store and fuel open 24 hours, 7 days a week (per contact page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-595, Florida's Turnpike & SR 441 interchange (Broward County)"
+    },
+    {
+     "label": "Parking price",
+     "value": "$32 per day or $915 per month, as listed on 2026-12-13"
+    },
+    {
+     "label": "Reservable",
+     "value": "Online booking; the site says pre-payment holds your place in line but does not guarantee entry if at capacity"
+    }
+   ],
+   "notes": "An independent paid lot near Fort Lauderdale with 24/7 surveillance, showers, laundry, a repair shop (7:00 AM - 8:00 PM daily) and a diner. The site asks drivers to call to confirm availability. No space count is published.",
+   "sources": [
+    {
+     "label": "Florida 595 Truck Stop parking page",
+     "url": "https://www.595truckstop.com/parking"
+    },
+    {
+     "label": "Florida 595 Truck Stop contact page",
+     "url": "https://www.595truckstop.com/contact"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Pompano Beach Service Plaza (Florida's Turnpike MP 65)",
+   "website": "https://floridasturnpike.com/traveler-resources/service-plazas/pompano-beach/",
+   "locationNote": "Florida's Turnpike Milepost 65, Pompano Beach, Broward County, FL",
+   "phone": "954-691-2732",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Florida's Turnpike, Milepost 65 (both directions), Broward County"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "40 (FDOT 2024 statewide truck parking study)"
+    }
+   ],
+   "notes": "Public, free parking on the Turnpike. FDOT's study found it over capacity all day, with night-time demand close to 2.5 times its 40 spaces, so arrive early.",
+   "sources": [
+    {
+     "label": "Florida's Turnpike Pompano Beach plaza page",
+     "url": "https://floridasturnpike.com/traveler-resources/service-plazas/pompano-beach/"
+    },
+    {
+     "label": "FDOT Florida Truck Parking Study 2024",
+     "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/tpas/co/2024_fdot_statewide_truck_parking_report_final.pdf?sfvrsn=8f71f384_1"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Alligator Alley Northbound Rest Area (I-75)",
+   "locationNote": "Northbound I-75 (Alligator Alley), Broward County, FL",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Northbound I-75 (Alligator Alley), Broward County"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "59 (FDOT 2024 statewide truck parking study)"
+    }
+   ],
+   "notes": "Public rest area on the Everglades stretch of I-75 west of Fort Lauderdale. FDOT found average use stayed under 25% through the day, so it is often the easiest public spot in South Florida.",
+   "sources": [
+    {
+     "label": "FDOT Florida Truck Parking Study 2024",
+     "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/tpas/co/2024_fdot_statewide_truck_parking_report_final.pdf?sfvrsn=8f71f384_1"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Alligator Alley Southbound Rest Area (I-75)",
+   "locationNote": "Southbound I-75 (Alligator Alley), Broward County, FL",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Southbound I-75 (Alligator Alley), Broward County"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "60 (FDOT District 4 study)"
+    }
+   ],
+   "notes": "The southbound side is much busier than the northbound one: FDOT District 4 measured peak demand of 61 trucks for 60 spaces (102%).",
+   "sources": [
+    {
+     "label": "FDOT District 4 Truck Parking Supply and Demand Analysis (Dec 2025)",
+     "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/tpas/d4/fdot-d4-truck-parking-supply-and-demand-analysis_2025.pdf?sfvrsn=86b26bef_1"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Pilot Travel Center #1046 (South Bay)",
+   "website": "https://pilotcompany.com/locations/us/fl/south-bay/210-us-27",
+   "address": {
+    "street": "210 US-27",
+    "locality": "South Bay",
+    "region": "FL",
+    "postalCode": "33493"
+   },
+   "phone": "(561) 996-1740",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "US-27 & FL-80, south shore of Lake Okeechobee"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "24 general parking spaces"
+    }
+   ],
+   "notes": "About 80 miles north-west of Miami on the US-27 produce and sugar route. The page lists showers, a CAT scale and public laundry.",
+   "sources": [
+    {
+     "label": "Pilot location page",
+     "url": "https://pilotcompany.com/locations/us/fl/south-bay/210-us-27"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Martin County I-95 Southbound Rest Area (#40402)",
+   "locationNote": "Southbound I-95, Martin County, FL",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Southbound I-95, Martin County"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "85 (FDOT District 4 study)"
+    }
+   ],
+   "notes": "The largest public lot on I-95 between Fort Pierce and Miami, but FDOT measured peak demand at 127% of capacity.",
+   "sources": [
+    {
+     "label": "FDOT District 4 Truck Parking Supply and Demand Analysis (Dec 2025)",
+     "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/tpas/d4/fdot-d4-truck-parking-supply-and-demand-analysis_2025.pdf?sfvrsn=86b26bef_1"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Martin County I-95 Northbound Rest Area (#40401)",
+   "locationNote": "Northbound I-95, Martin County, FL",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Northbound I-95, Martin County"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "60 (FDOT District 4 study)"
+    }
+   ],
+   "notes": "Public rest area for northbound trucks leaving South Florida; FDOT measured peak use at 75%.",
+   "sources": [
+    {
+     "label": "FDOT District 4 Truck Parking Supply and Demand Analysis (Dec 2025)",
+     "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/tpas/d4/fdot-d4-truck-parking-supply-and-demand-analysis_2025.pdf?sfvrsn=86b26bef_1"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Flying J Travel Center #622 (Fort Pierce)",
+   "website": "https://pilotcompany.com/locations/us/fl/fort-pierce/100-n-kings-hwy",
+   "address": {
+    "street": "100 N Kings Hwy",
+    "locality": "Fort Pierce",
+    "region": "FL",
+    "postalCode": "34945"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 131"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "156 listed (the page also says 112 general spaces and 47 Prime Parking spaces)"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "$18.00 for a semi, as listed on 2026-12-13"
+    }
+   ],
+   "notes": "The biggest chain lot on the page, about 125 miles north of Miami where I-95 meets Florida's Turnpike. The page lists 15 showers and a CAT scale.",
+   "sources": [
+    {
+     "label": "Pilot location page",
+     "url": "https://pilotcompany.com/locations/us/fl/fort-pierce/100-n-kings-hwy"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Love's Travel Stop #467 (Fort Pierce)",
+   "website": "https://www.loves.com/locations/fl/fort-pierce/loves-travel-stop-fort-pierce-467",
+   "address": {
+    "street": "200 S Kings Hwy",
+    "locality": "Fort Pierce",
+    "region": "FL",
+    "postalCode": "34945"
+   },
+   "phone": "(772) 489-0363",
+   "hours": "Store open 24 hours; Truck Care open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 131"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "130"
+    }
+   ],
+   "notes": "Next door to Flying J #622 at Exit 131. The page lists 5 showers, CAT scales, laundry and tire service.",
+   "sources": [
+    {
+     "label": "Love's location page",
+     "url": "https://www.loves.com/locations/fl/fort-pierce/loves-travel-stop-fort-pierce-467"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Pilot Travel Center #90 (Fort Pierce)",
+   "website": "https://pilotcompany.com/locations/us/fl/fort-pierce/7300-okeechobee-rd",
+   "address": {
+    "street": "7300 Okeechobee Rd",
+    "locality": "Fort Pierce",
+    "region": "FL",
+    "postalCode": "34945"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 129"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "100 (86 general plus 14 Prime Parking spaces)"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "$20.00 for a semi, as listed on 2026-12-13"
+    }
+   ],
+   "notes": "At Exit 129, two exits south of the Flying J and Love's cluster. The page lists 7 showers and a CAT scale.",
+   "sources": [
+    {
+     "label": "Pilot location page",
+     "url": "https://pilotcompany.com/locations/us/fl/fort-pierce/7300-okeechobee-rd"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  },
+  {
+   "name": "Love's Travel Stop #415 (Fort Pierce)",
+   "website": "https://www.loves.com/locations/fl/fort-pierce/loves-travel-stop-fort-pierce-415",
+   "address": {
+    "street": "7150 Okeechobee Rd.",
+    "locality": "Fort Pierce",
+    "region": "FL",
+    "postalCode": "34945"
+   },
+   "phone": "(772) 460-5777",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 129"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "87"
+    }
+   ],
+   "notes": "Beside Pilot #90 at Exit 129. The page lists 5 showers, CAT scales and laundry.",
+   "sources": [
+    {
+     "label": "Love's location page",
+     "url": "https://www.loves.com/locations/fl/fort-pierce/loves-travel-stop-fort-pierce-415"
+    }
+   ],
+   "lastChecked": "2026-12-13"
+  }
+ ],
+ "tips": [
+  "Inside Miami-Dade, TA Express Hialeah Gardens (US 27, 87 spaces) and TA Express Medley (58) are the largest listed lots, and both link to Reserve It! parking.",
+  "Florida 595 Truck Stop in Davie charges $32 per day ($915 per month), as listed on December 13, 2026; pre-paying holds your place in line but does not guarantee a spot, so call (954) 357-1480 first.",
+  "The Pompano Beach Turnpike plaza (MP 65) has only 40 public spaces and FDOT found it over capacity all day; the northbound Alligator Alley rest area on I-75 (59 spaces) was far less used.",
+  "Heading north on I-95, the Martin County rest areas (85 southbound, 60 northbound) come before the Fort Pierce cluster, where Flying J #622 (156), Love's #467 (130), Pilot #90 (100) and Love's #415 (87) sit at Exits 129 and 131.",
+  "Pilot and Flying J list Prime Parking at Fort Pierce: $18.00 at Flying J #622 and $20.00 at Pilot #90 for a semi, as listed on December 13, 2026."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight in Miami?",
+   "a": "The largest listed lots inside Miami-Dade are TA Express Hialeah Gardens on US 27 (87 spaces), TA Express Medley (58), Pilot #874 on Tamiami Trail at Krome Avenue (26) and TA Express Miami Gardens (14), checked December 13, 2026."
+  },
+  {
+   "q": "Is there free public truck parking near Fort Lauderdale?",
+   "a": "Yes, but it is limited. The Pompano Beach service plaza on Florida's Turnpike (MP 65) has 40 spaces and the Alligator Alley rest areas on I-75 have 59 (northbound) and 60 (southbound), according to FDOT studies. FDOT found Pompano Beach full most of the day."
+  },
+  {
+   "q": "Can I reserve truck parking around Miami?",
+   "a": "The three TA Express locations link to Reserve It! parking, and Florida 595 Truck Stop takes online bookings at $32 per day. Pilot and Flying J Prime Parking is listed at Fort Pierce: $18.00 at Flying J #622 and $20.00 at Pilot #90, as listed on December 13, 2026."
+  }
+ ]
+}
