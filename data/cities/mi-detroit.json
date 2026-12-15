@@ -1,0 +1,422 @@
+{
+ "city": "Detroit",
+ "state": "MI",
+ "stateName": "Michigan",
+ "citySlug": "detroit",
+ "lastUpdated": "2026-12-14",
+ "metaDescription": "Overnight truck parking around Detroit: Flying J Woodhaven (254 spaces), Pilot, TA and Love's stops on I-75 at Monroe, I-94 at Dexter and St. Clair, US-23 at Milan and Ottawa Lake, and I-69 near Port Huron, dated.",
+ "intro": "Detroit has no chain truck stop downtown, so drivers park on the main interstates outside the city. The closest big lot is Flying J #895 in Woodhaven, about 20 miles south on I-75 (254 spaces). Farther south, Monroe has TA, Pilot and Love's stops at I-75 Exits 15 and 18. West of Ann Arbor, Exit 167 on I-94 in Dexter has TA Ann Arbor (203 spaces) and Pilot #21. US-23 has Love's in Milan and Pilot in Ottawa Lake, and toward Port Huron there are Love's in St. Clair (I-94) and Pilot in Smiths Creek (I-69). Counts and prices come from each operator's location page, checked on December 14, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "Flying J Travel Center #895 (Woodhaven)",
+   "website": "https://pilotcompany.com/locations/us/mi/woodhaven/21055-west-rd",
+   "address": {
+    "street": "21055 West Rd",
+    "locality": "Woodhaven",
+    "region": "MI",
+    "postalCode": "48183"
+   },
+   "phone": "(313) 524-9985",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-75, Exit 32A/B"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "254 truck parking spaces (amenities list)"
+    },
+    {
+     "label": "Showers",
+     "value": "11"
+    }
+   ],
+   "notes": "The biggest and closest listed lot to Detroit, on I-75 Downriver about 20 miles south of downtown. The parking section lists 254 general spaces and no Prime Parking.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #895 location page",
+     "url": "https://pilotcompany.com/locations/us/mi/woodhaven/21055-west-rd"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Pilot Travel Center #284 (Monroe)",
+   "website": "https://pilotcompany.com/locations/us/mi/monroe/1200-nadeau-rd",
+   "address": {
+    "street": "1200 Nadeau Rd",
+    "locality": "Monroe",
+    "region": "MI",
+    "postalCode": "48162"
+   },
+   "phone": "(734) 457-3500",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-75, Exit 18"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "60 truck parking spaces (amenities list); the parking section lists 45 general spaces plus 15 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "15 reservable Prime Parking spaces; semi price $18.00, as listed on Dec 14, 2026"
+    }
+   ],
+   "notes": "At I-75 Exit 18 (Nadeau Road), across the exit from Love's #645.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #284 location page",
+     "url": "https://pilotcompany.com/locations/us/mi/monroe/1200-nadeau-rd"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Love's Travel Stop #645 (Frenchtown)",
+   "website": "https://www.loves.com/locations/mi/frenchtown/loves-travel-stop-frenchtown-645",
+   "address": {
+    "street": "1609 Nadeau Rd",
+    "locality": "Frenchtown",
+    "region": "MI",
+    "postalCode": "48161"
+   },
+   "phone": "(734) 289-4111",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-75, Exit 18 (Nadeau Rd)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "85"
+    },
+    {
+     "label": "Showers",
+     "value": "6"
+    }
+   ],
+   "notes": "Shares I-75 Exit 18 with Pilot #284; the page also lists truck care open 24 hours.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #645 location page",
+     "url": "https://www.loves.com/locations/mi/frenchtown/loves-travel-stop-frenchtown-645"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Pilot Travel Center #24 (Monroe)",
+   "website": "https://pilotcompany.com/locations/us/mi/monroe/1100-n-dixie-hwy",
+   "address": {
+    "street": "1100 N Dixie Hwy",
+    "locality": "Monroe",
+    "region": "MI",
+    "postalCode": "48162"
+   },
+   "phone": "(734) 242-9650",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-75, Exit 15"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "20 truck parking spaces (amenities list); 20 general parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "3"
+    }
+   ],
+   "notes": "A small lot at I-75 Exit 15; TA Monroe is at the same exit with far more space.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #24 location page",
+     "url": "https://pilotcompany.com/locations/us/mi/monroe/1100-n-dixie-hwy"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "TA Monroe",
+   "website": "https://www.ta-petro.com/location/mi/ta-monroe/",
+   "address": {
+    "street": "1255 N Dixie Hwy",
+    "locality": "Monroe",
+    "region": "MI",
+    "postalCode": "48162-5228"
+   },
+   "phone": "734-384-7952",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-75, Exit 15"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "156 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    },
+    {
+     "label": "Truck service",
+     "value": "TA Truck Service, 734-393-4089 (3 bays)"
+    }
+   ],
+   "notes": "On I-75 at Exit 15 in Monroe, between Detroit and Toledo. The page says fuel is available 24/7.",
+   "sources": [
+    {
+     "label": "TA Monroe location page",
+     "url": "https://www.ta-petro.com/location/mi/ta-monroe/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Pilot Travel Center #26 (Ottawa Lake)",
+   "website": "https://pilotcompany.com/locations/us/mi/ottawa-lake/6158-us-223",
+   "address": {
+    "street": "6158 US-223",
+    "locality": "Ottawa Lake",
+    "region": "MI",
+    "postalCode": "49267"
+   },
+   "phone": "(734) 854-1772",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "US-23/223, Exit 5"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "230 truck parking spaces (amenities list); the parking section lists 217 general spaces plus 13 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "8"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "13 reservable Prime Parking spaces; semi price $18.00, as listed on Dec 14, 2026"
+    }
+   ],
+   "notes": "On US-23 just north of Toledo, about an hour from Detroit; the largest Pilot lot in southeast Michigan.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #26 location page",
+     "url": "https://pilotcompany.com/locations/us/mi/ottawa-lake/6158-us-223"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Love's Travel Stop #757 (Milan)",
+   "website": "https://www.loves.com/locations/mi/milan/loves-travel-stop-milan-757",
+   "address": {
+    "street": "14137 Plank Road",
+    "locality": "Milan",
+    "region": "MI",
+    "postalCode": "48160"
+   },
+   "phone": "(734) 439-7406",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "US-23, Exit 25 (Plank Road)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "95"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "On US-23 between Ann Arbor and Toledo, a good option for drivers avoiding I-75.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #757 location page",
+     "url": "https://www.loves.com/locations/mi/milan/loves-travel-stop-milan-757"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Pilot Travel Center #21 (Dexter)",
+   "website": "https://pilotcompany.com/locations/us/mi/dexter/750-baker-rd",
+   "address": {
+    "street": "750 Baker Rd",
+    "locality": "Dexter",
+    "region": "MI",
+    "postalCode": "48130"
+   },
+   "phone": "(734) 426-4618",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-94, Exit 167"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "80 truck parking spaces (amenities list); the parking section lists 66 general spaces plus 14 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "3"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "14 reservable Prime Parking spaces; semi price $18.00, as listed on Dec 14, 2026"
+    }
+   ],
+   "notes": "On I-94 at Baker Road west of Ann Arbor, about 45 miles from downtown Detroit; TA Ann Arbor is at the same exit.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #21 location page",
+     "url": "https://pilotcompany.com/locations/us/mi/dexter/750-baker-rd"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "TA Ann Arbor (Dexter)",
+   "website": "https://www.ta-petro.com/location/mi/ta-ann-arbor/",
+   "address": {
+    "street": "200 Baker Road",
+    "locality": "Dexter",
+    "region": "MI",
+    "postalCode": "48130-1505"
+   },
+   "phone": "734-426-3951",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-94, Exit 167"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "203 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    },
+    {
+     "label": "Truck service",
+     "value": "TA Truck Service, 734-436-1766 (3 bays)"
+    }
+   ],
+   "notes": "The largest lot on I-94 west of Detroit, at Exit 167 with Pilot #21. The page says fuel is available 24/7.",
+   "sources": [
+    {
+     "label": "TA Ann Arbor location page",
+     "url": "https://www.ta-petro.com/location/mi/ta-ann-arbor/"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Love's Travel Stop #745 (St. Clair)",
+   "website": "https://www.loves.com/locations/mi/st.-clair/loves-travel-stop-st.-clair-745",
+   "address": {
+    "street": "1336 Wadhams Road",
+    "locality": "St. Clair",
+    "region": "MI",
+    "postalCode": "48079"
+   },
+   "phone": "(810) 326-4173",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-94, Exit 262 (Wadhams Rd)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "106"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "On I-94 north of Detroit toward Port Huron and the Blue Water Bridge; the page also lists 6 back-in RV spaces.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #745 location page",
+     "url": "https://www.loves.com/locations/mi/st.-clair/loves-travel-stop-st.-clair-745"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  },
+  {
+   "name": "Pilot Travel Center #596 (Smiths Creek)",
+   "website": "https://pilotcompany.com/locations/us/mi/smiths-creek/2424-wadhams-rd",
+   "address": {
+    "street": "2424 Wadhams Rd",
+    "locality": "Smiths Creek",
+    "region": "MI",
+    "postalCode": "48074"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-69, Exit 196"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "65 truck parking spaces (amenities list); the parking section lists 55 general spaces plus 10 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "10 reservable Prime Parking spaces; semi price $15.00, as listed on Dec 14, 2026"
+    }
+   ],
+   "notes": "On I-69 near Port Huron, the last Pilot lot before the Blue Water Bridge to Canada. The page does not list a phone number.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #596 location page",
+     "url": "https://pilotcompany.com/locations/us/mi/smiths-creek/2424-wadhams-rd"
+    }
+   ],
+   "lastChecked": "2026-12-14"
+  }
+ ],
+ "tips": [
+  "Flying J #895 in Woodhaven (I-75 Exit 32) lists 254 truck spaces, the most close to the city, but it has no reservable Prime Parking.",
+  "To reserve near Detroit, Pilot Monroe #284, Dexter #21 and Ottawa Lake #26 list Prime Parking at $18.00 for a semi, and Smiths Creek #596 at $15.00, as listed on December 14, 2026; TA Monroe and TA Ann Arbor link to Reserve It!",
+  "I-75 Exits 15 and 18 in Monroe have four stops between them (TA 156, Love's 85, Pilot #284 60, Pilot #24 20).",
+  "Heading to Canada over the Blue Water Bridge, Love's St. Clair (I-94 Exit 262) and Pilot Smiths Creek (I-69 Exit 196) are the last big lots before Port Huron."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight near Detroit?",
+   "a": "The closest large lot is Flying J #895 in Woodhaven on I-75 (254 spaces). Others are TA Ann Arbor in Dexter on I-94 (203), TA Monroe on I-75 (156) and Pilot Ottawa Lake on US-23 (230), all checked December 14, 2026."
+  },
+  {
+   "q": "Can I reserve truck parking near Detroit?",
+   "a": "Yes. Pilot #284 Monroe, #21 Dexter and #26 Ottawa Lake list Prime Parking at $18.00 for a semi, and Pilot #596 Smiths Creek at $15.00, as listed on December 14, 2026. TA Monroe and TA Ann Arbor link to Reserve It! parking."
+  }
+ ]
+}
