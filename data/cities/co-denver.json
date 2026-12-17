@@ -1,0 +1,347 @@
+{
+ "city": "Denver",
+ "state": "CO",
+ "stateName": "Colorado",
+ "citySlug": "denver",
+ "lastUpdated": "2026-12-16",
+ "metaDescription": "Overnight truck parking around Denver: TA Commerce City (224 spaces) and TA Wheat Ridge on I-70, Flying J Aurora, Love's Bennett (200), plus Pilot and Love's in Hudson and Brighton and I-25 stops at Johnstown and Berthoud, dated.",
+ "intro": "Denver's biggest truck lots sit on I-70. TA Commerce City at the I-70/I-270 interchange lists 224 truck spaces, the most inside the metro, and TA Wheat Ridge on the west side lists 116. East of town, Flying J #619 in Aurora (Exit 285) lists 149 spaces including reservable Prime Parking, and Love's #300 in Bennett (Exit 304) lists 200. Northeast on I-76 are Love's #377 and Pilot #1382 in Hudson, with Love's #838 on US-85 in Brighton. North on I-25, Love's Berthoud and Petro Johnson's Corner in Johnstown cover the Fort Collins–Loveland side. Counts and prices come from each operator's location page, checked on December 16, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "TA Commerce City #0148",
+   "website": "https://www.ta-petro.com/location/co/ta-commerce-city/",
+   "address": {
+    "street": "5101 Quebec Street",
+    "locality": "Commerce City",
+    "region": "CO",
+    "postalCode": "80022-4860"
+   },
+   "phone": "303-286-0123",
+   "hours": "Fuel 24/7 (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70/I-270, Exit 278 (Quebec St. Exit)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "224 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    },
+    {
+     "label": "Truck service",
+     "value": "303-285-2552"
+    }
+   ],
+   "notes": "The largest listed lot inside the Denver metro, just north of I-70 at Quebec St., a few miles from downtown. The page also lists laundry and showers.",
+   "sources": [
+    {
+     "label": "TA Commerce City location page",
+     "url": "https://www.ta-petro.com/location/co/ta-commerce-city/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "TA Wheat Ridge #0174",
+   "website": "https://www.ta-petro.com/location/co/ta-wheat-ridge/",
+   "address": {
+    "street": "12151 West 44th Avenue",
+    "locality": "Wheat Ridge",
+    "region": "CO",
+    "postalCode": "80033-2448"
+   },
+   "phone": "303-423-8250",
+   "hours": "Fuel 24/7 (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 266"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "116 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    },
+    {
+     "label": "Truck service",
+     "value": "303-418-4480"
+    }
+   ],
+   "notes": "On the west side of Denver at I-70 Exit 266. The page also lists laundry and showers.",
+   "sources": [
+    {
+     "label": "TA Wheat Ridge location page",
+     "url": "https://www.ta-petro.com/location/co/ta-wheat-ridge/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Flying J Travel Center #619 (Aurora)",
+   "website": "https://pilotcompany.com/locations/us/co/aurora/16751-e-32nd-ave",
+   "address": {
+    "street": "16751 E 32nd Ave",
+    "locality": "Aurora",
+    "region": "CO",
+    "postalCode": "80011"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 285"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "149 truck parking spaces (amenities list); the parking section lists 135 general spaces plus 67 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "15"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "67 reservable Prime Parking spaces; semi price $22.00, as listed on Dec 16, 2026"
+    }
+   ],
+   "notes": "On I-70 east of Denver near the I-225 junction. No phone number is listed.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #619 location page",
+     "url": "https://pilotcompany.com/locations/us/co/aurora/16751-e-32nd-ave"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Pilot Travel Center #1382 (Hudson)",
+   "website": "https://pilotcompany.com/locations/us/co/hudson/7044-county-rd-49",
+   "address": {
+    "street": "7044 County Rd 49",
+    "locality": "Hudson",
+    "region": "CO",
+    "postalCode": "80642"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-76, Exit 34"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "117 truck parking spaces (amenities list); the parking section lists 92 general spaces plus 25 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "9"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "25 reservable Prime Parking spaces; semi price $18.00, as listed on Dec 16, 2026"
+    }
+   ],
+   "notes": "On I-76 northeast of Denver toward Fort Morgan. No phone number is listed.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #1382 location page",
+     "url": "https://pilotcompany.com/locations/us/co/hudson/7044-county-rd-49"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Love's Travel Stop #300 (Bennett)",
+   "website": "https://www.loves.com/locations/co/bennett/loves-travel-stop-bennett-300",
+   "address": {
+    "street": "1191 S. 1st Street",
+    "locality": "Bennett",
+    "region": "CO",
+    "postalCode": "80102"
+   },
+   "phone": "(303) 644-3585",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 304"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "200"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "About 30 miles east of Denver on I-70; the page says truck care is also open 24 hours.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #300 location page",
+     "url": "https://www.loves.com/locations/co/bennett/loves-travel-stop-bennett-300"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Love's Travel Stop #377 (Hudson)",
+   "website": "https://www.loves.com/locations/co/hudson/loves-travel-stop-hudson-377",
+   "address": {
+    "street": "201 East Bison Hwy",
+    "locality": "Hudson",
+    "region": "CO",
+    "postalCode": "80642"
+   },
+   "phone": "(303) 536-9900",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-76, Exit 31"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "80"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    }
+   ],
+   "notes": "On I-76 just west of Pilot #1382; truck care hours are listed as 6 a.m.–11 p.m.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #377 location page",
+     "url": "https://www.loves.com/locations/co/hudson/loves-travel-stop-hudson-377"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Love's Travel Stop #838 (Brighton)",
+   "website": "https://www.loves.com/locations/co/brighton/loves-travel-stop-brighton-838",
+   "address": {
+    "street": "672 Riverfront Dr",
+    "locality": "Brighton",
+    "region": "CO",
+    "postalCode": "80601"
+   },
+   "phone": "(303) 335-1182",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Hwy 85 at E 168th Ave"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "89"
+    },
+    {
+     "label": "Showers",
+     "value": "8"
+    }
+   ],
+   "notes": "On US-85 north of Denver, the closest Love's to the north metro.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #838 location page",
+     "url": "https://www.loves.com/locations/co/brighton/loves-travel-stop-brighton-838"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Petro Johnson's Corner #0399 (Johnstown)",
+   "website": "https://www.ta-petro.com/location/co/petro-johnsons-corner/",
+   "address": {
+    "street": "2842 SE Frontage Road",
+    "locality": "Johnstown",
+    "region": "CO",
+    "postalCode": "80534"
+   },
+   "phone": "970-667-2069",
+   "hours": "Fuel 24/7 (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-25, Exit 254"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "110 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    }
+   ],
+   "notes": "About 50 miles north of Denver on I-25 near Loveland. The page also lists laundry and showers.",
+   "sources": [
+    {
+     "label": "Petro Johnson's Corner location page",
+     "url": "https://www.ta-petro.com/location/co/petro-johnsons-corner/"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  },
+  {
+   "name": "Love's Travel Stop #668 (Berthoud)",
+   "website": "https://www.loves.com/locations/co/berthoud/loves-travel-stop-berthoud-668",
+   "address": {
+    "street": "3800 E State Highway 56",
+    "locality": "Berthoud",
+    "region": "CO",
+    "postalCode": "80513"
+   },
+   "phone": "(970) 532-2507",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-25, Exit 250 (E State Hwy 56)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "89"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "On I-25 a few exits south of Johnson's Corner; truck care hours are listed as 6 a.m.–11 p.m.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #668 location page",
+     "url": "https://www.loves.com/locations/co/berthoud/loves-travel-stop-berthoud-668"
+    }
+   ],
+   "lastChecked": "2026-12-16"
+  }
+ ],
+ "tips": [
+  "TA Commerce City (224 spaces) and TA Wheat Ridge (116) both link to Reserve It! truck parking on their pages; they are the only large lots inside the metro.",
+  "Flying J #619 in Aurora lists 67 Prime Parking spaces at $22.00 for a semi, and Pilot #1382 in Hudson lists 25 at $18.00, as listed on December 16, 2026.",
+  "If the I-70 lots are full, Love's #300 in Bennett (I-70 Exit 304) lists 200 truck spaces about 30 miles east of downtown.",
+  "North on I-25, Petro Johnson's Corner (Exit 254, 110 spaces, Reserve It!) and Love's #668 Berthoud (Exit 250, 89) are about 50 miles from downtown."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight in Denver?",
+   "a": "Inside the metro, TA Commerce City (I-70/I-270 Exit 278, 224 spaces) and TA Wheat Ridge (I-70 Exit 266, 116) are the largest lots, with Flying J #619 in Aurora (I-70 Exit 285, 149), all checked December 16, 2026."
+  },
+  {
+   "q": "Can I reserve truck parking near Denver?",
+   "a": "Yes. Flying J #619 Aurora ($22.00) and Pilot #1382 Hudson ($18.00) list Prime Parking for a semi, as listed on December 16, 2026. TA Commerce City, TA Wheat Ridge and Petro Johnson's Corner link to Reserve It! parking."
+  }
+ ]
+}
