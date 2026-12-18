@@ -1,0 +1,519 @@
+{
+ "city": "St. Louis",
+ "state": "MO",
+ "stateName": "Missouri",
+ "citySlug": "st-louis",
+ "lastUpdated": "2026-12-17",
+ "metaDescription": "Overnight truck parking around St. Louis: Love's North Broadway on I-70, Pilot #313 and Flying J #642 in East St. Louis (200+ spaces each), Flying J Granite City, TA & Pilot Troy IL, Love's Sauget and Hamel, Pilot Pacific, and TA Foristell, dated.",
+ "intro": "St. Louis's largest truck lots sit across the Mississippi River in the Metro East on I-55/70/64, I-255, and I-270. Pilot #313 (200 spaces) and Flying J #642 (202 spaces) in East Saint Louis and Flying J #645 in Granite City (185 spaces) all offer reservable Prime Parking, while Love's #758 in Sauget lists 80 spaces on I-255. On the Missouri side, Love's #461 sits inside the city on I-70 at North Broadway (95 spaces). Farther out, TA Troy and Pilot #249 cover I-55/70/270 Exit 18, Love's #578 covers I-55 in Hamel, Pilot #208 covers I-44 in Pacific, Mr. Fuel #718 covers I-55 in Pevely, and TA Foristell, Mr. Fuel #715, and Flying J #674 in Warrenton cover I-70 west. Counts and prices come from each operator's location page, checked on December 17, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "Love's Travel Stop #461 (Saint Louis)",
+   "website": "https://www.loves.com/locations/mo/saint-louis/loves-travel-stop-saint-louis-461",
+   "address": {
+    "street": "6124 North Broadway",
+    "locality": "Saint Louis",
+    "region": "MO",
+    "postalCode": "63147"
+   },
+   "phone": "(314) 383-0506",
+   "hours": "Store open 24 hours; Truck Care 6 a.m.–11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 246A"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "95"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "Located inside the St. Louis city limits on North Broadway just off I-70. The page also lists CAT Scales, tire services, light mechanical, and commercial truck oil change.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #461 location page",
+     "url": "https://www.loves.com/locations/mo/saint-louis/loves-travel-stop-saint-louis-461"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Pilot Travel Center #313 (East Saint Louis)",
+   "website": "https://pilotcompany.com/locations/us/il/east-saint-louis/699-il-203",
+   "address": {
+    "street": "699 IL-203",
+    "locality": "East Saint Louis",
+    "region": "IL",
+    "postalCode": "62201"
+   },
+   "phone": "(618) 274-5900",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-55/70/64, Exit 4"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "200 truck parking spaces (amenities list); the parking section lists 180 general spaces plus 20 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "11"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "20 reservable Prime Parking spaces; semi price $18.00, as listed on 2026-12-17"
+    }
+   ],
+   "notes": "Just across the river from downtown St. Louis at I-55/70/64 Exit 4. The location page notes store enhancements underway (some amenities temporarily unavailable) and lists Southern Tire Mart service center on site.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #313 location page",
+     "url": "https://pilotcompany.com/locations/us/il/east-saint-louis/699-il-203"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Flying J Travel Center #642 (East Saint Louis)",
+   "website": "https://pilotcompany.com/locations/us/il/east-saint-louis/140-racehorse-dr",
+   "address": {
+    "street": "140 Racehorse Dr",
+    "locality": "East Saint Louis",
+    "region": "IL",
+    "postalCode": "62205"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-255, Exit 17A"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "202 truck parking spaces (amenities list); the parking section lists 182 general spaces plus 34 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "15"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "34 reservable Prime Parking spaces; semi price $17.00, as listed on 2026-12-17"
+    }
+   ],
+   "notes": "On I-255 in the Metro East. No phone number is listed on the location page.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #642 location page",
+     "url": "https://pilotcompany.com/locations/us/il/east-saint-louis/140-racehorse-dr"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Love's Travel Stop #758 (Sauget)",
+   "website": "https://www.loves.com/locations/il/sauget/loves-travel-stop-sauget-758",
+   "address": {
+    "street": "2005 Mousette Ln",
+    "locality": "Sauget",
+    "region": "IL",
+    "postalCode": "62206"
+   },
+   "phone": "(618) 332-7706",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-255, Exit 15"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "80"
+    },
+    {
+     "label": "Showers",
+     "value": "8"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "9"
+    }
+   ],
+   "notes": "Two miles south of Flying J #642 on I-255 in Sauget. The page also lists CAT Scales and a laundry facility.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #758 location page",
+     "url": "https://www.loves.com/locations/il/sauget/loves-travel-stop-sauget-758"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Flying J Travel Center #645 (Granite City / Pontoon Beach)",
+   "website": "https://pilotcompany.com/locations/us/il/granite-city/1310-east-chain-of-rocks-road",
+   "address": {
+    "street": "1310 East Chain Of Rocks Road",
+    "locality": "Granite City",
+    "region": "IL",
+    "postalCode": "62040"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-270, Exit 6"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "185 truck parking spaces (amenities list); the parking section lists 114 general spaces plus 86 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "15"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "86 reservable Prime Parking spaces; semi price $18.00, as listed on 2026-12-17"
+    }
+   ],
+   "notes": "On the north side of the Metro East at I-270 Exit 6 (Pontoon Beach / Granite City). No phone number is listed on the location page.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #645 location page",
+     "url": "https://pilotcompany.com/locations/us/il/granite-city/1310-east-chain-of-rocks-road"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Pilot Travel Center #249 (Troy)",
+   "website": "https://pilotcompany.com/locations/us/il/troy/820-edwardsville-rd",
+   "address": {
+    "street": "820 Edwardsville Rd",
+    "locality": "Troy",
+    "region": "IL",
+    "postalCode": "62294"
+   },
+   "phone": "(833) 260-7867",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-55/70/270, Exit 18"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "135 truck parking spaces (amenities list); the parking section lists 112 general spaces plus 23 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "23 reservable Prime Parking spaces; semi price $15.00, as listed on 2026-12-17"
+    }
+   ],
+   "notes": "Directly across Edwardsville Rd from TA Troy at the I-55/70/270 junction. The page lists CAT Scale and a Southern Tire Mart service center.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #249 location page",
+     "url": "https://pilotcompany.com/locations/us/il/troy/820-edwardsville-rd"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "TA Troy #0199",
+   "website": "https://www.ta-petro.com/location/il/ta-troy/",
+   "address": {
+    "street": "819 Edwardsville Rd.",
+    "locality": "Troy",
+    "region": "IL",
+    "postalCode": "62294-1343"
+   },
+   "phone": "618-667-9931",
+   "hours": "Fuel 24/7; in-bay truck service 24/7 (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-55/I-70 at State Route 162, Exit 18"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "92 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    },
+    {
+     "label": "Truck service",
+     "value": "618-414-9989 (5 bays)"
+    }
+   ],
+   "notes": "Across the street from Pilot #249 at the I-55/I-70/I-270 interchange. The page also lists CAT Scale, laundry, showers, and a pet area.",
+   "sources": [
+    {
+     "label": "TA Troy location page",
+     "url": "https://www.ta-petro.com/location/il/ta-troy/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Love's Travel Stop #578 (Hamel)",
+   "website": "https://www.loves.com/locations/il/hamel/loves-travel-stop-hamel-578",
+   "address": {
+    "street": "9191 State Route 140",
+    "locality": "Hamel",
+    "region": "IL",
+    "postalCode": "62046"
+   },
+   "phone": "(618) 633-2883",
+   "hours": "Store open 24 hours; Truck Care 6 a.m.–11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-55, Exit 30"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "100"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "7"
+    }
+   ],
+   "notes": "Northeast of St. Louis on I-55 toward Springfield. The page also lists CAT Scales, dog park, and tire/mechanical service.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #578 location page",
+     "url": "https://www.loves.com/locations/il/hamel/loves-travel-stop-hamel-578"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Pilot Travel Center #208 (Pacific)",
+   "website": "https://pilotcompany.com/locations/us/mo/pacific/1475-thornton-st",
+   "address": {
+    "street": "1475 Thornton St",
+    "locality": "Pacific",
+    "region": "MO",
+    "postalCode": "63069"
+   },
+   "phone": "(636) 674-6923",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-44, Exit 256/257"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "90 truck parking spaces (amenities list); the parking section lists 75 general spaces plus 15 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "15 reservable Prime Parking spaces; semi price $22.00, as listed on 2026-12-17"
+    }
+   ],
+   "notes": "Covers the I-44 corridor southwest of St. Louis.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #208 location page",
+     "url": "https://pilotcompany.com/locations/us/mo/pacific/1475-thornton-st"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Mr. Fuel Travel Center #718 (Pevely)",
+   "website": "https://pilotcompany.com/locations/us/mo/pevely/8915-weier-rd",
+   "address": {
+    "street": "8915 Weier Rd",
+    "locality": "Pevely",
+    "region": "MO",
+    "postalCode": "63070"
+   },
+   "phone": "(636) 475-7403",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-55, Exit 180"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "15 general parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "2"
+    },
+    {
+     "label": "Diesel lanes",
+     "value": "5 (2 DEF lanes)"
+    }
+   ],
+   "notes": "Small lot on I-55 south of St. Louis in Jefferson County; no Prime Parking listed.",
+   "sources": [
+    {
+     "label": "Mr. Fuel Travel Center #718 location page",
+     "url": "https://pilotcompany.com/locations/us/mo/pevely/8915-weier-rd"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "TA Foristell #0175",
+   "website": "https://www.ta-petro.com/location/mo/ta-foristell/",
+   "address": {
+    "street": "3265 N. Service Road East",
+    "locality": "Foristell",
+    "region": "MO",
+    "postalCode": "63348-0069"
+   },
+   "phone": "636-673-2295",
+   "hours": "Fuel 24/7; in-bay truck service 6:00 a.m.–11:00 p.m. daily (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70 & Route W, Exit 203"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "95 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    },
+    {
+     "label": "Truck service",
+     "value": "636-626-2755 (5 bays)"
+    }
+   ],
+   "notes": "West of St. Charles County on I-70 at Exit 203. The page also lists CAT Scale, laundry, and showers.",
+   "sources": [
+    {
+     "label": "TA Foristell location page",
+     "url": "https://www.ta-petro.com/location/mo/ta-foristell/"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Mr. Fuel Travel Center #715 (Foristell)",
+   "website": "https://pilotcompany.com/locations/us/mo/foristell/11-state-hwy-w",
+   "address": {
+    "street": "11 State Hwy W",
+    "locality": "Foristell",
+    "region": "MO",
+    "postalCode": "63348"
+   },
+   "phone": "(636) 673-1011",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 203"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "20 general parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "4"
+    },
+    {
+     "label": "Diesel lanes",
+     "value": "7 (7 DEF lanes)"
+    }
+   ],
+   "notes": "Small backup lot at the same I-70 Exit 203 as TA Foristell; the page notes store enhancements underway (some amenities temporarily unavailable).",
+   "sources": [
+    {
+     "label": "Mr. Fuel Travel Center #715 location page",
+     "url": "https://pilotcompany.com/locations/us/mo/foristell/11-state-hwy-w"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  },
+  {
+   "name": "Flying J Travel Center #674 (Warrenton)",
+   "website": "https://pilotcompany.com/locations/us/mo/warrenton/1-campbranch-rd",
+   "address": {
+    "street": "1 Campbranch Rd",
+    "locality": "Warrenton",
+    "region": "MO",
+    "postalCode": "63383"
+   },
+   "phone": "(636) 456-2001",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 188"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "175 truck parking spaces (amenities list); the parking section lists 161 general spaces plus 20 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "10"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "20 reservable Prime Parking spaces; semi price $18.00, as listed on 2026-12-17"
+    }
+   ],
+   "notes": "Larger I-70 option west of Foristell with a Southern Tire Mart service center (636-235-3335).",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #674 location page",
+     "url": "https://pilotcompany.com/locations/us/mo/warrenton/1-campbranch-rd"
+    }
+   ],
+   "lastChecked": "2026-12-17"
+  }
+ ],
+ "tips": [
+  "The biggest lots close to downtown are on the Illinois side: Flying J #642 (202 spaces) and Pilot #313 (200) in East Saint Louis, plus Flying J #645 (185) in Granite City on I-270.",
+  "Reservable Prime Parking is listed at Pilot #249 Troy ($15.00), Flying J #642 East Saint Louis ($17.00), Pilot #313 East Saint Louis ($18.00), Flying J #645 Granite City ($18.00), Flying J #674 Warrenton ($18.00), and Pilot #208 Pacific ($22.00), as listed on 2026-12-17.",
+  "TA Troy (92 spaces, I-55/70 Exit 18) and TA Foristell (95 spaces, I-70 Exit 203) both link to Reserve It! truck parking on their location pages.",
+  "If you need to stay on the Missouri side near downtown, Love's #461 at I-70 Exit 246A (North Broadway) lists 95 truck parking spaces."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight near St. Louis?",
+   "a": "Inside the city on I-70, Love's #461 (Exit 246A) lists 95 spaces. Across the river in Illinois, Pilot #313 (200 spaces) and Flying J #642 (202) in East Saint Louis, Flying J #645 in Granite City (185), and Pilot #249 (135) plus TA Troy (92) at I-55/70/270 Exit 18 have the most spaces, all checked December 17, 2026."
+  },
+  {
+   "q": "Can I reserve overnight truck parking around St. Louis?",
+   "a": "Yes. Pilot/Flying J lists reservable Prime Parking at Troy ($15.00), East Saint Louis #642 ($17.00), East Saint Louis #313 ($18.00), Granite City ($18.00), Warrenton ($18.00), and Pacific ($22.00), as listed on 2026-12-17. TA Troy and TA Foristell also link to Reserve It! truck parking."
+  }
+ ]
+}
