@@ -1,0 +1,554 @@
+{
+ "city": "Baltimore",
+ "state": "MD",
+ "stateName": "Maryland",
+ "citySlug": "baltimore",
+ "lastUpdated": "2026-12-18",
+ "metaDescription": "Overnight truck parking around Baltimore: TA Baltimore on O'Donnell St (181 spaces), TA Baltimore South in Jessup (436), Flying J North East and Elkton, TA Elkton, Hagerstown stops, and Carlisle/Harrisburg PA lots, dated.",
+ "intro": "The only chain truck stop inside Baltimore is TA Baltimore #0216 on O'Donnell Street off I-95 Exit 57 (181 spaces). The biggest lot in the corridor is TA Baltimore South in Jessup (436 spaces, I-95 Exit 41A) between Baltimore and Washington. Northeast on I-95, Flying J North East (185 spaces) and the Elkton pair, Flying J #875 (230) and TA Elkton (151), add large lots near the Delaware line. To the west and north, Hagerstown (I-70/I-81) and the Carlisle–Harrisburg area of Pennsylvania (I-81) have clusters of Pilot, Flying J, TA/Petro and Love's stops. Counts and prices come from each operator's location page, checked on December 18, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "TA Baltimore #0216",
+   "website": "https://www.ta-petro.com/location/md/ta-baltimore/",
+   "address": {
+    "street": "5501 O'Donnell Street",
+    "locality": "Baltimore",
+    "region": "MD",
+    "postalCode": "21224"
+   },
+   "phone": "410-633-4611",
+   "hours": "Fuel 24/7; in-bay truck service 24/7 (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 57 (east Baltimore)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "181 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    },
+    {
+     "label": "Truck service",
+     "value": "410-650-5021 (3 bays)"
+    }
+   ],
+   "notes": "Inside Baltimore on O'Donnell Street in the Canton/Seagirt industrial area near the port. The page also lists a CAT Scale, laundry, a driver lounge, lodging, and a pet area.",
+   "sources": [
+    {
+     "label": "TA Baltimore location page",
+     "url": "https://www.ta-petro.com/location/md/ta-baltimore/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "TA Baltimore South #0151 (Jessup)",
+   "website": "https://www.ta-petro.com/location/md/ta-baltimore-south/",
+   "address": {
+    "street": "7401 Assateague Drive",
+    "locality": "Jessup",
+    "region": "MD",
+    "postalCode": "20794"
+   },
+   "phone": "410-799-3835",
+   "hours": "Fuel 24/7; in-bay truck service Sun–Fri 6:00 a.m.–11:00 p.m., Sat closed (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95 & Rt. 175, Jessup Exit 41A (between Baltimore and Washington)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "436 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page; the page also lists gated parking"
+    },
+    {
+     "label": "Truck service",
+     "value": "410-709-3870 (3 bays)"
+    }
+   ],
+   "notes": "The largest listed lot around Baltimore. The page also lists showers, laundry, a CAT Scale, a driver lounge, a barber shop, and lodging.",
+   "sources": [
+    {
+     "label": "TA Baltimore South location page",
+     "url": "https://www.ta-petro.com/location/md/ta-baltimore-south/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Flying J Travel Center #784 (North East)",
+   "website": "https://pilotcompany.com/locations/us/md/north-east/1-center-dr",
+   "address": {
+    "street": "1 Center Dr",
+    "locality": "North East",
+    "region": "MD",
+    "postalCode": "21901"
+   },
+   "phone": "(410) 287-7110",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 100"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "185 truck parking spaces (amenities list); the parking section lists 145 general spaces plus 50 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "50 reservable Prime Parking spaces; semi $22.00, bobtail $7.00, as listed on 2026-12-18"
+    },
+    {
+     "label": "Showers",
+     "value": "15"
+    }
+   ],
+   "notes": "Northeast of Baltimore on I-95 toward the Delaware line.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #784 location page",
+     "url": "https://pilotcompany.com/locations/us/md/north-east/1-center-dr"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Flying J Travel Center #875 (Elkton)",
+   "website": "https://pilotcompany.com/locations/us/md/elkton/221-belle-hill-rd",
+   "address": {
+    "street": "221 Belle Hill Rd",
+    "locality": "Elkton",
+    "region": "MD",
+    "postalCode": "21921"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 109A"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "230 truck parking spaces (amenities list); the parking section lists 184 general spaces plus 46 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "46 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-18"
+    },
+    {
+     "label": "Showers",
+     "value": "12"
+    }
+   ],
+   "notes": "On I-95 just before the Delaware line, across the exit from TA Elkton. The page lists a service center at (410) 398-0287 and does not show a store phone.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #875 location page",
+     "url": "https://pilotcompany.com/locations/us/md/elkton/221-belle-hill-rd"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "TA Elkton #0019",
+   "website": "https://www.ta-petro.com/location/md/ta-elkton/",
+   "address": {
+    "street": "1400 Elkton Road",
+    "locality": "Elkton",
+    "region": "MD",
+    "postalCode": "21921"
+   },
+   "phone": "410-398-7000",
+   "hours": "Fuel 24/7; in-bay truck service 24/7 (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 109B"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "151 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    },
+    {
+     "label": "Truck service",
+     "value": "410-384-4165 (3 bays)"
+    }
+   ],
+   "notes": "Same I-95 interchange as Flying J #875. The page also lists a CAT Scale, laundry, a driver lounge, and permit services.",
+   "sources": [
+    {
+     "label": "TA Elkton location page",
+     "url": "https://www.ta-petro.com/location/md/ta-elkton/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Pilot Travel Center #150 (Hagerstown)",
+   "website": "https://pilotcompany.com/locations/us/md/hagerstown/11633-greencastle-pike",
+   "address": {
+    "street": "11633 Greencastle Pike",
+    "locality": "Hagerstown",
+    "region": "MD",
+    "postalCode": "21740"
+   },
+   "phone": "(301) 582-9004",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 24"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "90 truck parking spaces (amenities list); the parking section lists 50 general spaces plus 40 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "40 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-18"
+    },
+    {
+     "label": "Showers",
+     "value": "8"
+    }
+   ],
+   "notes": "West of Baltimore on I-70 near the I-81 interchange in Hagerstown.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #150 location page",
+     "url": "https://pilotcompany.com/locations/us/md/hagerstown/11633-greencastle-pike"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Pilot Travel Center #179 (Hagerstown)",
+   "website": "https://pilotcompany.com/locations/us/md/hagerstown/16921-halfway-blvd",
+   "address": {
+    "street": "16921 Halfway Blvd",
+    "locality": "Hagerstown",
+    "region": "MD",
+    "postalCode": "21740"
+   },
+   "phone": "(301) 582-6111",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-81, Exit 5B"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "85 truck parking spaces (amenities list); the parking section lists 55 general spaces plus 35 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "35 reservable Prime Parking spaces; semi $20.00, bobtail $7.00, as listed on 2026-12-18"
+    }
+   ],
+   "notes": "The location page notes store enhancements underway (some amenities temporarily unavailable) and lists a service center and Southern Tire Mart.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #179 location page",
+     "url": "https://pilotcompany.com/locations/us/md/hagerstown/16921-halfway-blvd"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Love's Travel Stop #682 (Hagerstown)",
+   "website": "https://www.loves.com/locations/md/hagerstown/loves-travel-stop-hagerstown-682",
+   "address": {
+    "street": "14188 Perini Ave",
+    "locality": "Hagerstown",
+    "region": "MD",
+    "postalCode": "21742"
+   },
+   "phone": "(301) 393-3740",
+   "hours": "Store open 24 hours; Truck Care open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-81, Exit 10A"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "84"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "North of Hagerstown on I-81 toward Pennsylvania.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #682 location page",
+     "url": "https://www.loves.com/locations/md/hagerstown/loves-travel-stop-hagerstown-682"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "TA Greencastle #0213",
+   "website": "https://www.ta-petro.com/location/pa/ta-greencastle/",
+   "address": {
+    "street": "10835 John Wayne Drive",
+    "locality": "Greencastle",
+    "region": "PA",
+    "postalCode": "17225"
+   },
+   "phone": "717-597-7762",
+   "hours": "Fuel 24/7; in-bay truck service 24/7 (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-81, Exit 5"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "190 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    },
+    {
+     "label": "Truck service",
+     "value": "717-576-6628 (4 bays)"
+    }
+   ],
+   "notes": "Just north of the Maryland line on I-81, a few miles north of Hagerstown. The page also lists a CAT Scale, laundry, and a driver lounge.",
+   "sources": [
+    {
+     "label": "TA Greencastle location page",
+     "url": "https://www.ta-petro.com/location/pa/ta-greencastle/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Petro Carlisle #0336",
+   "website": "https://www.ta-petro.com/location/pa/petro-carlisle/",
+   "address": {
+    "street": "1201 Harrisburg Ave, Route 11",
+    "locality": "Carlisle",
+    "region": "PA",
+    "postalCode": "17013"
+   },
+   "phone": "717-249-1919",
+   "hours": "Fuel 24/7; in-bay truck service 24/7 (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-81, Exit 52; I-76, Exit 226"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "380 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    },
+    {
+     "label": "Truck service",
+     "value": "717-258-2355 (6 bays)"
+    }
+   ],
+   "notes": "A large Petro north of Baltimore on I-81 near the Pennsylvania Turnpike (I-76). The page also lists a CAT Scale, laundry, and a barber shop.",
+   "sources": [
+    {
+     "label": "Petro Carlisle location page",
+     "url": "https://www.ta-petro.com/location/pa/petro-carlisle/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Flying J Travel Center #708 (Carlisle)",
+   "website": "https://pilotcompany.com/locations/us/pa/carlisle/1501-harrisburg-pike",
+   "address": {
+    "street": "1501 Harrisburg Pike",
+    "locality": "Carlisle",
+    "region": "PA",
+    "postalCode": "17015"
+   },
+   "phone": "(717) 243-6659",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-81, Exit 52 & I-76, Exit 226"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "252 truck parking spaces (amenities list); the parking section lists 183 general spaces plus 76 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "76 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-18"
+    },
+    {
+     "label": "Showers",
+     "value": "22"
+    }
+   ],
+   "notes": "At the same Carlisle interchange as Petro Carlisle.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #708 location page",
+     "url": "https://pilotcompany.com/locations/us/pa/carlisle/1501-harrisburg-pike"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Love's Travel Stop #407 (Carlisle)",
+   "website": "https://www.loves.com/locations/pa/carlisle/loves-travel-stop-carlisle-407",
+   "address": {
+    "street": "1165 Harrisburg Pike",
+    "locality": "Carlisle",
+    "region": "PA",
+    "postalCode": "17013"
+   },
+   "phone": "(717) 240-0055",
+   "hours": "Store open 24 hours; Truck Care 6 a.m.–11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-81, Exit 52B NB/52 SB"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "108"
+    },
+    {
+     "label": "Showers",
+     "value": "12"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "9"
+    }
+   ],
+   "notes": "Third large stop at the Carlisle I-81 Exit 52 area.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #407 location page",
+     "url": "https://www.loves.com/locations/pa/carlisle/loves-travel-stop-carlisle-407"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "TA Harrisburg #0012",
+   "website": "https://www.ta-petro.com/location/pa/ta-harrisburg/",
+   "address": {
+    "street": "7848 Linglestown Road",
+    "locality": "Harrisburg",
+    "region": "PA",
+    "postalCode": "17112"
+   },
+   "phone": "717-652-4556",
+   "hours": "Fuel 24/7; in-bay truck service 24/7 (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-81 & S.R. 39, Manada Hill Exit 77"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "178 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    },
+    {
+     "label": "Truck service",
+     "value": "717-614-8208 (6 bays)"
+    }
+   ],
+   "notes": "Northeast of Harrisburg on I-81 at Exit 77, where Flying J #4563 also sits. The page also lists a CAT Scale, laundry, and a driver lounge.",
+   "sources": [
+    {
+     "label": "TA Harrisburg location page",
+     "url": "https://www.ta-petro.com/location/pa/ta-harrisburg/"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  },
+  {
+   "name": "Flying J Travel Center #4563 (Harrisburg)",
+   "website": "https://pilotcompany.com/locations/us/pa/harrisburg/7833-linglestown-rd",
+   "address": {
+    "street": "7833 Linglestown Rd",
+    "locality": "Harrisburg",
+    "region": "PA",
+    "postalCode": "17112"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-81, Exit 77"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "115 truck parking spaces (amenities list); the parking section lists 80 general spaces plus 35 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "35 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-18"
+    },
+    {
+     "label": "Showers",
+     "value": "10"
+    }
+   ],
+   "notes": "Next to TA Harrisburg at I-81 Exit 77. The page lists Southern Tire Mart at Pilot and does not show a store phone.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #4563 location page",
+     "url": "https://pilotcompany.com/locations/us/pa/harrisburg/7833-linglestown-rd"
+    }
+   ],
+   "lastChecked": "2026-12-18"
+  }
+ ],
+ "tips": [
+  "Inside Baltimore, TA Baltimore #0216 on O'Donnell Street (I-95 Exit 57) is the chain stop, with 181 listed truck parking spaces and a Reserve It! link.",
+  "The largest listed lot in the area is TA Baltimore South in Jessup (436 spaces, I-95 Exit 41A), which also lists gated parking.",
+  "On I-95 northeast toward Delaware, Flying J #784 North East (185), Flying J #875 Elkton (230), and TA Elkton (151) are the big lots.",
+  "Reservable Prime Parking is listed at Flying J #784 North East ($22.00 semi), Flying J #875 Elkton ($18.00), Pilot #150 Hagerstown ($18.00), Pilot #179 Hagerstown ($20.00), Flying J #708 Carlisle ($18.00), and Flying J #4563 Harrisburg ($18.00), as listed on 2026-12-18.",
+  "Maryland's public I-95 welcome centers near Laurel/Savage also have truck spaces, but MDOT SHA's truck-parking dataset did not respond when checked on 2026-12-18, so check the state truck parking map before relying on them."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight in Baltimore?",
+   "a": "TA Baltimore #0216 at 5501 O'Donnell Street (I-95 Exit 57) lists 181 truck parking spaces and links to Reserve It! parking. South of the city, TA Baltimore South in Jessup (I-95 Exit 41A) lists 436 spaces, checked December 18, 2026."
+  },
+  {
+   "q": "Can I reserve overnight truck parking around Baltimore?",
+   "a": "Yes. Pilot/Flying J lists reservable Prime Parking at North East ($22.00 semi), Elkton ($18.00), Hagerstown #150 ($18.00), Hagerstown #179 ($20.00), Carlisle ($18.00), and Harrisburg ($18.00), as listed on 2026-12-18. TA Baltimore, TA Baltimore South, TA Elkton, TA Greencastle, Petro Carlisle, and TA Harrisburg link to Reserve It! truck parking."
+  }
+ ]
+}
