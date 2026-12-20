@@ -1,0 +1,747 @@
+{
+ "city": "Orlando",
+ "state": "FL",
+ "stateName": "Florida",
+ "citySlug": "orlando",
+ "lastUpdated": "2026-12-19",
+ "metaDescription": "Overnight truck parking in and around Orlando: Acme Truck Stop on S Orange Blossom Trail (160 spaces), YardCo and Safe Truck Parking gated lots, Love's Davenport and Auburndale on I-4, Flying J Cocoa on I-95, Wildwood stops, and Turnpike plazas, dated.",
+ "intro": "Orlando has no chain truck stop inside the city, but several independent lots publish their own parking pages, including Acme Truck Stop on South Orange Blossom Trail (160 spaces) and gated yards run by YardCo, Safe Truck Parking, Discount Truck Parking, and Advance Group USA. The chain stops sit on the interstates around the metro: Love's Davenport (67 spaces) and Love's Auburndale (160) on I-4 to the southwest, Flying J #1096 in Cocoa (89) on I-95 to the east, Love's Mims (93) on I-95 to the northeast, and TA Wildwood (170) and Pilot Wildwood at I-75/Florida's Turnpike to the northwest. Public Florida's Turnpike service plazas (Turkey Lake, Canoe Creek, Okahumpka) and the I-4 rest areas in Seminole County add smaller public lots. Counts and prices come from operator pages and FDOT's truck parking data, checked on December 19, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "Acme Truck Stop (Orlando)",
+   "website": "https://www.acmetruckparking.com/",
+   "address": {
+    "street": "9561 South Orange Blossom Trail",
+    "locality": "Orlando",
+    "region": "FL",
+    "postalCode": "32837"
+   },
+   "phone": "(407) 240-4669, (407) 854-1895",
+   "hours": "The site says it offers 24/7 access to the facility (per acmetruckparking.com)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "South Orange Blossom Trail (US-441), south Orlando"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "160 parking spaces, first come first serve (per site)"
+    },
+    {
+     "label": "Parking price",
+     "value": "$18.00 + taxes for 24 hours, as listed on 2026-12-19"
+    },
+    {
+     "label": "How to park",
+     "value": "Prepay at the fuel desk: first find a spot, then report to the fuel desk (per site)"
+    }
+   ],
+   "notes": "Independent full-service truck stop that calls itself \"the only full service truck stop in Orlando since 1984.\" The site lists 24/7 surveillance, armed guards at night, restrooms, showers, a drivers lounge, a mechanic shop, a CAT scale, and DEF at the pump.",
+   "sources": [
+    {
+     "label": "Acme Truck Stop / Orlando Truck Parking official site",
+     "url": "https://www.acmetruckparking.com/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "YardCo Truck Parking — Orlando (East Colonial Drive)",
+   "website": "https://yardco.com/locations/orlando",
+   "address": {
+    "street": "17105 East Colonial Drive",
+    "locality": "Orlando",
+    "region": "FL",
+    "postalCode": "32820"
+   },
+   "phone": "407-974-4535",
+   "hours": "24/7 access, open every day (per YardCo Orlando page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "East Colonial Drive (SR-50), east Orlando near UCF"
+    },
+    {
+     "label": "Parking price",
+     "value": "Daily $25 per day; monthly from $175 per month (per Orlando page), as listed on 2026-12-19"
+    },
+    {
+     "label": "Security",
+     "value": "Gated and fenced, 24/7 surveillance (per page)"
+    }
+   ],
+   "notes": "Independent gated tractor-trailer lot. The Orlando page says no reservation is required for daily parking. YardCo's general pricing page lists monthly parking \"from $150\", while the Orlando page lists \"from $175\", so confirm the monthly rate when booking. No space count is published.",
+   "sources": [
+    {
+     "label": "YardCo Orlando location page",
+     "url": "https://yardco.com/locations/orlando"
+    },
+    {
+     "label": "YardCo pricing page",
+     "url": "https://yardco.com/pricing"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Safe Truck Parking — Orlando (Zell Drive)",
+   "website": "https://www.safetruckparking.com/locations/orlando-fl/",
+   "address": {
+    "street": "501 Zell Dr",
+    "locality": "Orlando",
+    "region": "FL"
+   },
+   "phone": "786-649-SAFE (per Orlando page); the locations list shows (407) 787-SAFE",
+   "facts": [
+    {
+     "label": "Parking price",
+     "value": "Daily $30 for trucks, trailer, or truck & trailer; monthly $250 (trucks) or $300 (trailer; truck & trailer), as listed on 2026-12-19"
+    },
+    {
+     "label": "Security",
+     "value": "Assigned parking, cameras, fenced perimeter, lights, secure access, staff (per page)"
+    },
+    {
+     "label": "Amenities",
+     "value": "Restrooms, wide drive aisles (per page)"
+    }
+   ],
+   "notes": "Independent secured lot in Orlando. Reservations are made through the operator's site or app. The locations list and the Orlando page show different phone numbers, so try the number on the Orlando page first. No space count is published on the operator page.",
+   "sources": [
+    {
+     "label": "Safe Truck Parking Orlando page",
+     "url": "https://www.safetruckparking.com/locations/orlando-fl/"
+    },
+    {
+     "label": "Safe Truck Parking locations list",
+     "url": "https://www.safetruckparking.com/locations/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Discount Truck Parking — Airport Park (Orlando)",
+   "website": "https://discounttruckparking.com/location/orlando-truck-parking/",
+   "address": {
+    "street": "11699 Airport Park Dr",
+    "locality": "Orlando",
+    "region": "FL",
+    "postalCode": "32824"
+   },
+   "phone": "(407) 630-8000",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Airport Park Dr, south Orlando near the airport area"
+    },
+    {
+     "label": "Security",
+     "value": "24/7 security; a lot attendant 24/7 and an assigned spot number for each customer (per site)"
+    }
+   ],
+   "notes": "Independent truck and trailer lot. The operator's page does not publish prices, hours, or a space count. The same operator lists a second Orlando lot at 1825 Saturn Blvd, Orlando, FL 32837, (407) 630-9000.",
+   "sources": [
+    {
+     "label": "Discount Truck Parking Airport Park (Orlando) page",
+     "url": "https://discounttruckparking.com/location/orlando-truck-parking/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Advance Group USA — Thorpe Rd truck parking",
+   "website": "https://aguparking.com/locations/thorpe-rd.html",
+   "address": {
+    "street": "400 Thorpe Rd.",
+    "locality": "Orlando",
+    "region": "FL",
+    "postalCode": "32824"
+   },
+   "phone": "(407) 720-5885; monthly parking (407) 286-7158 (per location page)",
+   "hours": "Full access 24/7; on-site office open 9:00 a.m.–6:00 p.m. Monday–Sunday (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Near Orange Ave. and major Orlando highways (Florida's Turnpike / 417) (per page)"
+    },
+    {
+     "label": "Access",
+     "value": "Electric gate with code entry, 24/7 access"
+    },
+    {
+     "label": "Security",
+     "value": "Video monitoring with over 50 security cameras; night lighting"
+    }
+   ],
+   "notes": "Independent gated yard offering daily and monthly parking. Prices are not shown in the page text, so ask the operator. No space count is published on the operator page.",
+   "sources": [
+    {
+     "label": "Advance Group USA Thorpe Rd location page",
+     "url": "https://aguparking.com/locations/thorpe-rd.html"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Love's Travel Stop #627 (Davenport)",
+   "website": "https://www.loves.com/locations/fl/davenport/loves-travel-stop-davenport-627",
+   "address": {
+    "street": "45000 Highway 27",
+    "locality": "Davenport",
+    "region": "FL",
+    "postalCode": "33897"
+   },
+   "phone": "(863) 420-3623",
+   "hours": "Store open 24 hours; Truck Care 6 a.m.–11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-4, Exit 55 at Hwy 27 northbound"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "67"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "7"
+    }
+   ],
+   "notes": "Southwest of Orlando on I-4 at US-27, the closest Love's to Orlando on I-4. The page also lists 8 EV Level 3 chargers.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #627 location page",
+     "url": "https://www.loves.com/locations/fl/davenport/loves-travel-stop-davenport-627"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Love's Travel Stop #228 (Auburndale)",
+   "website": "https://www.loves.com/locations/fl/auburndale/loves-travel-stop-auburndale-228",
+   "address": {
+    "street": "1800 Highway 559",
+    "locality": "Auburndale",
+    "region": "FL",
+    "postalCode": "33868"
+   },
+   "phone": "(863) 984-7030",
+   "hours": "Store open 24 hours; Truck Care open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-4, Exit 44"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "160"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "7"
+    }
+   ],
+   "notes": "The largest listed chain lot on I-4 southwest of Orlando. FDOT's 2024 statewide study found this stop over capacity all day, with night-time demand close to double its capacity.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #228 location page",
+     "url": "https://www.loves.com/locations/fl/auburndale/loves-travel-stop-auburndale-228"
+    },
+    {
+     "label": "FDOT Florida Truck Parking Study 2024",
+     "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/tpas/co/2024_fdot_statewide_truck_parking_report_final.pdf?sfvrsn=8f71f384_1"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Pilot Travel Center #471 (Haines City)",
+   "website": "https://pilotcompany.com/locations/us/fl/haines-city/35647-us-27",
+   "address": {
+    "street": "35647 US-27",
+    "locality": "Haines City",
+    "region": "FL",
+    "postalCode": "33844"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "US-27 & Commerce Ave"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "87 truck parking spaces (amenities list); the parking section lists 34 general spaces plus 76 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "76 reservable Prime Parking spaces; semi $23.00, as listed on 2026-12-19"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "On US-27 southwest of Orlando in Polk County; most of its parking is reservable Prime Parking. The page does not show a store phone.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #471 location page",
+     "url": "https://pilotcompany.com/locations/us/fl/haines-city/35647-us-27"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Love's Travel Stop #674 (Lake Wales)",
+   "website": "https://www.loves.com/locations/fl/lake-wales/loves-travel-stop-lake-wales-674",
+   "address": {
+    "street": "17309 Hwy 27",
+    "locality": "Lake Wales",
+    "region": "FL",
+    "postalCode": "33853"
+   },
+   "phone": "(863) 676-4440",
+   "hours": "Store open 24 hours; Truck Care 6 a.m.–11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Highway 27, Exit CR-17B/Hunt Brothers Rd"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "83"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "7"
+    }
+   ],
+   "notes": "South of Orlando on US-27 in Polk County. The page also lists a dog park and laundry.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #674 location page",
+     "url": "https://www.loves.com/locations/fl/lake-wales/loves-travel-stop-lake-wales-674"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Flying J Travel Center #1096 (Cocoa)",
+   "website": "https://pilotcompany.com/locations/us/fl/cocoa/1101-friday-rd",
+   "address": {
+    "street": "1101 Friday Rd",
+    "locality": "Cocoa",
+    "region": "FL",
+    "postalCode": "32926"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 202"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "89 truck parking spaces (amenities list); the parking section lists 57 general spaces plus 32 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "32 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-19"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "East of Orlando on I-95 in Cocoa. The page does not show a store phone.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #1096 location page",
+     "url": "https://pilotcompany.com/locations/us/fl/cocoa/1101-friday-rd"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "ONE9 Travel Center #88 (Cocoa)",
+   "website": "https://pilotcompany.com/locations/us/fl/cocoa/4455-w-king-st",
+   "address": {
+    "street": "4455 W King St",
+    "locality": "Cocoa",
+    "region": "FL",
+    "postalCode": "32926"
+   },
+   "phone": "(321) 636-8678",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 201"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "8 general parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "2"
+    }
+   ],
+   "notes": "Small lot at the next I-95 exit from Flying J #1096; a fallback only.",
+   "sources": [
+    {
+     "label": "ONE9 Travel Center #88 location page",
+     "url": "https://pilotcompany.com/locations/us/fl/cocoa/4455-w-king-st"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "YardCo Truck Parking — Cocoa (Parrish Road)",
+   "website": "https://yardco.com/locations/cocoa",
+   "address": {
+    "street": "2655 Parrish Road",
+    "locality": "Cocoa",
+    "region": "FL",
+    "postalCode": "32926"
+   },
+   "phone": "407-974-4535",
+   "hours": "24/7 access, open every day (per YardCo Cocoa page)",
+   "facts": [
+    {
+     "label": "Parking price",
+     "value": "Daily $20 per day; monthly from $150 per month, as listed on 2026-12-19"
+    },
+    {
+     "label": "Security",
+     "value": "Gated and fenced, 24/7 surveillance (per page)"
+    }
+   ],
+   "notes": "Independent gated tractor-trailer lot east of Orlando in Cocoa, near I-95. No space count is published.",
+   "sources": [
+    {
+     "label": "YardCo Cocoa location page",
+     "url": "https://yardco.com/locations/cocoa"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Love's Travel Stop #868 (Mims)",
+   "website": "https://www.loves.com/locations/fl/mims/loves-travel-stop-mims-868",
+   "address": {
+    "street": "4440 Hwy 46",
+    "locality": "Mims",
+    "region": "FL",
+    "postalCode": "32754"
+   },
+   "phone": "(321) 529-6986",
+   "hours": "Store open 24 hours; Truck Care 6 a.m.–11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-95, Exit 223 (FL-46)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "93"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "Northeast of Orlando on I-95 in Brevard County. The page also lists a dog park and laundry.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #868 location page",
+     "url": "https://www.loves.com/locations/fl/mims/loves-travel-stop-mims-868"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "TA Wildwood #0053",
+   "website": "https://www.ta-petro.com/location/fl/ta-wildwood/",
+   "address": {
+    "street": "556 St. Rt. 44",
+    "locality": "Wildwood",
+    "region": "FL",
+    "postalCode": "34785-5304"
+   },
+   "phone": "352-748-2501",
+   "hours": "Open 24 hours; in-bay truck service Mon–Sun 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-75, Exit 329 and FL Turnpike (FL-91), Exit 307"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "170 (per location page)"
+    },
+    {
+     "label": "Reservable",
+     "value": "Reserve It! truck parking link on the location page"
+    },
+    {
+     "label": "Truck service",
+     "value": "352-504-3443 (5 bays)"
+    }
+   ],
+   "notes": "Northwest of Orlando where I-75 meets Florida's Turnpike. The page also lists a CAT Scale, laundry, a driver lounge, and permit services.",
+   "sources": [
+    {
+     "label": "TA Wildwood location page",
+     "url": "https://www.ta-petro.com/location/fl/ta-wildwood/"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Pilot Travel Center #4556 (Wildwood)",
+   "website": "https://pilotcompany.com/locations/us/fl/wildwood/744-fl-44",
+   "address": {
+    "street": "744 FL-44",
+    "locality": "Wildwood",
+    "region": "FL",
+    "postalCode": "34785"
+   },
+   "phone": "(352) 269-8122",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-75, Exit 329"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "75 truck parking spaces (amenities list); the parking section lists 44 general spaces plus 45 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "45 reservable Prime Parking spaces; semi $18.00, bobtail $7.00, as listed on 2026-12-19"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "Same Wildwood interchange as TA Wildwood.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #4556 location page",
+     "url": "https://pilotcompany.com/locations/us/fl/wildwood/744-fl-44"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Pilot Travel Center #95 (Wildwood)",
+   "website": "https://pilotcompany.com/locations/us/fl/wildwood/493-fl-44",
+   "address": {
+    "street": "493 FL-44",
+    "locality": "Wildwood",
+    "region": "FL",
+    "postalCode": "34785"
+   },
+   "phone": "(352) 748-4486",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-75, Exit 329"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "10 general parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "3"
+    }
+   ],
+   "notes": "Small lot at the Wildwood I-75 Exit 329 area.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #95 location page",
+     "url": "https://pilotcompany.com/locations/us/fl/wildwood/493-fl-44"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Turkey Lake Service Plaza (Florida's Turnpike MP 263)",
+   "website": "https://floridasturnpike.com/traveler-resources/service-plazas/turkey-lake/",
+   "locationNote": "Florida's Turnpike Milepost 263, Orange County (Ocoee mailing address), FL",
+   "phone": "407-374-5603",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Florida's Turnpike, Milepost 263, west Orlando"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "24 (FDOT truck parking locations data, 2024 spaces)"
+    }
+   ],
+   "notes": "Public service plaza on the Turnpike on the west side of Orlando. The plaza page lists fuel and a convenience store but no truck space count.",
+   "sources": [
+    {
+     "label": "Florida's Turnpike Turkey Lake plaza page",
+     "url": "https://floridasturnpike.com/traveler-resources/service-plazas/turkey-lake/"
+    },
+    {
+     "label": "FDOT Truck Parking Locations (GIS layer)",
+     "url": "https://www.arcgis.com/home/item.html?id=b0fd1e8d775e4ce599b7a7e7a803e8ad"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Canoe Creek Service Plaza (Florida's Turnpike MP 229)",
+   "website": "https://floridasturnpike.com/traveler-resources/service-plazas/canoe-creek/",
+   "locationNote": "Florida's Turnpike Milepost 229, Osceola County, FL",
+   "phone": "321-214-1851",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Florida's Turnpike, Milepost 229, south of Orlando/Kissimmee"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "25 (FDOT truck parking locations data, 2024 spaces)"
+    }
+   ],
+   "notes": "Public service plaza on the Turnpike south of the Orlando area.",
+   "sources": [
+    {
+     "label": "Florida's Turnpike Canoe Creek plaza page",
+     "url": "https://floridasturnpike.com/traveler-resources/service-plazas/canoe-creek/"
+    },
+    {
+     "label": "FDOT Truck Parking Locations (GIS layer)",
+     "url": "https://www.arcgis.com/home/item.html?id=b0fd1e8d775e4ce599b7a7e7a803e8ad"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "Okahumpka Service Plaza (Florida's Turnpike MP 299)",
+   "website": "https://floridasturnpike.com/traveler-resources/service-plazas/okahumpka/",
+   "locationNote": "Florida's Turnpike Milepost 299, Lake County, FL",
+   "phone": "407-956-4481",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Florida's Turnpike, Milepost 299, northwest of Orlando toward Wildwood"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "62 (FDOT truck parking locations data, 2024 spaces)"
+    }
+   ],
+   "notes": "The largest public Turnpike plaza lot near Orlando by FDOT's count.",
+   "sources": [
+    {
+     "label": "Florida's Turnpike Okahumpka plaza page",
+     "url": "https://floridasturnpike.com/traveler-resources/service-plazas/okahumpka/"
+    },
+    {
+     "label": "FDOT Truck Parking Locations (GIS layer)",
+     "url": "https://www.arcgis.com/home/item.html?id=b0fd1e8d775e4ce599b7a7e7a803e8ad"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "I-4 Eastbound Rest Area (Seminole County)",
+   "locationNote": "Eastbound I-4, Seminole County, north of Orlando, FL",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Eastbound I-4, Seminole County"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "17 (FDOT truck parking locations data, 2024 spaces)"
+    }
+   ],
+   "notes": "Small public rest area on I-4 north of Orlando. FDOT's rest area dataset lists rest area facilities on I-4 in Seminole County at this location.",
+   "sources": [
+    {
+     "label": "FDOT Truck Parking Locations (GIS layer)",
+     "url": "https://www.arcgis.com/home/item.html?id=b0fd1e8d775e4ce599b7a7e7a803e8ad"
+    },
+    {
+     "label": "FDOT Rest Areas & Welcome Centers (GIS layer)",
+     "url": "https://www.arcgis.com/home/item.html?id=1867f4908f6d458eb9de4ea888086e79"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  },
+  {
+   "name": "I-4 Westbound Rest Area (Seminole County)",
+   "locationNote": "Westbound I-4, Seminole County, north of Orlando, FL",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Westbound I-4, Seminole County"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "16 (FDOT truck parking locations data, 2024 spaces)"
+    }
+   ],
+   "notes": "Small public rest area. FDOT's 2024 statewide study found the I-4 westbound rest area in Seminole County over capacity all day.",
+   "sources": [
+    {
+     "label": "FDOT Truck Parking Locations (GIS layer)",
+     "url": "https://www.arcgis.com/home/item.html?id=b0fd1e8d775e4ce599b7a7e7a803e8ad"
+    },
+    {
+     "label": "FDOT Florida Truck Parking Study 2024",
+     "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/tpas/co/2024_fdot_statewide_truck_parking_report_final.pdf?sfvrsn=8f71f384_1"
+    }
+   ],
+   "lastChecked": "2026-12-19"
+  }
+ ],
+ "tips": [
+  "Inside Orlando, Acme Truck Stop at 9561 S Orange Blossom Trail lists 160 spaces at $18.00 + taxes for 24 hours, first come first serve, as listed on 2026-12-19.",
+  "Gated independent yards list daily rates of $25 (YardCo East Colonial Dr, Orlando), $30 (Safe Truck Parking, Zell Dr, Orlando), and $20 (YardCo Cocoa), as listed on 2026-12-19.",
+  "On I-4 southwest of Orlando, Love's #228 Auburndale lists 160 truck spaces and Love's #627 Davenport lists 67.",
+  "Reservable Prime Parking is listed at Flying J #1096 Cocoa ($20.00 semi), Pilot #471 Haines City ($23.00 semi), and Pilot #4556 Wildwood ($18.00 semi, $7.00 bobtail), as listed on 2026-12-19. TA Wildwood links to Reserve It! parking.",
+  "Public Turnpike plazas are small near Orlando: FDOT data lists 24 truck spaces at Turkey Lake and 25 at Canoe Creek, with 62 at Okahumpka farther northwest. The I-4 rest areas in Seminole County have 16–17."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight in Orlando?",
+   "a": "Acme Truck Stop at 9561 South Orange Blossom Trail lists 160 truck parking spaces at $18.00 + taxes per 24 hours (as listed on 2026-12-19). Gated independent yards in Orlando include YardCo on East Colonial Drive, Safe Truck Parking on Zell Drive, Discount Truck Parking on Airport Park Drive, and Advance Group USA on Thorpe Road."
+  },
+  {
+   "q": "Which truck stops near Orlando have the most spaces?",
+   "a": "TA Wildwood (170), Love's #228 Auburndale (160), Love's #868 Mims (93), Flying J #1096 Cocoa (89), Pilot #471 Haines City (87), and Love's #674 Lake Wales (83), per each operator's location page checked December 19, 2026."
+  },
+  {
+   "q": "Can I reserve truck parking near Orlando?",
+   "a": "Yes. Flying J #1096 Cocoa ($20.00 semi), Pilot #471 Haines City ($23.00 semi), and Pilot #4556 Wildwood ($18.00 semi) list reservable Prime Parking, as listed on 2026-12-19, and TA Wildwood links to Reserve It! parking. Safe Truck Parking and YardCo also offer online booking."
+  }
+ ]
+}
