@@ -1,0 +1,632 @@
+{
+ "city": "Charlotte",
+ "state": "NC",
+ "stateName": "North Carolina",
+ "citySlug": "charlotte",
+ "lastUpdated": "2026-12-20",
+ "metaDescription": "Overnight truck parking around Charlotte, NC: Love's #714 on I-85 in west Charlotte (53 spaces), Fort Mill and Rock Hill stops on I-77, Kannapolis and Salisbury on I-85, Troutman on I-77, and Blacksburg, SC stops, dated.",
+ "intro": "Charlotte's chain truck stops sit on the interstates around the metro. Inside the city, Love's Travel Stop #714 at I-85 Exit 29 in west Charlotte lists 53 truck parking spaces. South on I-77, Love's Fort Mill (44), ONE9 #4567 Rock Hill (30), and Flying J #714 Rock Hill (141) are in South Carolina. Northeast on I-85, Pilot #56 Kannapolis (55), Pilot #7983 Salisbury (75), and Love's #507 Salisbury (95) are the main stops, and north on I-77, Pilot #7976 Troutman lists 95. Counts and prices come from each operator's own location page, checked on December 20, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "Love's Travel Stop #714 (Charlotte)",
+   "website": "https://www.loves.com/locations/nc/charlotte/loves-travel-stop-charlotte-714",
+   "address": {
+    "street": "2603 Sam Wilson Rd",
+    "locality": "Charlotte",
+    "region": "NC",
+    "postalCode": "28214"
+   },
+   "phone": "(704) 392-7511",
+   "hours": "Store open 24 hours; Truck Care open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-85, Exit 29 (Sam Wilson Rd), west Charlotte"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "53"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "7"
+    }
+   ],
+   "notes": "The only Love's inside Charlotte, on I-85 west of the city near the airport side. The page lists overnight parking, a laundry facility, a dog park, and light mechanical service.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #714 location page",
+     "url": "https://www.loves.com/locations/nc/charlotte/loves-travel-stop-charlotte-714"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Love's Travel Stop #333 (Fort Mill)",
+   "website": "https://www.loves.com/locations/sc/fort-mill/loves-travel-stop-fort-mill-333",
+   "address": {
+    "street": "135 Sutton Ridge Ln.",
+    "locality": "Fort Mill",
+    "region": "SC",
+    "postalCode": "29708"
+   },
+   "phone": "(803) 802-7130",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-77, Exit 83, just south of the NC/SC line"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "44"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "7"
+    }
+   ],
+   "notes": "South of Charlotte on I-77 in Fort Mill, SC, just over the state line.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #333 location page",
+     "url": "https://www.loves.com/locations/sc/fort-mill/loves-travel-stop-fort-mill-333"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "ONE9 Travel Center #4567 (Rock Hill)",
+   "website": "https://pilotcompany.com/locations/us/sc/rock-hill/1155-s-anderson-rd",
+   "address": {
+    "street": "1155 S Anderson Rd",
+    "locality": "Rock Hill",
+    "region": "SC",
+    "postalCode": "29730"
+   },
+   "phone": "(803) 329-0078",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-77, Exit 77"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "30 truck parking spaces (amenities list); the parking section lists 21 general spaces plus 9 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "9 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-20"
+    },
+    {
+     "label": "Showers",
+     "value": "4"
+    }
+   ],
+   "notes": "South of Charlotte on I-77 in Rock Hill, SC. A smaller lot than Flying J #714 at the next exit south.",
+   "sources": [
+    {
+     "label": "ONE9 Travel Center #4567 location page",
+     "url": "https://pilotcompany.com/locations/us/sc/rock-hill/1155-s-anderson-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Flying J Travel Center #714 (Rock Hill)",
+   "website": "https://pilotcompany.com/locations/us/sc/rock-hill/2435-mt-holly-rd",
+   "address": {
+    "street": "2435 Mt Holly Rd",
+    "locality": "Rock Hill",
+    "region": "SC",
+    "postalCode": "29730"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-77, Exit 73"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "141 truck parking spaces (amenities list); the parking section lists 99 general spaces plus 42 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "42 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-20"
+    },
+    {
+     "label": "Showers",
+     "value": "9"
+    }
+   ],
+   "notes": "The largest Pilot/Flying J lot on I-77 south of Charlotte, in Rock Hill, SC. The page does not show a store phone.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #714 location page",
+     "url": "https://pilotcompany.com/locations/us/sc/rock-hill/2435-mt-holly-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Pilot Travel Center #56 (Kannapolis)",
+   "website": "https://pilotcompany.com/locations/us/nc/kannapolis/2825-lane-st",
+   "address": {
+    "street": "2825 Lane St",
+    "locality": "Kannapolis",
+    "region": "NC",
+    "postalCode": "28083"
+   },
+   "phone": "(704) 938-6800",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-85, Exit 63"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "55 truck parking spaces (amenities list); the parking section lists 33 general spaces plus 22 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "22 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-20"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    }
+   ],
+   "notes": "Northeast of Charlotte on I-85 in Kannapolis.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #56 location page",
+     "url": "https://pilotcompany.com/locations/us/nc/kannapolis/2825-lane-st"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Pilot Travel Center #7983 (Salisbury)",
+   "website": "https://pilotcompany.com/locations/us/nc/salisbury/985-peeler-rd",
+   "address": {
+    "street": "985 Peeler Rd",
+    "locality": "Salisbury",
+    "region": "NC",
+    "postalCode": "28147"
+   },
+   "phone": "(704) 255-5238",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-85, Exit 71"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "75 truck parking spaces (amenities list); the parking section lists 44 general spaces plus 31 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "31 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-20"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    }
+   ],
+   "notes": "Northeast of Charlotte on I-85 in Salisbury, across from Love's #507 at the same exit.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #7983 location page",
+     "url": "https://pilotcompany.com/locations/us/nc/salisbury/985-peeler-rd"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Love's Travel Stop #507 (Salisbury)",
+   "website": "https://www.loves.com/locations/nc/salisbury/loves-travel-stop-salisbury-507",
+   "address": {
+    "street": "1105 Peeler Rd. Suite 100",
+    "locality": "Salisbury",
+    "region": "NC",
+    "postalCode": "28146"
+   },
+   "phone": "(704) 630-6767",
+   "hours": "Store open 24 hours; Truck Care 6 a.m. – 11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-85, Exit 71"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "95"
+    },
+    {
+     "label": "Showers",
+     "value": "9"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "Northeast of Charlotte on I-85 in Salisbury, the largest listed Love's lot in the area.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #507 location page",
+     "url": "https://www.loves.com/locations/nc/salisbury/loves-travel-stop-salisbury-507"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Pilot Travel Center #7976 (Troutman)",
+   "website": "https://pilotcompany.com/locations/us/nc/troutman/1006-charlotte-hwy",
+   "address": {
+    "street": "1006 Charlotte Hwy",
+    "locality": "Troutman",
+    "region": "NC",
+    "postalCode": "28166"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-77, Exit 42"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "95 truck parking spaces (amenities list); the parking section lists 47 general spaces plus 48 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "48 reservable Prime Parking spaces; semi $17.00, as listed on 2026-12-20"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "North of Charlotte on I-77 in Troutman, between Mooresville and Statesville. The page does not show a store phone.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #7976 location page",
+     "url": "https://pilotcompany.com/locations/us/nc/troutman/1006-charlotte-hwy"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Love's Travel Stop #497 (Statesville)",
+   "website": "https://www.loves.com/locations/nc/statesville/loves-travel-stop-statesville-497",
+   "address": {
+    "street": "229 Mocksville Hwy",
+    "locality": "Statesville",
+    "region": "NC",
+    "postalCode": "28625"
+   },
+   "phone": "(704) 838-1539",
+   "hours": "Store open 24 hours; Truck Care 6 a.m. – 11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-40, Exit 154 (Old Mocksville Rd)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "74"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "North of Charlotte, on I-40 east of Statesville.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #497 location page",
+     "url": "https://www.loves.com/locations/nc/statesville/loves-travel-stop-statesville-497"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Pilot Dealer #7996 (Monroe)",
+   "website": "https://pilotcompany.com/locations/us/nc/monroe/2700-chamber-dr",
+   "address": {
+    "street": "2700 Chamber Dr",
+    "locality": "Monroe",
+    "region": "NC",
+    "postalCode": "28110"
+   },
+   "phone": "(980) 315-4010",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "US-74 & Chamber Dr"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "50 truck parking spaces (amenities list); the parking section lists 15 general spaces plus 35 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "35 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-20"
+    }
+   ],
+   "notes": "Southeast of Charlotte on US-74 in Monroe. Listed as a Pilot Dealer; most of its parking is reservable Prime Parking, and the amenities list shows no showers.",
+   "sources": [
+    {
+     "label": "Pilot Dealer #7996 location page",
+     "url": "https://pilotcompany.com/locations/us/nc/monroe/2700-chamber-dr"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Love's Travel Stop #697 (Newton)",
+   "website": "https://www.loves.com/locations/nc/newton/loves-travel-stop-newton-697",
+   "address": {
+    "street": "1760 Southfork Dr",
+    "locality": "Newton",
+    "region": "NC",
+    "postalCode": "28658"
+   },
+   "phone": "(828) 466-6788",
+   "hours": "Store open 24 hours; Truck Care 6 a.m. – 11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "Hwy 321, Exit 37 (Hwy 10)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "104"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "6"
+    }
+   ],
+   "notes": "Northwest of Charlotte on US-321 in Newton, a large lot off the interstate corridors.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #697 location page",
+     "url": "https://www.loves.com/locations/nc/newton/loves-travel-stop-newton-697"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Pilot Travel Center #7971 (Conover)",
+   "website": "https://pilotcompany.com/locations/us/nc/conover/1343-rock-barn-rd-ne",
+   "address": {
+    "street": "1343 Rock Barn Rd NE",
+    "locality": "Conover",
+    "region": "NC",
+    "postalCode": "28613"
+   },
+   "phone": "(828) 465-5256",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-40, Exit 133"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "62 truck parking spaces (amenities list); the parking section lists 43 general spaces plus 19 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "19 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-20"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "Northwest of Charlotte on I-40 in Conover, near Hickory.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #7971 location page",
+     "url": "https://pilotcompany.com/locations/us/nc/conover/1343-rock-barn-rd-ne"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Flying J Travel Center #711 (Blacksburg)",
+   "website": "https://pilotcompany.com/locations/us/sc/blacksburg/1011-n-mountain-st",
+   "address": {
+    "street": "1011 N Mountain St",
+    "locality": "Blacksburg",
+    "region": "SC",
+    "postalCode": "29702"
+   },
+   "phone": "(864) 839-3769",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-85, Exit 102"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "148 truck parking spaces (amenities list); the parking section lists 124 general spaces plus 30 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "30 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-20"
+    },
+    {
+     "label": "Showers",
+     "value": "15"
+    }
+   ],
+   "notes": "Southwest of Charlotte on I-85 in Blacksburg, SC. The page shows a banner: \"Store enhancements underway - Some amenities temporarily unavailable.\"",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #711 location page",
+     "url": "https://pilotcompany.com/locations/us/sc/blacksburg/1011-n-mountain-st"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Love's Travel Stop #397 (Blacksburg)",
+   "website": "https://www.loves.com/locations/sc/blacksburg/loves-travel-stop-blacksburg-397",
+   "address": {
+    "street": "116 Priester Road",
+    "locality": "Blacksburg",
+    "region": "SC",
+    "postalCode": "29702"
+   },
+   "phone": "(864) 839-1543",
+   "hours": "Store open 24 hours; Truck Care 6 a.m. – 11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-85, Exit 104"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "94"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "9"
+    }
+   ],
+   "notes": "Southwest of Charlotte on I-85 in Blacksburg, SC.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #397 location page",
+     "url": "https://www.loves.com/locations/sc/blacksburg/loves-travel-stop-blacksburg-397"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "Pilot Travel Center #4566 (Blacksburg)",
+   "website": "https://pilotcompany.com/locations/us/sc/blacksburg/2768-e-cherokee-st",
+   "address": {
+    "street": "2768 E Cherokee St",
+    "locality": "Blacksburg",
+    "region": "SC",
+    "postalCode": "29702"
+   },
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-85, Exit 106"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "114 truck parking spaces (amenities list); the parking section lists 92 general spaces plus 22 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "22 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-20"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "Southwest of Charlotte on I-85 in Blacksburg, SC. The page does not show a store phone.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #4566 location page",
+     "url": "https://pilotcompany.com/locations/us/sc/blacksburg/2768-e-cherokee-st"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  },
+  {
+   "name": "ONE9 Travel Center #453 (Gaffney)",
+   "website": "https://pilotcompany.com/locations/us/sc/gaffney/909-hyatt-st",
+   "address": {
+    "street": "909 Hyatt St",
+    "locality": "Gaffney",
+    "region": "SC",
+    "postalCode": "29341"
+   },
+   "phone": "(864) 261-1671",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-85, Exit 90"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "100 truck parking spaces (amenities list); the parking section lists 83 general spaces plus 20 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "20 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-20"
+    },
+    {
+     "label": "Showers",
+     "value": "8"
+    }
+   ],
+   "notes": "Southwest of Charlotte on I-85 in Gaffney, SC, past Blacksburg.",
+   "sources": [
+    {
+     "label": "ONE9 Travel Center #453 location page",
+     "url": "https://pilotcompany.com/locations/us/sc/gaffney/909-hyatt-st"
+    }
+   ],
+   "lastChecked": "2026-12-20"
+  }
+ ],
+ "tips": [
+  "Pilot Travel Center #275 at 3807 Statesville Ave (I-85/77, Exit 39) in Charlotte showed \"Temporarily closed - Other locations available nearby\" on its location page on 2026-12-20, so do not plan on it until Pilot lists it as open again.",
+  "Inside Charlotte, Love's #714 on Sam Wilson Road (I-85 Exit 29) lists 53 truck spaces and a store open 24 hours.",
+  "The largest listed lots around the metro are Flying J #711 Blacksburg (148), Flying J #714 Rock Hill (141), Pilot #4566 Blacksburg (114), Love's #697 Newton (104), and ONE9 #453 Gaffney (100).",
+  "Reservable Prime Parking is listed at Pilot #7976 Troutman ($17.00 semi), Flying J #714 Rock Hill, Flying J #711, Pilot #4566, and ONE9 #453 ($18.00 semi), and at Pilot #56 Kannapolis, Pilot #7983 Salisbury, Pilot Dealer #7996 Monroe, and ONE9 #4567 Rock Hill ($20.00 semi), as listed on 2026-12-20."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight in Charlotte?",
+   "a": "Love's Travel Stop #714 at 2603 Sam Wilson Road (I-85 Exit 29) in west Charlotte lists 53 truck parking spaces and is open 24 hours, checked December 20, 2026. Pilot Travel Center #275 on Statesville Ave was marked temporarily closed on 2026-12-20."
+  },
+  {
+   "q": "Which truck stops near Charlotte have the most spaces?",
+   "a": "Flying J #711 Blacksburg (148), Flying J #714 Rock Hill (141), Pilot #4566 Blacksburg (114), Love's #697 Newton (104), ONE9 #453 Gaffney (100), Pilot #7976 Troutman (95), Love's #507 Salisbury (95), and Love's #397 Blacksburg (94), per each operator's location page checked December 20, 2026."
+  },
+  {
+   "q": "Can I reserve truck parking near Charlotte?",
+   "a": "Yes. Pilot and Flying J locations around Charlotte list reservable Prime Parking, including Pilot #7976 Troutman ($17.00 semi), Flying J #714 Rock Hill ($18.00 semi), and Pilot #56 Kannapolis ($20.00 semi), as listed on 2026-12-20."
+  }
+ ]
+}
