@@ -1,0 +1,552 @@
+{
+ "city": "San Antonio",
+ "state": "TX",
+ "stateName": "Texas",
+ "citySlug": "san-antonio",
+ "lastUpdated": "2026-12-21",
+ "metaDescription": "Overnight truck parking around San Antonio, TX: Petro and TA on I-10 east (250 and 238 spaces), Flying J and Pilot on I-10, Pilot on I-37, Love's on I-35 and Loop 410, plus New Braunfels, Seguin, Natalia, Pearsall and Pleasanton stops, dated.",
+ "intro": "San Antonio's biggest truck stops sit on I-10 east of downtown, where Petro San Antonio lists 250 truck parking spaces at Exit 581 and TA San Antonio lists 238 at Exit 583, next to Flying J #737. Pilot #306 is at I-10 Exit 582, and Pilot #467 is on I-37 at Loop 1604. On the south side, Love's #242 (I-35 Exit 144, 91 spaces) and Love's #960 (Loop 410 Exit 42, 70 spaces) are the Love's stops. Nearby towns add more: New Braunfels on I-35, Seguin on I-10, and Natalia and Pearsall on I-35 southwest. Counts and prices come from each operator's own location page, checked on December 21, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "Petro San Antonio #0305",
+   "website": "https://www.ta-petro.com/location/tx/petro-san-antonio/",
+   "address": {
+    "street": "1112 Ackerman Road",
+    "locality": "San Antonio",
+    "region": "TX",
+    "postalCode": "78219-4521"
+   },
+   "phone": "210-661-9416",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 581 at Ackerman Road"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "250 truck parking spaces (per location page)"
+    },
+    {
+     "label": "Truck service",
+     "value": "In-bay service hours Mon-Sun 12:00 AM - 12:00 AM; 7 truck service bays"
+    }
+   ],
+   "notes": "On I-10 east of downtown. The page's description says drivers can park overnight in one of its 250 truck parking spaces, and it has a Reserve-It! truck parking link. Store hours are not stated on the page.",
+   "sources": [
+    {
+     "label": "Petro San Antonio location page",
+     "url": "https://www.ta-petro.com/location/tx/petro-san-antonio/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "TA San Antonio",
+   "website": "https://www.ta-petro.com/location/tx/ta-san-antonio/",
+   "address": {
+    "street": "6170 I-10 East",
+    "locality": "San Antonio",
+    "region": "TX",
+    "postalCode": "78219-4507"
+   },
+   "phone": "210-310-0145",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 583, Foster Rd."
+    },
+    {
+     "label": "Truck spaces",
+     "value": "238 truck parking spaces (per location page)"
+    },
+    {
+     "label": "Truck service",
+     "value": "In-bay service hours Mon-Sun 12:00 AM - 12:00 AM; 7 truck service bays"
+    }
+   ],
+   "notes": "Same stretch of I-10 east as Flying J #737 at Exit 583. The page has a Reserve-It! truck parking link. Store hours are not stated on the page.",
+   "sources": [
+    {
+     "label": "TA San Antonio location page",
+     "url": "https://www.ta-petro.com/location/tx/ta-san-antonio/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Flying J Travel Center #737 (San Antonio)",
+   "website": "https://pilotcompany.com/locations/us/tx/san-antonio/1815-n-foster-rd",
+   "address": {
+    "street": "1815 N Foster Rd",
+    "locality": "San Antonio",
+    "region": "TX",
+    "postalCode": "78244"
+   },
+   "phone": "(210) 666-2266",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 583"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "155 general parking spaces plus 35 Prime Parking spaces, per the parking section (amenities list: 190 truck parking spaces)"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "35 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-21"
+    },
+    {
+     "label": "Showers",
+     "value": "12"
+    }
+   ],
+   "notes": "East side of San Antonio on I-10, near TA San Antonio.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #737 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/san-antonio/1815-n-foster-rd"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Pilot Travel Center #306 (San Antonio)",
+   "website": "https://pilotcompany.com/locations/us/tx/san-antonio/5619-i-10-e",
+   "address": {
+    "street": "5619 I-10 E",
+    "locality": "San Antonio",
+    "region": "TX",
+    "postalCode": "78219"
+   },
+   "phone": "(210) 661-5353",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 582"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "74 general parking spaces plus 13 Prime Parking spaces, per the parking section (amenities list: 50 truck parking spaces and 55 truck & bobtail parking spaces)"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "13 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-21"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    }
+   ],
+   "notes": "I-10 east, one exit west of the Foster Road stops.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #306 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/san-antonio/5619-i-10-e"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Pilot Travel Center #467 (San Antonio)",
+   "website": "https://pilotcompany.com/locations/us/tx/san-antonio/4105-s-loop-1604-e",
+   "address": {
+    "street": "4105 S Loop 1604 E",
+    "locality": "San Antonio",
+    "region": "TX",
+    "postalCode": "78264"
+   },
+   "phone": "(210) 626-9183",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-37, Exit 125"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "73 general parking spaces plus 15 Prime Parking spaces, per the parking section (amenities list: 88 truck parking spaces)"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "15 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-21"
+    },
+    {
+     "label": "Showers",
+     "value": "8"
+    }
+   ],
+   "notes": "South side of San Antonio where I-37 meets Loop 1604.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #467 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/san-antonio/4105-s-loop-1604-e"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Love's Travel Stop #242 (San Antonio)",
+   "website": "https://www.loves.com/locations/tx/san-antonio/loves-travel-stop-san-antonio-242",
+   "address": {
+    "street": "11361 S. I-35",
+    "locality": "San Antonio",
+    "region": "TX",
+    "postalCode": "78073"
+   },
+   "phone": "(210) 623-2329",
+   "hours": "Store open 24 hours; Truck Care open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-35, Exit 144 @ Fischer Rd"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "91"
+    },
+    {
+     "label": "Showers",
+     "value": "4"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "6"
+    }
+   ],
+   "notes": "South San Antonio on I-35 toward Laredo. The amenities list includes overnight parking.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #242 location page",
+     "url": "https://www.loves.com/locations/tx/san-antonio/loves-travel-stop-san-antonio-242"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Love's Travel Stop #960 (San Antonio)",
+   "website": "https://www.loves.com/locations/tx/san-antonio/loves-travel-stop-san-antonio-960",
+   "address": {
+    "street": "9530 Southton Rd",
+    "locality": "San Antonio",
+    "region": "TX",
+    "postalCode": "78223"
+   },
+   "phone": "(210) 507-5467",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-410, Exit 42"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "70"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "On Loop 410 on the south side of the city.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #960 location page",
+     "url": "https://www.loves.com/locations/tx/san-antonio/loves-travel-stop-san-antonio-960"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "TA New Braunfels",
+   "website": "https://www.ta-petro.com/location/tx/ta-new-braunfels/",
+   "address": {
+    "street": "4817 I-35 North",
+    "locality": "New Braunfels",
+    "region": "TX",
+    "postalCode": "78130-7185"
+   },
+   "phone": "830-608-9395",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-35, Exit 193"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "220 truck parking spaces (per location page)"
+    },
+    {
+     "label": "Truck service",
+     "value": "In-bay service hours Mon-Sun 12:00 AM - 12:00 AM; 6 truck service bays"
+    }
+   ],
+   "notes": "Northeast of San Antonio on I-35 toward Austin. The page has a Reserve-It! truck parking link. Store hours are not stated on the page.",
+   "sources": [
+    {
+     "label": "TA New Braunfels location page",
+     "url": "https://www.ta-petro.com/location/tx/ta-new-braunfels/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Pilot Travel Center #330 (New Braunfels)",
+   "website": "https://pilotcompany.com/locations/us/tx/new-braunfels/4142-tx-337-loop",
+   "address": {
+    "street": "4142 TX-337 Loop",
+    "locality": "New Braunfels",
+    "region": "TX",
+    "postalCode": "78130"
+   },
+   "phone": "(830) 629-1424",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-35, Exit 184"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "84 general parking spaces plus 36 Prime Parking spaces, per the parking section (amenities list: 120 truck parking spaces)"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "36 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-21"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "Northeast of San Antonio on I-35 in New Braunfels.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #330 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/new-braunfels/4142-tx-337-loop"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Love's Travel Stop #463 (Seguin)",
+   "website": "https://www.loves.com/locations/tx/seguin/loves-travel-stop-seguin-463",
+   "address": {
+    "street": "3158 I-10 W",
+    "locality": "Seguin",
+    "region": "TX",
+    "postalCode": "78155"
+   },
+   "phone": "(830) 372-6190",
+   "hours": "Store open 24 hours; Truck Care open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 604"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "61"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "East of San Antonio on I-10 toward Houston.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #463 location page",
+     "url": "https://www.loves.com/locations/tx/seguin/loves-travel-stop-seguin-463"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "ONE9 Dealer #1418 (Seguin)",
+   "website": "https://pilotcompany.com/locations/us/tx/seguin/1120-fm-775",
+   "address": {
+    "street": "1120 FM 775",
+    "locality": "Seguin",
+    "region": "TX",
+    "postalCode": "78155"
+   },
+   "phone": "(830) 415-0901",
+   "hours": "Open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-10, Exit 601"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "52 general parking spaces (per the parking section and amenities list)"
+    }
+   ],
+   "notes": "East of San Antonio on I-10 in Seguin. No Prime Parking is listed on the page.",
+   "sources": [
+    {
+     "label": "ONE9 Dealer #1418 location page",
+     "url": "https://pilotcompany.com/locations/us/tx/seguin/1120-fm-775"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Love's Travel Stop #471 (Natalia)",
+   "website": "https://www.loves.com/locations/tx/natalia/loves-travel-stop-natalia-471",
+   "address": {
+    "street": "21548 FM 471 S",
+    "locality": "Natalia",
+    "region": "TX",
+    "postalCode": "78059"
+   },
+   "phone": "(830) 663-5540",
+   "hours": "Store open 24 hours; Truck Care 6 a.m. – 11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-35, Exit 127"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "88"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "9"
+    }
+   ],
+   "notes": "Southwest of San Antonio on I-35, across from TA Express Natalia at the same exit.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #471 location page",
+     "url": "https://www.loves.com/locations/tx/natalia/loves-travel-stop-natalia-471"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "TA Express Natalia",
+   "website": "https://www.ta-petro.com/location/tx/ta-express-natalia/",
+   "address": {
+    "street": "21561 FM 471",
+    "locality": "Natalia",
+    "region": "TX",
+    "postalCode": "78059"
+   },
+   "phone": "830-453-3897",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-35, Exit 127"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "90 truck parking spaces (per location page)"
+    }
+   ],
+   "notes": "Southwest of San Antonio on I-35. The page has a Reserve-It! truck parking link. Store hours are not stated on the page.",
+   "sources": [
+    {
+     "label": "TA Express Natalia location page",
+     "url": "https://www.ta-petro.com/location/tx/ta-express-natalia/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "Petro Pearsall",
+   "website": "https://www.ta-petro.com/location/tx/petro-pearsall/",
+   "address": {
+    "street": "110 S. I-35 Frontage Rd.",
+    "locality": "Pearsall",
+    "region": "TX",
+    "postalCode": "78061"
+   },
+   "phone": "830-334-8222",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-35, Exit 101 (southbound and northbound)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "175 truck parking spaces (per location page)"
+    }
+   ],
+   "notes": "Farther southwest on I-35 toward Laredo. The page has a Reserve-It! truck parking link.",
+   "sources": [
+    {
+     "label": "Petro Pearsall location page",
+     "url": "https://www.ta-petro.com/location/tx/petro-pearsall/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  },
+  {
+   "name": "TA Express Pleasanton",
+   "website": "https://www.ta-petro.com/location/tx/ta-express-pleasanton/",
+   "address": {
+    "street": "109963 Interstate 37",
+    "locality": "Pleasanton",
+    "region": "TX",
+    "postalCode": "78064"
+   },
+   "phone": "726-224-0813",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-37/Hwy 97"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "75 truck parking spaces (per location page)"
+    }
+   ],
+   "notes": "South of San Antonio on I-37 toward Corpus Christi. The page has a Reserve-It! truck parking link. Store hours are not stated on the page.",
+   "sources": [
+    {
+     "label": "TA Express Pleasanton location page",
+     "url": "https://www.ta-petro.com/location/tx/ta-express-pleasanton/"
+    }
+   ],
+   "lastChecked": "2026-12-21"
+  }
+ ],
+ "tips": [
+  "The largest listed lots are on I-10 east: Petro San Antonio #0305 (250), TA San Antonio (238), and Flying J #737 (155 general plus 35 Prime Parking). TA New Braunfels on I-35 lists 220.",
+  "Reservable Prime Parking is listed at Flying J #737 (semi $20.00), Pilot #306, Pilot #467, and Pilot #330 New Braunfels (semi $18.00), as listed on 2026-12-21.",
+  "TA, Petro, and TA Express pages around San Antonio show a Reserve-It! truck parking link but do not state a price on the location page.",
+  "Pilot pages show live Prime Parking availability; the counts here are the totals listed on each page, not current availability."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight in San Antonio?",
+   "a": "On I-10 east, Petro San Antonio #0305 at 1112 Ackerman Road (Exit 581) lists 250 truck parking spaces and TA San Antonio at 6170 I-10 East (Exit 583) lists 238, checked December 21, 2026. Flying J #737 at the same exit lists 155 general plus 35 Prime Parking spaces."
+  },
+  {
+   "q": "Which truck stops near San Antonio have the most spaces?",
+   "a": "Petro San Antonio (250), TA San Antonio (238), TA New Braunfels (220), Flying J #737 (190 in the amenities list), Petro Pearsall (175), and Pilot #330 New Braunfels (120 in the amenities list), per each operator's location page checked December 21, 2026."
+  },
+  {
+   "q": "Can I reserve truck parking near San Antonio?",
+   "a": "Yes. Flying J #737 lists Prime Parking at $20.00 for a semi, and Pilot #306, Pilot #467, and Pilot #330 New Braunfels list $18.00 for a semi, as listed on 2026-12-21. TA and Petro locations show a Reserve-It! link."
+  }
+ ]
+}
