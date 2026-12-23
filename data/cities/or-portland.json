@@ -1,0 +1,388 @@
+{
+ "city": "Portland",
+ "state": "OR",
+ "stateName": "Oregon",
+ "citySlug": "portland",
+ "lastUpdated": "2026-12-22",
+ "metaDescription": "Overnight truck parking around Portland, OR: Jubitz at I-5 Exit 307, TA and Love's in Troutdale on I-84, TA and Flying J in Aurora on I-5, plus Salem, Albany and WSDOT Gee Creek rest areas, dated.",
+ "intro": "Portland's best-known truck stop is Jubitz in North Portland at I-5 Exit 307, which lists over 250 free and 18 reserved truck parking spots. East of the city on I-84, TA Troutdale lists 240 truck parking spaces and Love's #449 lists 96, both at Exit 17. South on I-5, TA Aurora lists 275 spaces at Exit 278 next to Flying J #584. Salem/Brooks and Albany add Pilot, Love's and EZ Trip stops farther south, and WSDOT's Gee Creek rest areas north of Vancouver, WA are public options on I-5. Counts and prices come from each operator's own page, checked on December 22, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "Jubitz Travel Center (Portland)",
+   "website": "https://jubitz.com/travel-center-truck-stop/",
+   "address": {
+    "street": "10210 N. Vancouver Way",
+    "locality": "Portland",
+    "region": "OR",
+    "postalCode": "97217"
+   },
+   "phone": "503-283-1111",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 307 (per Jubitz)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "Over 250 free and 18 reserved truck parking spots, per Jubitz's truck stop page; the amenities page also says \"over 300 free parking spots\" in one section and \"over 250 free parking spots\" in another, and the homepage says 300 well-lit truck parking spots"
+    },
+    {
+     "label": "Showers",
+     "value": "11 private showers (per Jubitz amenities page)"
+    }
+   ],
+   "notes": "Independent truck stop in North Portland near Portland International Airport. Jubitz describes 15 acres of lighted, paved and striped truck parking, including a separate area for bobtail units, plus long-term, electrified and Reserved Paid Truck Parking. The reserved parking price is not stated on these pages. Store hours are not stated on these pages; ODOT's truck stop list marks Jubitz as 24/7.",
+   "sources": [
+    {
+     "label": "Jubitz truck stop page (parking count, Exit 307)",
+     "url": "https://jubitz.com/travel-center-truck-stop/"
+    },
+    {
+     "label": "Jubitz truck stop amenities page",
+     "url": "https://jubitz.com/travel-center-truck-stop/truck-stop-amenities/"
+    },
+    {
+     "label": "Jubitz contact page (address, phone)",
+     "url": "https://jubitz.com/contact/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "TA Troutdale #0183",
+   "website": "https://www.ta-petro.com/location/or/ta-troutdale/",
+   "address": {
+    "street": "790 N W Frontage Road",
+    "locality": "Troutdale",
+    "region": "OR",
+    "postalCode": "97060-9514"
+   },
+   "phone": "503-666-1588",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-84, Exit 17"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "240 truck parking spaces (per location page)"
+    },
+    {
+     "label": "Truck service",
+     "value": "In-bay service hours Mon-Sun 06:00 AM - 11:00 PM; 4 truck service bays"
+    }
+   ],
+   "notes": "East of Portland on I-84, across from Love's #449 at the same exit. The page's description says professional truck drivers can park overnight in one of its 240 truck parking spaces, and it has a Reserve It! truck parking link.",
+   "sources": [
+    {
+     "label": "TA Troutdale location page",
+     "url": "https://www.ta-petro.com/location/or/ta-troutdale/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Love's Travel Stop #449 (Troutdale)",
+   "website": "https://www.loves.com/locations/or/troutdale/loves-travel-stop-troutdale-449",
+   "address": {
+    "street": "400 NW Frontage Rd",
+    "locality": "Troutdale",
+    "region": "OR",
+    "postalCode": "97060"
+   },
+   "phone": "(503) 665-7741",
+   "hours": "Store open 24 hours; Truck Care open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-84, Exit 17"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "96"
+    },
+    {
+     "label": "Showers",
+     "value": "8"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "East of Portland on I-84. The amenities list includes overnight parking.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #449 location page",
+     "url": "https://www.loves.com/locations/or/troutdale/loves-travel-stop-troutdale-449"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "TA Aurora #0056",
+   "website": "https://www.ta-petro.com/location/or/ta-aurora/",
+   "address": {
+    "street": "21856 Bents Road NE",
+    "locality": "Aurora",
+    "region": "OR",
+    "postalCode": "97002-8676"
+   },
+   "phone": "503-678-2111",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 278"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "275 truck parking spaces (per location page)"
+    },
+    {
+     "label": "Truck service",
+     "value": "In-bay service hours Mon-Sun 6:00 AM - 11:00 PM; 2 truck service bays"
+    }
+   ],
+   "notes": "South of Portland on I-5, at the same exit as Flying J #584. The page's description says professional truck drivers can park overnight in one of its 275 truck parking spaces, and it has a Reserve It! truck parking link.",
+   "sources": [
+    {
+     "label": "TA Aurora location page",
+     "url": "https://www.ta-petro.com/location/or/ta-aurora/"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Flying J Travel Center #584 (Aurora)",
+   "website": "https://pilotcompany.com/locations/us/or/aurora/12334-ehlen-road-ne",
+   "address": {
+    "street": "12334 Ehlen Road NE",
+    "locality": "Aurora",
+    "region": "OR",
+    "postalCode": "97002"
+   },
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 278"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "17 general parking spaces plus 34 Prime Parking spaces, per the parking section (amenities list: 51 truck parking spaces)"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "34 reservable Prime Parking spaces; semi $22.00, as listed on 2026-12-22"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "South of Portland on I-5, near TA Aurora. The location page lists only a service center phone, (833) 260-7867, so no store phone is given here; ODOT's truck stop list gives 503-678-1262 for this stop.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #584 location page",
+     "url": "https://pilotcompany.com/locations/us/or/aurora/12334-ehlen-road-ne"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Pilot Travel Center #386 (Salem/Brooks)",
+   "website": "https://pilotcompany.com/locations/us/or/salem/4220-brooklake-rd-ne",
+   "address": {
+    "street": "4220 Brooklake Rd NE",
+    "locality": "Salem",
+    "region": "OR",
+    "postalCode": "97305"
+   },
+   "phone": "(503) 463-1114",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 263"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "62 general parking spaces plus 26 Prime Parking spaces, per the parking section (amenities list: 88 truck parking spaces)"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "26 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-22"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "South of Portland on I-5 between Aurora and Salem. The phone is the service center number shown on the location page. ODOT's truck stop list places this stop in Brooks, OR.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #386 location page",
+     "url": "https://pilotcompany.com/locations/us/or/salem/4220-brooklake-rd-ne"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Love's Travel Stop #728 (Albany)",
+   "website": "https://www.loves.com/locations/or/albany/loves-travel-stop-albany-728",
+   "address": {
+    "street": "6457 Old Salem Rd NE",
+    "locality": "Albany",
+    "region": "OR",
+    "postalCode": "97321"
+   },
+   "phone": "(541) 928-1900",
+   "hours": "Store open 24 hours; Truck Care open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 238/Old Salem Rd"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "72"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "South of Portland and Salem on I-5. The amenities list includes overnight parking.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #728 location page",
+     "url": "https://www.loves.com/locations/or/albany/loves-travel-stop-albany-728"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "EZ Trip Travel Center #1232 (Albany)",
+   "website": "https://pilotcompany.com/locations/us/or/albany/33380-or-34",
+   "address": {
+    "street": "33380 OR-34",
+    "locality": "Albany",
+    "region": "OR",
+    "postalCode": "97322"
+   },
+   "phone": "(458) 246-1037",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 228"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "30 general parking spaces (per the parking section and amenities list)"
+    },
+    {
+     "label": "Showers",
+     "value": "3"
+    }
+   ],
+   "notes": "Pilot Company network location south of Portland on I-5 at Albany. No Prime Parking is listed on the page.",
+   "sources": [
+    {
+     "label": "EZ Trip Travel Center #1232 location page",
+     "url": "https://pilotcompany.com/locations/us/or/albany/33380-or-34"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Gee Creek Rest Area (I-5 northbound)",
+   "website": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/gee-creek-i-5-northbound",
+   "locationNote": "I-5 northbound, MP 11, 9.7 miles north of Vancouver, WA (WSDOT rest area)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5 northbound, MP 11"
+    },
+    {
+     "label": "Live availability",
+     "value": "In WSDOT's truck parking system (Drivewyze and ParkerTruck apps)"
+    },
+    {
+     "label": "Status",
+     "value": "Open, per WSDOT rest area page"
+    }
+   ],
+   "notes": "Public rest area north of Vancouver, WA, across the river from Portland. WSDOT lists drinking water, restrooms, vending machines and an RV dump station. Truck space count is not stated on the page.",
+   "sources": [
+    {
+     "label": "WSDOT Gee Creek northbound page",
+     "url": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/gee-creek-i-5-northbound"
+    },
+    {
+     "label": "WSDOT truck parking at rest areas page",
+     "url": "https://wsdot.wa.gov/travel/commercial-vehicles/maps-tools-commercial-vehicles/truck-parking-rest-areas"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  },
+  {
+   "name": "Gee Creek Rest Area (I-5 southbound)",
+   "website": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/gee-creek-i-5-southbound",
+   "locationNote": "I-5 southbound, MP 12, 8.1 miles south of Woodland, WA (WSDOT rest area)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5 southbound, MP 12"
+    },
+    {
+     "label": "Live availability",
+     "value": "In WSDOT's truck parking system (Drivewyze and ParkerTruck apps)"
+    },
+    {
+     "label": "Status",
+     "value": "Open, per WSDOT rest area page"
+    }
+   ],
+   "notes": "The southbound twin of the Gee Creek rest area, for trucks heading south toward Vancouver, WA and Portland. Truck space count is not stated on the page.",
+   "sources": [
+    {
+     "label": "WSDOT Gee Creek southbound page",
+     "url": "https://wsdot.wa.gov/travel/roads-bridges/rest-areas/gee-creek-i-5-southbound"
+    },
+    {
+     "label": "WSDOT truck parking at rest areas page",
+     "url": "https://wsdot.wa.gov/travel/commercial-vehicles/maps-tools-commercial-vehicles/truck-parking-rest-areas"
+    }
+   ],
+   "lastChecked": "2026-12-22"
+  }
+ ],
+ "tips": [
+  "The largest listed lots near Portland are TA Aurora (275 truck parking spaces), Jubitz (over 250 free plus 18 reserved) and TA Troutdale (240), per each operator's page checked December 22, 2026.",
+  "Reservable Prime Parking is listed at Flying J #584 Aurora (semi $22.00) and Pilot #386 Salem (semi $18.00), as listed on 2026-12-22. TA Troutdale and TA Aurora show a Reserve It! truck parking link but do not state a price on the location page.",
+  "Jubitz's own pages give different free-parking counts (over 250, over 300, and 300), so call 503-283-1111 if the exact count matters.",
+  "Pilot and Flying J pages show live Prime Parking availability; the counts here are the totals listed on each page, not current availability.",
+  "WSDOT lists the Gee Creek rest areas and the Ridgefield weigh station (north of Ridgefield, MP 15) in its I-5 truck parking availability system."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight in Portland?",
+   "a": "Jubitz Travel Center at 10210 N. Vancouver Way (I-5 Exit 307) lists over 250 free and 18 reserved truck parking spots on its truck stop page, checked December 22, 2026. East of Portland, TA Troutdale #0183 at I-84 Exit 17 lists 240 truck parking spaces."
+  },
+  {
+   "q": "Which truck stops near Portland have the most spaces?",
+   "a": "TA Aurora (275), Jubitz (over 250 free plus 18 reserved), TA Troutdale (240), Love's #449 Troutdale (96), Pilot #386 Salem (88 in the amenities list) and Love's #728 Albany (72), per each operator's page checked December 22, 2026."
+  },
+  {
+   "q": "Can I reserve truck parking near Portland?",
+   "a": "Yes. Flying J #584 in Aurora lists Prime Parking at $22.00 for a semi and Pilot #386 near Salem lists $18.00 for a semi, as listed on 2026-12-22. Jubitz offers Reserved Paid Truck Parking, and TA Troutdale and TA Aurora show a Reserve It! link."
+  }
+ ]
+}
