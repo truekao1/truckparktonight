@@ -1,0 +1,400 @@
+{
+ "city": "Sacramento",
+ "state": "CA",
+ "stateName": "California",
+ "citySlug": "sacramento",
+ "lastUpdated": "2026-12-23",
+ "metaDescription": "Overnight truck parking around Sacramento, CA: Sacramento 49er / Pilot Dealer #879 on I-80, Pilot Dunnigan and Love's Williams on I-5 north, and the Lodi and Lathrop stops on I-5 south, dated.",
+ "intro": "Sacramento's main truck stop is the Sacramento 49er Travel Plaza on El Centro Road at I-80 Exit 85, listed by Pilot as Pilot Dealer #879, which lists 275 truck parking spaces and says big rig parking starts at $20 every 24 hours. North of the city on I-5, Pilot #168 in Dunnigan lists 143 truck parking spaces and Love's #652 in Williams lists 88. South on I-5, Exit 485 west of Lodi has three stops: Flying J #617 (197), Love's #538 (90) and ONE9 #1361 (30), with Flying J #1017 in Lathrop (105) farther south. Orland and Corning add Pilot, Petro and Love's lots farther north on I-5. Counts and prices come from each operator's own page, checked on December 23, 2026; they are not live availability.",
+ "tips": [
+  "The largest listed lots are Sacramento 49er / Pilot Dealer #879 (275 truck parking spaces), Flying J #617 Lodi (197), Pilot #168 Dunnigan (143), Love's #410 Corning (130) and Petro Corning (120), per each operator's page checked December 23, 2026.",
+  "Reservable Prime Parking is listed at Flying J #617 Lodi (semi $22.00), Flying J #1017 Lathrop (semi $25.00), Pilot #168 Dunnigan (semi $18.00) and Pilot #1019 Orland (semi $18.00), as listed on 2026-12-23. Petro Corning shows a Reserve It! truck parking link but does not state a price on the location page.",
+  "Sacramento 49er Travel Plaza's parking page says big rig parking starts at $20 every 24 hours and that free shore power is available, as listed on 2026-12-23.",
+  "I-5 Exit 485 at Lodi has three stops (Flying J #617, Love's #538 and ONE9 #1361) listing more than 300 truck spaces between them.",
+  "Pilot and Flying J pages show live Prime Parking availability; the counts here are the totals listed on each page, not current availability."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight in Sacramento?",
+   "a": "The Sacramento 49er Travel Plaza at 2828 El Centro Rd (I-80 Exit 85), listed by Pilot as Pilot Dealer #879, lists 275 truck parking spaces, and its parking page says big rig parking starts at $20 every 24 hours, as listed on 2026-12-23."
+  },
+  {
+   "q": "Which truck stops near Sacramento have the most spaces?",
+   "a": "Sacramento 49er / Pilot Dealer #879 (275), Flying J #617 Lodi (197), Pilot #168 Dunnigan (143), Love's #410 Corning (130), Petro Corning (120) and Flying J #1017 Lathrop (105), per each operator's page checked December 23, 2026."
+  },
+  {
+   "q": "Can I reserve truck parking near Sacramento?",
+   "a": "Yes. Flying J #617 in Lodi lists Prime Parking at $22.00 for a semi, Flying J #1017 in Lathrop lists $25.00, and Pilot #168 in Dunnigan and Pilot #1019 in Orland list $18.00, as listed on 2026-12-23. Petro Corning shows a Reserve It! link."
+  }
+ ],
+ "listings": [
+  {
+   "name": "Sacramento 49er Travel Plaza / Pilot Dealer #879 (Sacramento)",
+   "website": "https://sacramento49er.com/parking",
+   "address": {
+    "street": "2828 El Centro Rd",
+    "locality": "Sacramento",
+    "region": "CA",
+    "postalCode": "95833"
+   },
+   "phone": "(916) 927-4774",
+   "hours": "Open 24 Hours (per Pilot location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-80, Exit 85 (per Pilot)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "275 general parking spaces (Pilot page, also listed as Truck Parking Spaces (275))"
+    },
+    {
+     "label": "Big rig parking price",
+     "value": "“Big rig parking starts at $20 every 24 hours”, as listed on 2026-12-23 (Sacramento 49er parking page)"
+    },
+    {
+     "label": "Diesel lanes",
+     "value": "7 (Pilot page)"
+    }
+   ],
+   "notes": "Independent travel plaza in northwest Sacramento off I-80, listed on Pilot's site as Pilot Dealer #879. The 49er parking page says it dedicates a large area to controlled big rig parking and offers free shore power. Both sites give the same address and phone number.",
+   "sources": [
+    {
+     "label": "Sacramento 49er Travel Plaza parking page",
+     "url": "https://sacramento49er.com/parking"
+    },
+    {
+     "label": "Pilot Dealer #879 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/sacramento/2828-el-centro-rd"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Pilot Travel Center #168 (Dunnigan)",
+   "website": "https://pilotcompany.com/locations/us/ca/dunnigan/30035-county-road-8",
+   "address": {
+    "street": "30035 County Road 8",
+    "locality": "Dunnigan",
+    "region": "CA",
+    "postalCode": "95937"
+   },
+   "phone": "(530) 724-3000",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 554"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "143 truck parking spaces (amenities list); the parking section lists 107 general parking spaces and 36 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "10"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "36 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-23"
+    }
+   ],
+   "notes": "North of Sacramento on I-5 in Dunnigan, the closest Pilot travel center north of the city.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #168 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/dunnigan/30035-county-road-8"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Flying J Travel Center #617 (Lodi)",
+   "website": "https://pilotcompany.com/locations/us/ca/lodi/15100-thorton-rd",
+   "address": {
+    "street": "15100 Thorton Rd",
+    "locality": "Lodi",
+    "region": "CA",
+    "postalCode": "95242"
+   },
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5/CA-12, Exit 485"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "197 truck parking spaces (amenities list); the parking section lists 134 general parking spaces and 69 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "15"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "69 reservable Prime Parking spaces; semi $22.00, as listed on 2026-12-23"
+    }
+   ],
+   "notes": "South of Sacramento on I-5 at the SR 12 exit west of Lodi, one of three stops at Exit 485. The location page lists only a service center phone, (209) 339-4066, so no store phone is given here.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #617 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/lodi/15100-thorton-rd"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "ONE9 Dealer #1361 (Lodi)",
+   "website": "https://pilotcompany.com/locations/us/ca/lodi/14749-thornton-rd",
+   "address": {
+    "street": "14749 Thornton Rd",
+    "locality": "Lodi",
+    "region": "CA",
+    "postalCode": "95242"
+   },
+   "phone": "(209) 368-8100",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 485"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "30 general parking spaces (also listed as Truck Parking Spaces (30))"
+    }
+   ],
+   "notes": "A smaller One9 dealer stop at the same I-5 Exit 485 as Flying J #617 and Love's #538.",
+   "sources": [
+    {
+     "label": "ONE9 Dealer #1361 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/lodi/14749-thornton-rd"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Love's Travel Stop #538 (Lodi)",
+   "website": "https://www.loves.com/locations/ca/lodi/loves-travel-stop-lodi-538",
+   "address": {
+    "street": "15250 North Thornton Rd",
+    "locality": "Lodi",
+    "region": "CA",
+    "postalCode": "95242"
+   },
+   "phone": "(209) 333-9392",
+   "hours": "Store open 24 hours; Truck Care 6 a.m. – 11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 485"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "90"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "The third stop at I-5 Exit 485 west of Lodi. The amenities list includes overnight parking.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #538 location page",
+     "url": "https://www.loves.com/locations/ca/lodi/loves-travel-stop-lodi-538"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Flying J Travel Center #1017 (Lathrop)",
+   "website": "https://pilotcompany.com/locations/us/ca/lathrop/345-roth-rd",
+   "address": {
+    "street": "345 Roth Rd",
+    "locality": "Lathrop",
+    "region": "CA",
+    "postalCode": "95330"
+   },
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 465"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "105 truck parking spaces (amenities list); the parking section lists 74 general parking spaces and 41 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "9"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "41 reservable Prime Parking spaces; semi $25.00, as listed on 2026-12-23"
+    }
+   ],
+   "notes": "Farther south on I-5 at Roth Road near Lathrop and Stockton. The location page lists only a service center phone, (209) 982-1460, so no store phone is given here.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #1017 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/lathrop/345-roth-rd"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Love's Travel Stop #652 (Williams)",
+   "website": "https://www.loves.com/locations/ca/williams/loves-travel-stop-williams-652",
+   "address": {
+    "street": "100 Marguerite Street",
+    "locality": "Williams",
+    "region": "CA",
+    "postalCode": "95987"
+   },
+   "phone": "(530) 473-3030",
+   "hours": "Store open 24 hours; Truck Care 6 a.m. – 11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 578 (Hwy 20)"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "88"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "North of Sacramento and Dunnigan on I-5 at Williams. The amenities list includes overnight parking.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #652 location page",
+     "url": "https://www.loves.com/locations/ca/williams/loves-travel-stop-williams-652"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Pilot Travel Center #1019 (Orland)",
+   "website": "https://pilotcompany.com/locations/us/ca/orland/4444-commerce-ln",
+   "address": {
+    "street": "4444 Commerce Ln",
+    "locality": "Orland",
+    "region": "CA",
+    "postalCode": "95963"
+   },
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 619"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "73 truck parking spaces (amenities list); the parking section lists 58 general parking spaces and 15 Prime Parking spaces"
+    },
+    {
+     "label": "Showers",
+     "value": "9"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "15 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-23"
+    }
+   ],
+   "notes": "Farther north on I-5 at Orland. The location page lists only a service center phone, (530) 865-0108, so no store phone is given here.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #1019 location page",
+     "url": "https://pilotcompany.com/locations/us/ca/orland/4444-commerce-ln"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Petro Corning",
+   "website": "https://www.ta-petro.com/location/ca/petro-corning/",
+   "address": {
+    "street": "2151 South Avenue",
+    "locality": "Corning",
+    "region": "CA",
+    "postalCode": "96021-9311"
+   },
+   "phone": "530-824-4685",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5 at South Avenue, Exit 630"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "120 truck parking spaces (per location page)"
+    },
+    {
+     "label": "Truck service",
+     "value": "In-bay service hours Mon-Sun: 12:00 AM - 12:00 AM; 6 truck service bays"
+    }
+   ],
+   "notes": "Far north of Sacramento on I-5 at Corning, at the same exit as Love's #410. The page's description says professional truck drivers can park overnight in one of its 120 truck parking spaces, and it has a Reserve It! truck parking link. Store hours are not stated on the page.",
+   "sources": [
+    {
+     "label": "Petro Corning location page",
+     "url": "https://www.ta-petro.com/location/ca/petro-corning/"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  },
+  {
+   "name": "Love's Travel Stop #410 (Corning)",
+   "website": "https://www.loves.com/locations/ca/corning/loves-travel-stop-corning-410",
+   "address": {
+    "street": "2120 South Ave.",
+    "locality": "Corning",
+    "region": "CA",
+    "postalCode": "96021"
+   },
+   "phone": "(530) 824-8767",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-5, Exit 630"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "130"
+    },
+    {
+     "label": "Showers",
+     "value": "15"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "12"
+    }
+   ],
+   "notes": "Far north of Sacramento on I-5 at Corning, at the same exit as Petro Corning. The amenities list includes overnight parking.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #410 location page",
+     "url": "https://www.loves.com/locations/ca/corning/loves-travel-stop-corning-410"
+    }
+   ],
+   "lastChecked": "2026-12-23"
+  }
+ ]
+}
