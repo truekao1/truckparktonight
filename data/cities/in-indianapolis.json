@@ -1,0 +1,585 @@
+{
+ "city": "Indianapolis",
+ "state": "IN",
+ "stateName": "Indiana",
+ "citySlug": "indianapolis",
+ "lastUpdated": "2026-12-24",
+ "metaDescription": "Overnight truck parking around Indianapolis, IN: Flying J and Mr. Fuel on I-465, TA and Love's in Whitestown and Clayton/Mooresville, plus Lebanon, Pittsboro, Greenfield, Pendleton, Whiteland, Shelbyville and Knightstown, dated.",
+ "intro": "Indianapolis sits at the crossing of I-65, I-69, I-70 and I-74, with I-465 looping the city. Inside the loop, Flying J #649 and Mr. Fuel #721 are both at I-465 Exit 4 on the south side. Just outside the loop, TA Whitestown lists 169 truck parking spaces on I-65, and Love's #254 in Mooresville lists 173 on I-70 at the same exit as TA Clayton. South of the city, Flying J #656 in Whiteland lists 173 truck parking spaces at I-65 Exit 95. Counts and Prime Parking prices come from each operator's own page, checked on December 24, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "Flying J Travel Center #649 (Indianapolis)",
+   "website": "https://pilotcompany.com/locations/us/in/indianapolis/1720-w-thompson-rd",
+   "address": {
+    "street": "1720 W Thompson Rd",
+    "locality": "Indianapolis",
+    "region": "IN",
+    "postalCode": "46217"
+   },
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-465, Exit 4"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "107 truck parking spaces (amenities list); the parking section lists 62 general parking spaces and 50 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "50 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-24"
+    }
+   ],
+   "notes": "South side of Indianapolis on I-465, at the same exit as Mr. Fuel #721. The location page lists a service center phone, (317) 783-5543, and does not list a separate store phone, so no store phone is given here. The amenities list does not show a shower count.",
+   "sources": [
+    {
+     "label": "Flying J #649 Indianapolis location page",
+     "url": "https://pilotcompany.com/locations/us/in/indianapolis/1720-w-thompson-rd"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Mr. Fuel Travel Center #721 (Indianapolis)",
+   "website": "https://pilotcompany.com/locations/us/in/indianapolis/4610-s-harding-st",
+   "address": {
+    "street": "4610 S Harding St",
+    "locality": "Indianapolis",
+    "region": "IN",
+    "postalCode": "46217"
+   },
+   "phone": "(317) 780-6631",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-465, Exit 4"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "49 truck parking spaces (amenities list); the parking section lists 34 general parking spaces and 15 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "15 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-24"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "South side of Indianapolis on I-465, at the same exit as Flying J #649. Mr. Fuel is a Pilot Company brand.",
+   "sources": [
+    {
+     "label": "Mr. Fuel #721 Indianapolis location page",
+     "url": "https://pilotcompany.com/locations/us/in/indianapolis/4610-s-harding-st"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "TA Whitestown #0173",
+   "website": "https://www.ta-petro.com/location/in/ta-whitestown/",
+   "address": {
+    "street": "5930 Whitestown Pkwy",
+    "locality": "Whitestown",
+    "region": "IN",
+    "postalCode": "46075-9801"
+   },
+   "phone": "317-769-3291",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-65, State Road 334, Exit 130"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "169 truck parking spaces (per location page)"
+    },
+    {
+     "label": "Truck service",
+     "value": "In-bay service hours Mon-Sun 12:00 AM - 12:00 AM; 4 truck service bays"
+    }
+   ],
+   "notes": "Northwest of Indianapolis on I-65. The page's description says professional truck drivers can park overnight in one of its 169 truck parking spaces, and it has a Reserve It! truck parking link. Store hours are not stated on the page.",
+   "sources": [
+    {
+     "label": "TA Whitestown location page",
+     "url": "https://www.ta-petro.com/location/in/ta-whitestown/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Love's Travel Stop #459 (Whitestown)",
+   "website": "https://www.loves.com/locations/in/whitestown/loves-travel-stop-whitestown-459",
+   "address": {
+    "street": "4155 S Indianapolis Rd",
+    "locality": "Whitestown",
+    "region": "IN",
+    "postalCode": "46075"
+   },
+   "phone": "(317) 769-2330",
+   "hours": "Store open 24 hours; Truck Care 6 a.m. – 11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-65, Exit 133"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "90"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "9"
+    }
+   ],
+   "notes": "Northwest of Indianapolis on I-65. The amenities list includes overnight parking.",
+   "sources": [
+    {
+     "label": "Love's #459 Whitestown location page",
+     "url": "https://www.loves.com/locations/in/whitestown/loves-travel-stop-whitestown-459"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Flying J Travel Center #652 (Lebanon)",
+   "website": "https://pilotcompany.com/locations/us/in/lebanon/520-s-state-rd-39",
+   "address": {
+    "street": "520 S State Rd 39",
+    "locality": "Lebanon",
+    "region": "IN",
+    "postalCode": "46052"
+   },
+   "phone": "(765) 483-9755",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-65, Exit 139"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "119 truck parking spaces (amenities list); the parking section lists 105 general parking spaces and 18 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "18 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-24"
+    },
+    {
+     "label": "Showers",
+     "value": "11"
+    }
+   ],
+   "notes": "Northwest of Indianapolis on I-65, north of Whitestown.",
+   "sources": [
+    {
+     "label": "Flying J #652 Lebanon location page",
+     "url": "https://pilotcompany.com/locations/us/in/lebanon/520-s-state-rd-39"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "TA Clayton #0257",
+   "website": "https://www.ta-petro.com/location/in/ta-clayton/",
+   "address": {
+    "street": "10346 S. State Road 39",
+    "locality": "Clayton",
+    "region": "IN",
+    "postalCode": "46118-9184"
+   },
+   "phone": "317-539-6515",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70 & State Road 39, Exit 59"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "100 truck parking spaces (per location page)"
+    },
+    {
+     "label": "Truck service",
+     "value": "In-bay service hours Mon-Sun: 12:00 AM - 12:00 AM; 2 truck service bays"
+    }
+   ],
+   "notes": "West of Indianapolis on I-70, at the same exit as Love's #254 Mooresville. The page's description says professional truck drivers can park overnight in one of its 100 truck parking spaces, and it has a Reserve It! truck parking link. Store hours are not stated on the page.",
+   "sources": [
+    {
+     "label": "TA Clayton location page",
+     "url": "https://www.ta-petro.com/location/in/ta-clayton/"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Love's Travel Stop #254 (Mooresville)",
+   "website": "https://www.loves.com/locations/in/mooresville/loves-travel-stop-mooresville-254",
+   "address": {
+    "street": "2299 Koger St",
+    "locality": "Mooresville",
+    "region": "IN",
+    "postalCode": "46158"
+   },
+   "phone": "(317) 539-5473",
+   "hours": "Store open 24 hours; Truck Care open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 59"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "173"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "West of Indianapolis on I-70, at the same exit as TA Clayton. The amenities list includes overnight parking.",
+   "sources": [
+    {
+     "label": "Love's #254 Mooresville location page",
+     "url": "https://www.loves.com/locations/in/mooresville/loves-travel-stop-mooresville-254"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Love's Travel Stop #319 (Pittsboro)",
+   "website": "https://www.loves.com/locations/in/pittsboro/loves-travel-stop-pittsboro-319",
+   "address": {
+    "street": "780 Jeff Gordon Blvd.",
+    "locality": "Pittsboro",
+    "region": "IN",
+    "postalCode": "46167"
+   },
+   "phone": "(317) 892-2938",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-74, Exit 61"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "82"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "7"
+    }
+   ],
+   "notes": "West of Indianapolis on I-74. The amenities list includes overnight parking.",
+   "sources": [
+    {
+     "label": "Love's #319 Pittsboro location page",
+     "url": "https://www.loves.com/locations/in/pittsboro/loves-travel-stop-pittsboro-319"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Pilot Travel Center #30 (Greenfield)",
+   "website": "https://pilotcompany.com/locations/us/in/greenfield/2640-n-600-w",
+   "address": {
+    "street": "2640 N 600 W",
+    "locality": "Greenfield",
+    "region": "IN",
+    "postalCode": "46140"
+   },
+   "phone": "(463) 388-0606",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 96"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "90 truck parking spaces (amenities list); the parking section lists 70 general parking spaces and 20 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "20 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-24"
+    },
+    {
+     "label": "Showers",
+     "value": "9"
+    }
+   ],
+   "notes": "East of Indianapolis on I-70.",
+   "sources": [
+    {
+     "label": "Pilot #30 Greenfield location page",
+     "url": "https://pilotcompany.com/locations/us/in/greenfield/2640-n-600-w"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Love's Travel Stop #600 (Pendleton)",
+   "website": "https://www.loves.com/locations/in/pendleton/loves-travel-stop-pendleton-600",
+   "address": {
+    "street": "9000 Interpark Dr",
+    "locality": "Pendleton",
+    "region": "IN",
+    "postalCode": "46064"
+   },
+   "phone": "(317) 485-2198",
+   "hours": "Store open 24 hours; Truck Care 6 a.m. – 11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-69, Exit 214"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "100"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "7"
+    }
+   ],
+   "notes": "Northeast of Indianapolis on I-69. The amenities list includes overnight parking.",
+   "sources": [
+    {
+     "label": "Love's #600 Pendleton location page",
+     "url": "https://www.loves.com/locations/in/pendleton/loves-travel-stop-pendleton-600"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Pilot Travel Center #37 (Whiteland)",
+   "website": "https://pilotcompany.com/locations/us/in/whiteland/2962-e-500-n",
+   "address": {
+    "street": "2962 E 500 N",
+    "locality": "Whiteland",
+    "region": "IN",
+    "postalCode": "46184"
+   },
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-65, Exit 95"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "110 truck parking spaces (amenities list); the parking section lists 82 general parking spaces and 28 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "28 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-24"
+    },
+    {
+     "label": "Showers",
+     "value": "8"
+    }
+   ],
+   "notes": "South of Indianapolis on I-65, at the same exit as Flying J #656 and Love's #451. The location page lists (833) 260-7867, which is also shown as a service center number on other Pilot pages, so no store phone is given here.",
+   "sources": [
+    {
+     "label": "Pilot #37 Whiteland location page",
+     "url": "https://pilotcompany.com/locations/us/in/whiteland/2962-e-500-n"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Flying J Travel Center #656 (Whiteland)",
+   "website": "https://pilotcompany.com/locations/us/in/whiteland/82-white-st",
+   "address": {
+    "street": "82 White St",
+    "locality": "Whiteland",
+    "region": "IN",
+    "postalCode": "46184"
+   },
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-65, Exit 95"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "173 truck parking spaces (amenities list); the parking section lists 126 general parking spaces and 52 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "52 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-24"
+    },
+    {
+     "label": "Showers",
+     "value": "15"
+    }
+   ],
+   "notes": "South of Indianapolis on I-65, at the same exit as Pilot #37 and Love's #451. The location page does not list a store phone in the address block; a service center number, (317) 535-1704, appears in the service section.",
+   "sources": [
+    {
+     "label": "Flying J #656 Whiteland location page",
+     "url": "https://pilotcompany.com/locations/us/in/whiteland/82-white-st"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Love's Travel Stop #451 (Whiteland)",
+   "website": "https://www.loves.com/locations/in/whiteland/loves-travel-stop-whiteland-451",
+   "address": {
+    "street": "5115 N. 300 E.",
+    "locality": "Whiteland",
+    "region": "IN",
+    "postalCode": "46184"
+   },
+   "phone": "(317) 535-8741",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-65, Exit 95"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "70"
+    },
+    {
+     "label": "Showers",
+     "value": "6"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "South of Indianapolis on I-65, at the same exit as Pilot #37 and Flying J #656. The amenities list includes overnight parking.",
+   "sources": [
+    {
+     "label": "Love's #451 Whiteland location page",
+     "url": "https://www.loves.com/locations/in/whiteland/loves-travel-stop-whiteland-451"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Pilot Travel Center #242 (Shelbyville)",
+   "website": "https://pilotcompany.com/locations/us/in/shelbyville/1851-w-400-n",
+   "address": {
+    "street": "1851 W 400 N",
+    "locality": "Shelbyville",
+    "region": "IN",
+    "postalCode": "46176"
+   },
+   "phone": "(317) 392-8771",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-74, Exit 109"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "68 truck parking spaces (amenities list); the parking section lists 37 general parking spaces and 31 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "31 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-24"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "Southeast of Indianapolis on I-74.",
+   "sources": [
+    {
+     "label": "Pilot #242 Shelbyville location page",
+     "url": "https://pilotcompany.com/locations/us/in/shelbyville/1851-w-400-n"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  },
+  {
+   "name": "Love's Travel Stop #601 (Knightstown)",
+   "website": "https://www.loves.com/locations/in/knightstown/loves-travel-stop-knightstown-601",
+   "address": {
+    "street": "6190 South State Route 109",
+    "locality": "Knightstown",
+    "region": "IN",
+    "postalCode": "46148"
+   },
+   "phone": "(765) 785-2060",
+   "hours": "Store open 24 hours; Truck Care 6 a.m. – 11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 115"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "89"
+    },
+    {
+     "label": "Showers",
+     "value": "9"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "8"
+    }
+   ],
+   "notes": "East of Indianapolis on I-70. The amenities list includes overnight parking.",
+   "sources": [
+    {
+     "label": "Love's #601 Knightstown location page",
+     "url": "https://www.loves.com/locations/in/knightstown/loves-travel-stop-knightstown-601"
+    }
+   ],
+   "lastChecked": "2026-12-24"
+  }
+ ],
+ "tips": [
+  "The largest listed lots on this page are Flying J #656 Whiteland (173 truck parking spaces), Love's #254 Mooresville (173), TA Whitestown (169), Flying J #652 Lebanon (119) and Pilot #37 Whiteland (110), per each operator's page checked December 24, 2026.",
+  "Reservable Prime Parking near Indianapolis is listed at $20.00 for a semi at Flying J #649 (I-465 Exit 4), Flying J #652 Lebanon and Pilot #30 Greenfield, and at $18.00 for a semi at Mr. Fuel #721, Pilot #37 Whiteland, Flying J #656 Whiteland and Pilot #242 Shelbyville, as listed on 2026-12-24. TA pages show a Reserve It! truck parking link but do not state a price on the location page.",
+  "Pilot and Flying J pages show live Prime Parking availability; the counts here are the totals listed on each page, not current availability.",
+  "Love's Speedco shops in Indianapolis (#926) and Whiteland (#952) are truck lube and tire locations and do not list truck parking counts, so they are not included as parking listings.",
+  "Farther out, Petro Brazil (I-70 Exit 23, 102 truck parking spaces), TA Seymour (I-65 Exit 50, 184), Petro Greensburg (I-74 Exit 143, 90) and Petro Gaston (I-69 Exit 245, 150) are additional TA/Petro stops on the interstates leaving Indianapolis, per each location page checked December 24, 2026."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight in Indianapolis?",
+   "a": "On the south side of I-465 at Exit 4, Flying J Travel Center #649 at 1720 W Thompson Rd lists 107 truck parking spaces, and Mr. Fuel Travel Center #721 at 4610 S Harding St lists 49, checked December 24, 2026. Just outside the loop, TA Whitestown #0173 on I-65 lists 169 truck parking spaces."
+  },
+  {
+   "q": "Which truck stops near Indianapolis have the most spaces?",
+   "a": "Flying J #656 Whiteland (173), Love's #254 Mooresville (173), TA Whitestown (169), Flying J #652 Lebanon (119), Pilot #37 Whiteland (110) and Flying J #649 Indianapolis (107), per each operator's page checked December 24, 2026."
+  },
+  {
+   "q": "Can I reserve truck parking near Indianapolis?",
+   "a": "Yes. Flying J #649 on I-465, Flying J #652 in Lebanon and Pilot #30 in Greenfield list Prime Parking at $20.00 for a semi, and several other Pilot, Flying J and Mr. Fuel stops list $18.00 for a semi, as listed on 2026-12-24. TA Whitestown and TA Clayton show a Reserve It! link."
+  }
+ ]
+}
