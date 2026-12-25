@@ -3,13 +3,13 @@ layout: base.njk
 permalink: /
 eleventyComputed:
   title: "{{ site.name }} · {{ site.tagline }}"
-  description: "{{ site.description }}"
+  description: "{{ site.description | safe }}"
   pageJsonLd:
     "@context": "https://schema.org"
     "@type": "WebSite"
     name: "{{ site.name }}"
     url: "{{ site.url }}/"
-    description: "{{ site.description }}"
+    description: "{{ site.description | safe }}"
 ---
 <section class="page-hero wrap">
   <p class="eyebrow">{{ site.eyebrow }}</p>

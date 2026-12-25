@@ -7,7 +7,7 @@ pagination:
 permalink: "/{{ city.state | lower }}/{{ city.citySlug }}/"
 eleventyComputed:
   title: "{{ site.listingNoun }} in {{ city.city }}, {{ city.state }} · {{ site.name }}"
-  description: "{{ city.metaDescription }}"
+  description: "{{ city.metaDescription | safe }}"
   ogType: "article"
 ---
 <article class="city-page">
