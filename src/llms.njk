@@ -1,0 +1,26 @@
+---
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{site.name | safe}}
+
+> {{site.tagline | safe}}
+
+{{site.description | safe}}
+
+City pages list truck stops and reservable truck parking, with space counts, highway exits, and reservation options copied from operator pages. Every listing names the public source it was copied from and the date it was checked. {{site.name | safe}} is an independent directory and does not take bookings.
+
+## Start here
+
+- [{{site.name | safe}} home](https://truekao1.github.io/truckparktonight/): overview and the full list of cities covered
+- [Where to park a semi overnight near a big city](https://truekao1.github.io/truckparktonight/guides/where-to-park-a-semi-overnight-near-a-big-city/)
+- [About {{site.name | safe}}](https://truekao1.github.io/truckparktonight/about/): how listings are chosen and checked
+
+## Cities
+
+{% for c in cities %}- [{{c.city | safe}}, {{c.state | safe}}](https://truekao1.github.io/truckparktonight/{{ c.state | lower }}/{{ c.citySlug }}/){% if c.lastUpdated %} - updated {{c.lastUpdated | safe}}{% endif %}
+{% endfor %}
+
+## Related directories
+
+- [RVLastMinute](https://truekao1.github.io/rvlastminute/): last-minute RV rentals from verified depots
