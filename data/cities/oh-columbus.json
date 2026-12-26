@@ -1,0 +1,547 @@
+{
+ "city": "Columbus",
+ "state": "OH",
+ "stateName": "Ohio",
+ "citySlug": "columbus",
+ "lastUpdated": "2026-12-25",
+ "metaDescription": "Overnight truck parking around Columbus, OH: Pilot on I-70 in Columbus, Love's in Obetz, Etna and West Jefferson, TA and Pilot in London and Hebron, plus Millersport, Sunbury, Jeffersonville and Washington Court House, dated.",
+ "intro": "Columbus sits where I-70 crosses I-71, with I-270 looping the city. Inside the west side, Pilot Travel Center #213 at 3600 Interchange Rd lists 77 truck parking spaces at I-70 Exit 94. South of the loop, Love's #744 in Obetz lists 90 truck parking spaces on I-270. East of the city, Love's #892 in Etna lists 117 on I-70, and Flying J #699 in Millersport lists 152 at I-70 Exit 122. Counts and Prime Parking prices come from each operator's own page, checked on December 25, 2026; they are not live availability.",
+ "listings": [
+  {
+   "name": "Pilot Travel Center #213 (Columbus)",
+   "website": "https://pilotcompany.com/locations/us/oh/columbus/3600-interchange-rd",
+   "address": {
+    "street": "3600 Interchange Rd",
+    "locality": "Columbus",
+    "region": "OH",
+    "postalCode": "43204"
+   },
+   "phone": "(614) 308-9195",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 94"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "77 truck parking spaces (amenities list); the parking section lists 27 general parking spaces and 50 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "50 reservable Prime Parking spaces; semi $23.00, as listed on 2026-12-25"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    }
+   ],
+   "notes": "West side of Columbus on I-70. Prime Parking availability shown on the page is live and is not recorded here.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #213 Columbus location page",
+     "url": "https://pilotcompany.com/locations/us/oh/columbus/3600-interchange-rd"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Love's Travel Stop #744 (Obetz)",
+   "website": "https://www.loves.com/locations/oh/obetz/loves-travel-stop-obetz-744",
+   "address": {
+    "street": "6023 Alum Creek Drive",
+    "locality": "Obetz",
+    "region": "OH",
+    "postalCode": "43137"
+   },
+   "phone": "(614) 491-8639",
+   "hours": "Store open 24 hours; Truck Care 6 a.m. – 11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-270, Exit 49/2-mi S on Alum Crk Rd"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "90"
+    },
+    {
+     "label": "Showers",
+     "value": "7"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "10"
+    }
+   ],
+   "notes": "South of Columbus on I-270, the closest Love's listed here to the south side of the loop.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #744 Obetz location page",
+     "url": "https://www.loves.com/locations/oh/obetz/loves-travel-stop-obetz-744"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Love's Travel Stop #892 (Etna)",
+   "website": "https://www.loves.com/locations/oh/etna/loves-travel-stop-etna-892",
+   "address": {
+    "street": "9901 Schuster Way",
+    "locality": "Etna",
+    "region": "OH",
+    "postalCode": "43018"
+   },
+   "phone": "(740) 963-7135",
+   "hours": "Store open 24 hours; Truck Care 6 a.m. – 11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 118/State Hwy-310 S"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "117"
+    },
+    {
+     "label": "Showers",
+     "value": "9"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "9"
+    }
+   ],
+   "notes": "East of Columbus on I-70.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #892 Etna location page",
+     "url": "https://www.loves.com/locations/oh/etna/loves-travel-stop-etna-892"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Pilot Travel Center #454 (London)",
+   "website": "https://pilotcompany.com/locations/us/oh/london/1365-us-42",
+   "address": {
+    "street": "1365 US-42",
+    "locality": "London",
+    "region": "OH",
+    "postalCode": "43140"
+   },
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 79"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "72 truck parking spaces (amenities list); the parking section lists 33 general parking spaces and 39 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "39 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-25"
+    },
+    {
+     "label": "Showers",
+     "value": "9"
+    }
+   ],
+   "notes": "West of Columbus on I-70, at the same exit as TA London. The location page lists a service center phone, (833) 260-7867, and does not list a separate store phone, so no store phone is given here.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #454 London location page",
+     "url": "https://pilotcompany.com/locations/us/oh/london/1365-us-42"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "TA London #0024",
+   "website": "https://www.ta-petro.com/location/oh/ta-london/",
+   "address": {
+    "street": "940 US RT 42 NE",
+    "locality": "London",
+    "region": "OH",
+    "postalCode": "43140-0560"
+   },
+   "phone": "740-852-3810",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70 & U.S. 42, Exit 79"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "138 truck parking spaces (per location page)"
+    },
+    {
+     "label": "Truck service",
+     "value": "In-bay service hours Mon-Sun: 12:00 AM - 12:00 AM; 6 truck service bays"
+    }
+   ],
+   "notes": "West of Columbus on I-70, at the same exit as Pilot #454. The location page links to Reserve It! truck parking and does not state a reservation price.",
+   "sources": [
+    {
+     "label": "TA London location page",
+     "url": "https://www.ta-petro.com/location/oh/ta-london/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Love's Travel Stop #969 (West Jefferson)",
+   "website": "https://www.loves.com/locations/oh/west-jefferson/loves-travel-stop-west-jefferson-969",
+   "address": {
+    "street": "540 Timmons Way",
+    "locality": "West Jefferson",
+    "region": "OH",
+    "postalCode": "43162"
+   },
+   "phone": "(614) 379-9313",
+   "hours": "Store open 24 hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 80/OH-29"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "80"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "7"
+    }
+   ],
+   "notes": "West of Columbus on I-70, one exit east of London.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #969 West Jefferson location page",
+     "url": "https://www.loves.com/locations/oh/west-jefferson/loves-travel-stop-west-jefferson-969"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Flying J Travel Center #699 (Millersport)",
+   "website": "https://pilotcompany.com/locations/us/oh/millersport/10480-baltimore-rd-sw",
+   "address": {
+    "street": "10480 Baltimore Rd SW",
+    "locality": "Millersport",
+    "region": "OH",
+    "postalCode": "43046"
+   },
+   "phone": "(740) 964-9601",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 122"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "152 truck parking spaces (amenities list); the parking section lists 127 general parking spaces and 37 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "37 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-25"
+    },
+    {
+     "label": "Showers",
+     "value": "15"
+    }
+   ],
+   "notes": "East of Columbus on I-70. The amenities count and the parking-section counts differ on the location page; both are copied as shown.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #699 Millersport location page",
+     "url": "https://pilotcompany.com/locations/us/oh/millersport/10480-baltimore-rd-sw"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Pilot Travel Center #285 (Hebron)",
+   "website": "https://pilotcompany.com/locations/us/oh/hebron/10258-lancaster-rd",
+   "address": {
+    "street": "10258 Lancaster Rd",
+    "locality": "Hebron",
+    "region": "OH",
+    "postalCode": "43025"
+   },
+   "phone": "(740) 928-5588",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70, Exit 126"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "90 truck parking spaces (amenities list); the parking section lists 82 general parking spaces and 8 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "8 reservable Prime Parking spaces; semi $17.00, as listed on 2026-12-25"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    }
+   ],
+   "notes": "East of Columbus on I-70, at the same exit as TA Hebron.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #285 Hebron location page",
+     "url": "https://pilotcompany.com/locations/us/oh/hebron/10258-lancaster-rd"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "TA Hebron #0039",
+   "website": "https://www.ta-petro.com/location/oh/ta-hebron/",
+   "address": {
+    "street": "10679 Lancaster Road, SE",
+    "locality": "Hebron",
+    "region": "OH",
+    "postalCode": "43025-0520"
+   },
+   "phone": "740-467-2900",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-70 at Ohio 37, Exit 126"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "130 truck parking spaces (per location page)"
+    },
+    {
+     "label": "Truck service",
+     "value": "In-bay service hours Mon-Sun: 12:00 AM - 12:00 AM; 6 truck service bays"
+    }
+   ],
+   "notes": "East of Columbus on I-70, at the same exit as Pilot #285. The location page links to Reserve It! truck parking and does not state a reservation price.",
+   "sources": [
+    {
+     "label": "TA Hebron location page",
+     "url": "https://www.ta-petro.com/location/oh/ta-hebron/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Pilot Travel Center #14 (Sunbury)",
+   "website": "https://pilotcompany.com/locations/us/oh/sunbury/7680-e-oh-37",
+   "address": {
+    "street": "7680 E OH-37",
+    "locality": "Sunbury",
+    "region": "OH",
+    "postalCode": "43074"
+   },
+   "phone": "(740) 965-5540",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-71, Exit 131"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "115 truck parking spaces (amenities list); the parking section lists 92 general parking spaces and 23 Prime Parking spaces. The page also lists Truck & Bobtail Parking Spaces (115)"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "23 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-25"
+    },
+    {
+     "label": "Showers",
+     "value": "5"
+    }
+   ],
+   "notes": "North of Columbus on I-71, at the same exit as Flying J #696.",
+   "sources": [
+    {
+     "label": "Pilot Travel Center #14 Sunbury location page",
+     "url": "https://pilotcompany.com/locations/us/oh/sunbury/7680-e-oh-37"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Flying J Travel Center #696 (Sunbury)",
+   "website": "https://pilotcompany.com/locations/us/oh/sunbury/7735-e-oh-37",
+   "address": {
+    "street": "7735 E OH-37",
+    "locality": "Sunbury",
+    "region": "OH",
+    "postalCode": "43074"
+   },
+   "phone": "(833) 260-7867",
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-71, Exit 131"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "150 truck parking spaces (amenities list); the parking section lists 121 general parking spaces and 38 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "38 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-25"
+    },
+    {
+     "label": "Showers",
+     "value": "15"
+    }
+   ],
+   "notes": "North of Columbus on I-71, at the same exit as Pilot #14. The phone shown is the number labeled Phone on the location page; the same number is also listed for the service center.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #696 Sunbury location page",
+     "url": "https://pilotcompany.com/locations/us/oh/sunbury/7735-e-oh-37"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Love's Travel Stop #352 (Jeffersonville)",
+   "website": "https://www.loves.com/locations/oh/jeffersonville/loves-travel-stop-jeffersonville-352",
+   "address": {
+    "street": "13023 US 35",
+    "locality": "Jeffersonville",
+    "region": "OH",
+    "postalCode": "43128"
+   },
+   "phone": "(740) 948-2372",
+   "hours": "Store open 24 hours; Truck Care 6 a.m. – 11 p.m. (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-71, Exit 65"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "141"
+    },
+    {
+     "label": "Showers",
+     "value": "9"
+    },
+    {
+     "label": "DEF lanes",
+     "value": "10"
+    }
+   ],
+   "notes": "Southwest of Columbus on I-71, at the same exit as TA Jeffersonville.",
+   "sources": [
+    {
+     "label": "Love's Travel Stop #352 Jeffersonville location page",
+     "url": "https://www.loves.com/locations/oh/jeffersonville/loves-travel-stop-jeffersonville-352"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "TA Jeffersonville #0139",
+   "website": "https://www.ta-petro.com/location/oh/ta-jeffersonville/",
+   "address": {
+    "street": "12403 US Rt 35 NW",
+    "locality": "Jeffersonville",
+    "region": "OH",
+    "postalCode": "43128-0068"
+   },
+   "phone": "740-948-2365",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-71 & U.S. 35, Exit 65"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "144 truck parking spaces (per location page)"
+    },
+    {
+     "label": "Truck service",
+     "value": "5 truck service bays"
+    }
+   ],
+   "notes": "Southwest of Columbus on I-71, at the same exit as Love's #352. The location page links to Reserve It! truck parking and does not state a reservation price.",
+   "sources": [
+    {
+     "label": "TA Jeffersonville location page",
+     "url": "https://www.ta-petro.com/location/oh/ta-jeffersonville/"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  },
+  {
+   "name": "Flying J Travel Center #698 (Washington Court House)",
+   "website": "https://pilotcompany.com/locations/us/oh/washington-court-house/9935-sr-41",
+   "address": {
+    "street": "9935 SR 41",
+    "locality": "Washington Court House",
+    "region": "OH",
+    "postalCode": "43128"
+   },
+   "hours": "Open 24 Hours (per location page)",
+   "facts": [
+    {
+     "label": "Highway",
+     "value": "I-71 Exit 69"
+    },
+    {
+     "label": "Truck spaces",
+     "value": "148 truck parking spaces (amenities list); the parking section lists 131 general parking spaces and 21 Prime Parking spaces"
+    },
+    {
+     "label": "Prime Parking",
+     "value": "21 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-25"
+    },
+    {
+     "label": "Showers",
+     "value": "9"
+    }
+   ],
+   "notes": "Southwest of Columbus on I-71. The location page lists a service center phone, (833) 260-7867, and does not list a separate store phone, so no store phone is given here.",
+   "sources": [
+    {
+     "label": "Flying J Travel Center #698 Washington Court House location page",
+     "url": "https://pilotcompany.com/locations/us/oh/washington-court-house/9935-sr-41"
+    }
+   ],
+   "lastChecked": "2026-12-25"
+  }
+ ],
+ "tips": [
+  "The largest listed lots on this page are Flying J #699 Millersport (152 truck parking spaces), Flying J #696 Sunbury (150), Flying J #698 Washington Court House (148), TA Jeffersonville (144), Love's #352 Jeffersonville (141) and TA London (138), per each operator's page checked December 25, 2026.",
+  "The closest listed stop to Columbus itself is Pilot Travel Center #213 at I-70 Exit 94, which lists 77 truck parking spaces and 50 Prime Parking spaces.",
+  "Reservable Prime Parking near Columbus is listed at $23.00 for a semi at Pilot #213 Columbus, $17.00 at Pilot #285 Hebron, and $18.00 at Pilot #454 London, Flying J #699 Millersport, Pilot #14 Sunbury, Flying J #696 Sunbury and Flying J #698 Washington Court House, as listed on 2026-12-25. TA pages show a Reserve It! truck parking link but do not state a price on the location page.",
+  "Pilot and Flying J pages show live Prime Parking availability; the counts here are the totals listed on each page, not current availability.",
+  "Love's #690 in Circleville (101 truck parking spaces, Exit Pittsburgh Rd on Hwy 23) and Love's #872 in Lancaster (68 truck parking spaces, Exit 150 on US Hwy-33) are additional Love's stops south and southeast of Columbus, per each location page checked December 25, 2026."
+ ],
+ "faqs": [
+  {
+   "q": "Where can I park a semi overnight in Columbus?",
+   "a": "On the west side, Pilot Travel Center #213 at 3600 Interchange Rd lists 77 truck parking spaces at I-70 Exit 94, checked December 25, 2026. South of the I-270 loop, Love's #744 in Obetz at 6023 Alum Creek Drive lists 90 truck parking spaces."
+  },
+  {
+   "q": "Which truck stops near Columbus have the most spaces?",
+   "a": "Flying J #699 Millersport (152), Flying J #696 Sunbury (150), Flying J #698 Washington Court House (148), TA Jeffersonville (144), Love's #352 Jeffersonville (141), TA London (138) and TA Hebron (130), per each operator's page checked December 25, 2026."
+  },
+  {
+   "q": "Can I reserve truck parking near Columbus?",
+   "a": "Yes. Pilot #213 in Columbus lists Prime Parking at $23.00 for a semi, Pilot #285 in Hebron lists $17.00, and several other Pilot and Flying J stops list $18.00 for a semi, as listed on 2026-12-25. TA London, TA Hebron and TA Jeffersonville show a Reserve It! link."
+  }
+ ]
+}
