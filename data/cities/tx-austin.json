@@ -1,0 +1,391 @@
+{
+  "city": "Austin",
+  "state": "TX",
+  "stateName": "Texas",
+  "citySlug": "austin",
+  "lastUpdated": "2026-12-26",
+  "metaDescription": "Overnight truck parking around Austin, TX: Pilot in Buda, Paige and New Braunfels, Flying J and ONE9 in Jarrell, TA Express in Belton and Milano, TA New Braunfels, and Love's in Troy and Luling, dated.",
+  "intro": "I-35 runs southwest to northeast through Austin, and the truck stops listed here are on the outskirts of the metro and along the highways leading into it. South of the city, Pilot Travel Center #1054 at Hwy 183 and Hwy 21 lists 28 truck parking spaces. North on I-35, two stops at Jarrell Exit 275 list 140 and 40 truck parking spaces, and southwest on I-35, TA New Braunfels lists 220. Counts and Prime Parking prices come from each operator's own page, checked on December 26, 2026; they are not live availability.",
+  "listings": [
+    {
+      "name": "Pilot Travel Center #1054 (Buda)",
+      "website": "https://pilotcompany.com/locations/us/tx/buda/10700-u-s-hwy-183-n",
+      "address": {
+        "street": "10700 U.S. Hwy 183 N.",
+        "locality": "Buda",
+        "region": "TX",
+        "postalCode": "78610"
+      },
+      "phone": "(512) 398-3070",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Hwy 183 & Hwy 21"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "28 truck parking spaces (amenities list); the parking section lists 20 general parking spaces and 8 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "8 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-26"
+        },
+        {
+          "label": "Showers",
+          "value": "2"
+        }
+      ],
+      "notes": "South of Austin at Hwy 183 and Hwy 21. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #1054 (Buda) location page",
+          "url": "https://pilotcompany.com/locations/us/tx/buda/10700-u-s-hwy-183-n"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Pilot Dealer #1292 (Paige)",
+      "website": "https://pilotcompany.com/locations/us/tx/paige/2537-tx-21",
+      "address": {
+        "street": "2537 TX-21",
+        "locality": "Paige",
+        "region": "TX",
+        "postalCode": "78659"
+      },
+      "phone": "(737) 354-6550",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "US-290 & TX-21"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "40 truck parking spaces (amenities list); the parking section lists 28 general parking spaces and 12 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "12 reservable Prime Parking spaces; semi $15.00, as listed on 2026-12-26"
+        },
+        {
+          "label": "Showers",
+          "value": "Listed (count not stated)"
+        }
+      ],
+      "notes": "East of Austin at US-290 and TX-21. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Dealer #1292 (Paige) location page",
+          "url": "https://pilotcompany.com/locations/us/tx/paige/2537-tx-21"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Flying J Dealer #507 (Jarrell)",
+      "website": "https://pilotcompany.com/locations/us/tx/jarrell/11710-n-i-35",
+      "address": {
+        "street": "11710 N I-35",
+        "locality": "Jarrell",
+        "region": "TX",
+        "postalCode": "76537"
+      },
+      "phone": "(512) 746-4341 (service center)",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35, Exit 275"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "140 truck parking spaces (amenities list); the parking section lists 114 general parking spaces and 26 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "26 reservable Prime Parking spaces; semi $22.00, as listed on 2026-12-26"
+        },
+        {
+          "label": "Showers",
+          "value": "Listed (count not stated)"
+        }
+      ],
+      "notes": "North of Austin on I-35. The contact section lists no phone; the number shown is for the service center. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Flying J Dealer #507 (Jarrell) location page",
+          "url": "https://pilotcompany.com/locations/us/tx/jarrell/11710-n-i-35"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "ONE9 Dealer #1338 (Jarrell)",
+      "website": "https://pilotcompany.com/locations/us/tx/jarrell/13745-n-i-35",
+      "address": {
+        "street": "13745 N I-35",
+        "locality": "Jarrell",
+        "region": "TX",
+        "postalCode": "76537"
+      },
+      "phone": "(512) 746-2438",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35, Exit 275"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "40 general parking spaces (per the parking section and amenities list)"
+        },
+        {
+          "label": "Showers",
+          "value": "Listed (count not stated)"
+        }
+      ],
+      "notes": "North of Austin on I-35, at the same exit as Flying J Dealer #507. No Prime Parking is listed on the page.",
+      "sources": [
+        {
+          "label": "ONE9 Dealer #1338 (Jarrell) location page",
+          "url": "https://pilotcompany.com/locations/us/tx/jarrell/13745-n-i-35"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "TA Express Belton #0449",
+      "website": "https://www.ta-petro.com/location/tx/ta-express-belton/",
+      "address": {
+        "street": "8101 South Interstate Hwy 35 Service Rd.",
+        "locality": "Belton",
+        "region": "TX",
+        "postalCode": "76513"
+      },
+      "phone": "737-333-5305",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35; Exit 289"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "64 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Laundry Room, Driver Lounge, CAT Scale"
+        }
+      ],
+      "notes": "North of Austin on I-35, beyond Jarrell. The page has a Reserve It! Truck Parking link. Store hours are not stated separately; the page says it fuels trips 24/7.",
+      "sources": [
+        {
+          "label": "TA Express Belton #0449 location page",
+          "url": "https://www.ta-petro.com/location/tx/ta-express-belton/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Love's Travel Stop #719 (Troy)",
+      "website": "https://www.loves.com/locations/tx/troy/loves-travel-stop-troy-719",
+      "address": {
+        "street": "1610 Cotton Gin Rd",
+        "locality": "Troy",
+        "region": "TX",
+        "postalCode": "76579"
+      },
+      "phone": "(254) 938-2579",
+      "hours": "Store open 24 hours; Truck Care open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35, Exit 308 NB/306 SB"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "184"
+        },
+        {
+          "label": "Showers",
+          "value": "11"
+        },
+        {
+          "label": "DEF lanes",
+          "value": "9"
+        }
+      ],
+      "notes": "The farthest north of the I-35 stops listed here, past Belton toward Waco. Overnight Parking is listed among the amenities.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #719 (Troy) location page",
+          "url": "https://www.loves.com/locations/tx/troy/loves-travel-stop-troy-719"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "TA Express Milano #0573",
+      "website": "https://www.ta-petro.com/location/tx/ta-express-milano/",
+      "address": {
+        "street": "7439 US-79",
+        "locality": "Milano",
+        "region": "TX",
+        "postalCode": "76556"
+      },
+      "phone": "512-429-3194",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "US Hwy 79"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "20 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Laundry Room, Driver Lounge"
+        }
+      ],
+      "notes": "Northeast of Austin on US Hwy 79. The page has a Reserve It! Truck Parking link. Store hours are not stated separately; the page says it fuels trips 24/7.",
+      "sources": [
+        {
+          "label": "TA Express Milano #0573 location page",
+          "url": "https://www.ta-petro.com/location/tx/ta-express-milano/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Love's Travel Stop #264 (Luling)",
+      "website": "https://www.loves.com/locations/tx/luling/loves-travel-stop-luling-264",
+      "address": {
+        "street": "190 US Highway 90",
+        "locality": "Luling",
+        "region": "TX",
+        "postalCode": "78648"
+      },
+      "phone": "(830) 875-5667",
+      "hours": "Store open 24 hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-10, Exit 632"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "10"
+        },
+        {
+          "label": "Showers",
+          "value": "3"
+        },
+        {
+          "label": "DEF lanes",
+          "value": "4"
+        }
+      ],
+      "notes": "South of Austin on I-10. Overnight Parking is listed among the amenities.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #264 (Luling) location page",
+          "url": "https://www.loves.com/locations/tx/luling/loves-travel-stop-luling-264"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "TA New Braunfels #0232",
+      "website": "https://www.ta-petro.com/location/tx/ta-new-braunfels/",
+      "address": {
+        "street": "4817 I-35 North",
+        "locality": "New Braunfels",
+        "region": "TX",
+        "postalCode": "78130-7185"
+      },
+      "phone": "830-608-9395",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35, Exit 193"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "220 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Reserve-It Parking, CAT Scale, Driver Lounge, Laundry Room"
+        }
+      ],
+      "notes": "Southwest of Austin on I-35 toward San Antonio. The page has a Reserve It! Truck Parking link. Store hours are not stated separately; the page says it fuels trips 24/7.",
+      "sources": [
+        {
+          "label": "TA New Braunfels #0232 location page",
+          "url": "https://www.ta-petro.com/location/tx/ta-new-braunfels/"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    },
+    {
+      "name": "Pilot Travel Center #330 (New Braunfels)",
+      "website": "https://pilotcompany.com/locations/us/tx/new-braunfels/4142-tx-337-loop",
+      "address": {
+        "street": "4142 TX-337 Loop",
+        "locality": "New Braunfels",
+        "region": "TX",
+        "postalCode": "78130"
+      },
+      "phone": "(830) 629-1424",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35, Exit 184"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "120 truck parking spaces (amenities list); the parking section lists 84 general parking spaces and 36 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "36 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-26"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Southwest of Austin on I-35 toward San Antonio. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #330 (New Braunfels) location page",
+          "url": "https://pilotcompany.com/locations/us/tx/new-braunfels/4142-tx-337-loop"
+        }
+      ],
+      "lastChecked": "2026-12-26"
+    }
+  ],
+  "tips": [
+    "The largest listed lots on this page are TA New Braunfels (220 truck parking spaces), Love's #719 Troy (184), Flying J Dealer #507 Jarrell (140) and Pilot #330 New Braunfels (120), per each operator's page checked December 26, 2026.",
+    "Love's #264 in Luling lists only 10 truck parking spaces, the smallest count on this page.",
+    "Prime Parking prices for a semi, as listed on 2026-12-26: Pilot Dealer #1292 Paige $15.00, Pilot #330 New Braunfels $18.00, Pilot #1054 Buda $20.00 and Flying J Dealer #507 Jarrell $22.00."
+  ],
+  "faqs": [
+    {
+      "q": "Where can I park a truck overnight near Austin, TX?",
+      "a": "The operators' pages checked December 26, 2026 list truck parking at Pilot #1054 (Buda address, Hwy 183 & Hwy 21), Pilot Dealer #1292 in Paige, Flying J Dealer #507 and ONE9 Dealer #1338 in Jarrell, TA Express Belton, Love's #719 Troy, TA Express Milano, Love's #264 Luling, TA New Braunfels and Pilot #330 New Braunfels."
+    },
+    {
+      "q": "Which stops near Austin offer reservable truck parking?",
+      "a": "Pilot #1054, Pilot Dealer #1292, Flying J Dealer #507 and Pilot #330 list Prime Parking spaces. TA Express Belton, TA Express Milano and TA New Braunfels show a Reserve It! Truck Parking link. No reservation price is listed here for the TA locations."
+    },
+    {
+      "q": "Does this page show live truck parking availability?",
+      "a": "No. The counts are what each operator's page listed on December 26, 2026. Check the operator's page or call the location before you arrive."
+    }
+  ]
+}
