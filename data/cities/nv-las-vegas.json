@@ -1,0 +1,297 @@
+{
+  "city": "Las Vegas",
+  "state": "NV",
+  "stateName": "Nevada",
+  "citySlug": "las-vegas",
+  "lastUpdated": "2026-12-27",
+  "metaDescription": "Overnight truck parking around Las Vegas, NV: TA, Petro, Love's, Pilot, ONE9 and Flying J stops in Las Vegas, North Las Vegas, Henderson and Jean, checked December 27, 2026.",
+  "intro": "I-15 runs southwest to northeast through the Las Vegas area, and I-11 heads southeast through Henderson. This page lists eight truck stops in Las Vegas, North Las Vegas and Henderson, plus one farther south in Jean near the California line. Petro North Las Vegas lists 207 truck parking spaces, TA Express Henderson lists 200, and Love's #340 lists 153. Counts and the Prime Parking price come from each operator's own page, checked on December 27, 2026; they are not live availability.",
+  "listings": [
+    {
+      "name": "Love's Travel Stop #340 (Las Vegas)",
+      "website": "https://www.loves.com/locations/nv/las-vegas/loves-travel-stop-las-vegas-340",
+      "address": {
+        "street": "12501 Apex Great Basin Pkwy",
+        "locality": "Las Vegas",
+        "region": "NV",
+        "postalCode": "89165"
+      },
+      "phone": "(702) 643-7398",
+      "hours": "Open 24-hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-15, Exit 64"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "153 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "8"
+        },
+        {
+          "label": "Other amenities",
+          "value": "CAT Scales, Laundry Facility, Overnight Parking, Dog Park"
+        }
+      ],
+      "notes": "Northeast of Las Vegas on I-15.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #340 (Las Vegas) location page",
+          "url": "https://www.loves.com/locations/nv/las-vegas/loves-travel-stop-las-vegas-340"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "TA Las Vegas #0108",
+      "website": "https://www.ta-petro.com/location/nv/ta-las-vegas/",
+      "address": {
+        "street": "8050 Dean Martin Drive",
+        "locality": "Las Vegas",
+        "region": "NV",
+        "postalCode": "89139-6624"
+      },
+      "phone": "702-361-1176",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-15, Blue Diamond Exit 33"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "144 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Reserve-It Parking, CAT Scale, Driver Lounge, Laundry Room, Pet Area"
+        }
+      ],
+      "notes": "Southwest Las Vegas. The page has a Reserve It! Truck Parking link. Store hours are not stated separately; the page says it fuels trips 24/7.",
+      "sources": [
+        {
+          "label": "TA Las Vegas #0108 location page",
+          "url": "https://www.ta-petro.com/location/nv/ta-las-vegas/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Petro North Las Vegas #0331",
+      "website": "https://www.ta-petro.com/location/nv/petro-north-las-vegas/",
+      "address": {
+        "street": "6595 North Hollywood Blvd",
+        "locality": "North Las Vegas",
+        "region": "NV",
+        "postalCode": "89115-1769"
+      },
+      "phone": "702-632-2640",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-15 at Speedway Blvd., Exit 54"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "207 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Reserve-It Parking, CAT Scale, Driver Lounge, Laundry Room, Pet Area, RV Dump"
+        }
+      ],
+      "notes": "North Las Vegas. The page has a Reserve It! Truck Parking link. Store hours are not stated separately; the page says it fuels trips 24/7.",
+      "sources": [
+        {
+          "label": "Petro North Las Vegas #0331 location page",
+          "url": "https://www.ta-petro.com/location/nv/petro-north-las-vegas/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Petro Henderson #0968",
+      "website": "https://www.ta-petro.com/location/nv/petro-henderson/",
+      "address": {
+        "street": "1700 Railroad Pass Casino Road",
+        "locality": "Henderson",
+        "region": "NV",
+        "postalCode": "89002"
+      },
+      "phone": "725-305-0745",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-11, exit 15A"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "100 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Laundry Room"
+        }
+      ],
+      "notes": "Henderson, southeast of Las Vegas. The page has a Reserve It! Truck Parking link. Store hours are not stated separately; the page says it fuels trips 24/7.",
+      "sources": [
+        {
+          "label": "Petro Henderson #0968 location page",
+          "url": "https://www.ta-petro.com/location/nv/petro-henderson/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "TA Express Henderson #0969",
+      "website": "https://www.ta-petro.com/location/nv/ta-express-henderson/",
+      "address": {
+        "street": "1550 Railroad Pass Casino Road",
+        "locality": "Henderson",
+        "region": "NV",
+        "postalCode": "89002"
+      },
+      "phone": "725-277-0932",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-11, exit 15A"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "200 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "CAT Scale, RV Dump"
+        }
+      ],
+      "notes": "Henderson, southeast of Las Vegas. The page has a Reserve It! Truck Parking link. Store hours are not stated separately; the page says it fuels trips 24/7.",
+      "sources": [
+        {
+          "label": "TA Express Henderson #0969 location page",
+          "url": "https://www.ta-petro.com/location/nv/ta-express-henderson/"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "ONE9 Dealer (One9 Fuel Network) #1488 (North Las Vegas)",
+      "website": "https://pilotcompany.com/locations/us/nv/north-las-vegas/720-e-cheyenne-ave",
+      "address": {
+        "street": "720 E Cheyenne Ave",
+        "locality": "North Las Vegas",
+        "region": "NV",
+        "postalCode": "89030"
+      },
+      "phone": "(425) 337-0240",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-15, Exit 46/Morton Site"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "10 truck parking spaces (amenities list)"
+        }
+      ],
+      "notes": "North Las Vegas.",
+      "sources": [
+        {
+          "label": "ONE9 Dealer (One9 Fuel Network) #1488 (North Las Vegas) location page",
+          "url": "https://pilotcompany.com/locations/us/nv/north-las-vegas/720-e-cheyenne-ave"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Pilot Travel Center #341 (North Las Vegas)",
+      "website": "https://pilotcompany.com/locations/us/nv/north-las-vegas/3812-e-craig-rd",
+      "address": {
+        "street": "3812 E Craig Rd",
+        "locality": "North Las Vegas",
+        "region": "NV",
+        "postalCode": "89031"
+      },
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-15, Exit 48"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "50 truck parking spaces (amenities list)"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "64 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-27"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "North Las Vegas. Prime Parking availability shown on the page is live and is not recorded here. The amenities list and the Prime Parking section give different counts; confirm parking capacity with the location.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #341 (North Las Vegas) location page",
+          "url": "https://pilotcompany.com/locations/us/nv/north-las-vegas/3812-e-craig-rd"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    },
+    {
+      "name": "Flying J Dealer #513 (Jean)",
+      "website": "https://pilotcompany.com/locations/us/nv/jean/115-west-primm-blvd",
+      "address": {
+        "street": "115 West Primm Blvd.",
+        "locality": "Jean",
+        "region": "NV",
+        "postalCode": "89019"
+      },
+      "phone": "(702) 679-6666",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-15, Exit 1"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "125 truck parking spaces (amenities list)"
+        }
+      ],
+      "notes": "South of Las Vegas near Primm and the California state line.",
+      "sources": [
+        {
+          "label": "Flying J Dealer #513 (Jean) location page",
+          "url": "https://pilotcompany.com/locations/us/nv/jean/115-west-primm-blvd"
+        }
+      ],
+      "lastChecked": "2026-12-27"
+    }
+  ],
+  "tips": [
+    "The largest listed lots on this page are Petro North Las Vegas (207 truck parking spaces), TA Express Henderson (200), Love's #340 Las Vegas (153) and TA Las Vegas (144), per each operator's page checked December 27, 2026.",
+    "ONE9 Dealer #1488 in North Las Vegas lists 10 truck parking spaces, the smallest count on this page.",
+    "Pilot #341 in North Las Vegas lists Prime Parking for a semi at $20.00, as listed on 2026-12-27."
+  ],
+  "faqs": [
+    {
+      "q": "Where can I park a truck overnight near Las Vegas, NV?",
+      "a": "The operators' pages checked December 27, 2026 list truck parking at Love's #340 and TA Las Vegas in Las Vegas, Petro North Las Vegas, Pilot #341 and ONE9 Dealer #1488 in North Las Vegas, Petro Henderson, TA Express Henderson, and Flying J Dealer #513 in Jean."
+    },
+    {
+      "q": "Which stops near Las Vegas offer reservable truck parking?",
+      "a": "Pilot #341 lists Prime Parking spaces. TA Las Vegas, Petro North Las Vegas, Petro Henderson and TA Express Henderson show a Reserve It! Truck Parking link. No reservation price is listed here for the TA and Petro locations."
+    },
+    {
+      "q": "Does this page show live truck parking availability?",
+      "a": "No. The counts are what each operator's page listed on December 27, 2026. Check the operator's page or call the location before you arrive."
+    }
+  ]
+}
