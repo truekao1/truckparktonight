@@ -1,0 +1,310 @@
+{
+  "city": "Cincinnati",
+  "state": "OH",
+  "stateName": "Ohio",
+  "citySlug": "cincinnati",
+  "lastUpdated": "2026-12-28",
+  "metaDescription": "Truck parking around Cincinnati, OH: TRUX, TA, Pilot, Flying J, Mr. Fuel and Love's locations in Ohio and Kentucky, checked December 28, 2026.",
+  "intro": "This page lists eight truck parking locations around Cincinnati: a reservable TRUX lot in Cleves, Ohio; truck stops in Florence and Walton, Kentucky; Flying J and Pilot stops in Lebanon and Franklin, Ohio; and Love's #383 farther south in Sparta, Kentucky. None of these locations has a Cincinnati street address. Counts and Prime Parking prices come from each operator's own page, checked on December 28, 2026; they are not live availability.",
+  "listings": [
+    {
+      "name": "TRUX Cleves",
+      "website": "https://truxparking.com/locations-we-serve/cincinnati/",
+      "address": {
+        "street": "7967 Wesselman Rd",
+        "locality": "Cleves",
+        "region": "OH",
+        "postalCode": "45002"
+      },
+      "hours": "24/7 access (per TRUX Cincinnati page); booking page lists 12:00 AM – 11:59 PM every day",
+      "facts": [
+        {
+          "label": "Other amenities",
+          "value": "Fencing, Bathrooms, Security cameras, Electric gates, Lighting"
+        },
+        {
+          "label": "Booking",
+          "value": "Daily or monthly reservations through Trucklots, per TRUX Cincinnati page"
+        }
+      ],
+      "notes": "Cleves, west of Cincinnati. A dedicated parking lot rather than a truck stop.",
+      "sources": [
+        {
+          "label": "TRUX Cincinnati parking page",
+          "url": "https://truxparking.com/locations-we-serve/cincinnati/"
+        },
+        {
+          "label": "TRUX Cleves booking page",
+          "url": "https://app.truxparking.com/locations/trux-cleves"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "TA Florence #0093",
+      "website": "https://www.ta-petro.com/location/ky/ta-florence/",
+      "address": {
+        "street": "7777 Burlington Pike",
+        "locality": "Florence",
+        "region": "KY",
+        "postalCode": "41042-1517"
+      },
+      "phone": "859-371-7166",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-75, Exit 181"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "123 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Reserve-It Parking, CAT Scale, Driver Lounge, Laundry Room, Pet Area"
+        }
+      ],
+      "notes": "Florence, Kentucky, south of Cincinnati. The page has a Reserve It! Truck Parking link.",
+      "sources": [
+        {
+          "label": "TA Florence #0093 location page",
+          "url": "https://www.ta-petro.com/location/ky/ta-florence/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "TA Walton #0028",
+      "website": "https://www.ta-petro.com/location/ky/ta-walton/",
+      "address": {
+        "street": "145 Richwood Road",
+        "locality": "Walton",
+        "region": "KY",
+        "postalCode": "41094-9526"
+      },
+      "phone": "859-485-4111",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-75/I-71 & S.R. 338, Exit 175"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "60 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Reserve-It Parking, CAT Scale, Driver Lounge, Laundry Room, Pet Area"
+        }
+      ],
+      "notes": "Walton, Kentucky, south of Cincinnati. The page has a Reserve It! Truck Parking link.",
+      "sources": [
+        {
+          "label": "TA Walton #0028 location page",
+          "url": "https://www.ta-petro.com/location/ky/ta-walton/"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Mr. Fuel Travel Center #278 (Walton)",
+      "website": "https://pilotcompany.com/locations/us/ky/walton/118-richwood-rd",
+      "address": {
+        "street": "118 Richwood Rd",
+        "locality": "Walton",
+        "region": "KY",
+        "postalCode": "41094"
+      },
+      "phone": "(859) 365-2908",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-75/71/KY-338, Exit 175"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "15 truck parking spaces (amenities list)"
+        },
+        {
+          "label": "Showers",
+          "value": "5"
+        }
+      ],
+      "notes": "Walton, Kentucky, south of Cincinnati.",
+      "sources": [
+        {
+          "label": "Mr. Fuel Travel Center #278 (Walton) location page",
+          "url": "https://pilotcompany.com/locations/us/ky/walton/118-richwood-rd"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Flying J Travel Center #664 (Walton)",
+      "website": "https://pilotcompany.com/locations/us/ky/walton/13019-walton-verona-rd",
+      "address": {
+        "street": "13019 Walton Verona Rd",
+        "locality": "Walton",
+        "region": "KY",
+        "postalCode": "41094"
+      },
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-75/71, Exit 171"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "200 truck parking spaces (amenities list); the parking section lists 153 general parking spaces and 48 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "48 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-28"
+        },
+        {
+          "label": "Showers",
+          "value": "15"
+        }
+      ],
+      "notes": "Walton, Kentucky, south of Cincinnati. Prime Parking availability shown on the page is live and is not recorded here. The amenities list and the parking section give slightly different totals; confirm parking capacity with the location.",
+      "sources": [
+        {
+          "label": "Flying J Travel Center #664 (Walton) location page",
+          "url": "https://pilotcompany.com/locations/us/ky/walton/13019-walton-verona-rd"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Flying J Travel Center #552 (Lebanon)",
+      "website": "https://pilotcompany.com/locations/us/oh/lebanon/3140-oh-350",
+      "address": {
+        "street": "3140 OH-350",
+        "locality": "Lebanon",
+        "region": "OH",
+        "postalCode": "45036"
+      },
+      "phone": "(513) 933-0312",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-71, Exit 32"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "109 truck parking spaces (amenities list); the parking section lists 75 general parking spaces and 34 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "34 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-28"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Lebanon, Ohio, northeast of Cincinnati. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Flying J Travel Center #552 (Lebanon) location page",
+          "url": "https://pilotcompany.com/locations/us/oh/lebanon/3140-oh-350"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Pilot Travel Center #9 (Franklin)",
+      "website": "https://pilotcompany.com/locations/us/oh/franklin/6830-franklin-lebanon-rd",
+      "address": {
+        "street": "6830 Franklin Lebanon Rd",
+        "locality": "Franklin",
+        "region": "OH",
+        "postalCode": "45005"
+      },
+      "phone": "(833) 260-7867",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-75, Exit 36"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "200 truck parking spaces (amenities list); the parking section lists 140 general parking spaces and 60 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "60 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-28"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Franklin, Ohio, north of Cincinnati. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #9 (Franklin) location page",
+          "url": "https://pilotcompany.com/locations/us/oh/franklin/6830-franklin-lebanon-rd"
+        }
+      ],
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "name": "Love's Travel Stop #383 (Sparta)",
+      "website": "https://www.loves.com/locations/ky/sparta/loves-travel-stop-sparta-383",
+      "address": {
+        "street": "499 Loves Drive",
+        "locality": "Sparta",
+        "region": "KY",
+        "postalCode": "41083"
+      },
+      "phone": "(859) 567-1140",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-71, Exit 55"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "85 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Sparta, Kentucky, farther south of Cincinnati on I-71.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #383 (Sparta) location page",
+          "url": "https://www.loves.com/locations/ky/sparta/loves-travel-stop-sparta-383"
+        }
+      ],
+      "lastChecked": "2026-12-28",
+      "hours": "Open 24-Hours (store hours per location page)"
+    }
+  ],
+  "tips": [
+    "Flying J #664 in Walton and Pilot #9 in Franklin each list 200 truck parking spaces in their amenities sections, the largest counts on this page.",
+    "TA Florence lists 123 truck parking spaces at I-75, Exit 181.",
+    "TRUX Cleves offers daily or monthly reservations and says its lot is accessible 24/7."
+  ],
+  "faqs": [
+    {
+      "q": "Where can I park a truck overnight near Cincinnati, OH?",
+      "a": "The operator pages checked December 28, 2026 list truck parking at TRUX Cleves; TA Florence; TA Walton, Mr. Fuel #278 and Flying J #664 in Walton; Flying J #552 in Lebanon; Pilot #9 in Franklin; and Love's #383 in Sparta."
+    },
+    {
+      "q": "Which Cincinnati-area stops offer reservable truck parking?",
+      "a": "TRUX Cleves takes reservations. Flying J #664 in Walton, Flying J #552 in Lebanon and Pilot #9 in Franklin list Prime Parking spaces. TA Florence and TA Walton list Reserve-It Parking."
+    },
+    {
+      "q": "Does this page show live truck parking availability?",
+      "a": "No. The counts are what each operator's page listed on December 28, 2026. Check the operator's page or call the location before you arrive."
+    }
+  ]
+}
