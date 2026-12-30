@@ -1,0 +1,414 @@
+{
+  "city": "Kansas City",
+  "state": "MO",
+  "stateName": "Missouri",
+  "citySlug": "kansas-city",
+  "lastUpdated": "2026-12-29",
+  "metaDescription": "Truck parking around Kansas City, MO and KS: 11 TA, Petro, Pilot, Flying J and Love's locations on both sides of the state line, checked December 29, 2026.",
+  "intro": "This page lists 11 truck stops around Kansas City on both the Missouri and Kansas sides of the metro. Three are in Kansas City, Missouri, and one is in Kansas City, Kansas; the others are in Kearney, Peculiar, Bates City, Harrisonville and Oak Grove in Missouri, and Edgerton in Kansas. Counts and Prime Parking prices come from each operator's own page, checked on December 29, 2026; they are not live availability.",
+  "listings": [
+    {
+      "name": "Flying J Travel Center #768 (Kansas City)",
+      "website": "https://pilotcompany.com/locations/us/mo/kansas-city/1300-n-corrington-ave",
+      "address": {
+        "street": "1300 N Corrington Ave",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64120"
+      },
+      "phone": "(816) 483-7600",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-435, Exit 57"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "121 truck parking spaces (amenities list); the parking section lists 75 general parking spaces and 46 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "46 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-29"
+        },
+        {
+          "label": "Showers",
+          "value": "8"
+        }
+      ],
+      "notes": "Kansas City, Missouri, near I-435. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Flying J Travel Center #768 (Kansas City) location page",
+          "url": "https://pilotcompany.com/locations/us/mo/kansas-city/1300-n-corrington-ave"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Pilot Travel Center #1126 (Kansas City)",
+      "website": "https://pilotcompany.com/locations/us/mo/kansas-city/8801-ne-birmingham-rd",
+      "address": {
+        "street": "8801 NE Birmingham Rd",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64161"
+      },
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-435, Exit 55"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "15 truck parking spaces (amenities list); the parking section lists 8 general parking spaces and 7 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "7 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-29"
+        },
+        {
+          "label": "Showers",
+          "value": "2"
+        }
+      ],
+      "notes": "Northeast Kansas City, Missouri. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #1126 (Kansas City) location page",
+          "url": "https://pilotcompany.com/locations/us/mo/kansas-city/8801-ne-birmingham-rd"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Pilot Travel Center #252 (Kearney)",
+      "website": "https://pilotcompany.com/locations/us/mo/kearney/600-w-mo-92",
+      "address": {
+        "street": "600 W MO-92",
+        "locality": "Kearney",
+        "region": "MO",
+        "postalCode": "64060"
+      },
+      "phone": "(833) 260-7867",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35, Exit 26"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "90 truck parking spaces (amenities list); the parking section lists 70 general parking spaces and 20 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "20 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-29"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Kearney, Missouri, north of Kansas City. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #252 (Kearney) location page",
+          "url": "https://pilotcompany.com/locations/us/mo/kearney/600-w-mo-92"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Flying J Travel Center #672 (Peculiar)",
+      "website": "https://pilotcompany.com/locations/us/mo/peculiar/700-state-hwy-j",
+      "address": {
+        "street": "700 State Hwy J",
+        "locality": "Peculiar",
+        "region": "MO",
+        "postalCode": "64078"
+      },
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-49, Exit 167"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "165 truck parking spaces (amenities list); the parking section lists 146 general parking spaces and 25 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "25 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-29"
+        },
+        {
+          "label": "Showers",
+          "value": "9"
+        }
+      ],
+      "notes": "Peculiar, Missouri, south of Kansas City. Prime Parking availability shown on the page is live and is not recorded here. The page gives different parking counts in its amenities list and parking section; both are shown.",
+      "sources": [
+        {
+          "label": "Flying J Travel Center #672 (Peculiar) location page",
+          "url": "https://pilotcompany.com/locations/us/mo/peculiar/700-state-hwy-j"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Love's Travel Stop #786 (Kansas City)",
+      "website": "https://www.loves.com/locations/mo/kansas-city/loves-travel-stop-kansas-city-786",
+      "address": {
+        "street": "3201 N Ameristar Dr",
+        "locality": "Kansas City",
+        "region": "MO",
+        "postalCode": "64161"
+      },
+      "phone": "(816) 381-8288",
+      "hours": "Open 24-hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Exit N Ameristar Dr on MO Hwy-210"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "110 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Kansas City, Missouri.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #786 (Kansas City) location page",
+          "url": "https://www.loves.com/locations/mo/kansas-city/loves-travel-stop-kansas-city-786"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Love's Travel Stop #809 (Bates City)",
+      "website": "https://www.loves.com/locations/mo/bates-city/loves-travel-stop-bates-city-809",
+      "address": {
+        "street": "500 N D Highway",
+        "locality": "Bates City",
+        "region": "MO",
+        "postalCode": "64011"
+      },
+      "phone": "(816) 625-0801",
+      "hours": "Open 24-Hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Exit 31/MO Hwy-D on I-70"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "107 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Bates City, Missouri, east of Kansas City.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #809 (Bates City) location page",
+          "url": "https://www.loves.com/locations/mo/bates-city/loves-travel-stop-bates-city-809"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Love's Travel Stop #616 (Harrisonville)",
+      "website": "https://www.loves.com/locations/mo/harrisonville/loves-travel-stop-harrisonville-616",
+      "address": {
+        "street": "2611 S Brookhart Dr",
+        "locality": "Harrisonville",
+        "region": "MO",
+        "postalCode": "64701"
+      },
+      "phone": "(816) 887-2050",
+      "hours": "Open 24-hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Exit 158 on I-49"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "88 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Harrisonville, Missouri, south of Kansas City.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #616 (Harrisonville) location page",
+          "url": "https://www.loves.com/locations/mo/harrisonville/loves-travel-stop-harrisonville-616"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "TA Oak Grove #0052",
+      "website": "https://www.ta-petro.com/location/mo/ta-oak-grove/",
+      "address": {
+        "street": "100 North Broadway",
+        "locality": "Oak Grove",
+        "region": "MO",
+        "postalCode": "64075-9205"
+      },
+      "phone": "816-690-4115",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-70 & Route H, Exit 28"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "118 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Reserve-It Parking, CAT Scale, Driver Lounge, Laundry Room, Pet Area"
+        }
+      ],
+      "notes": "Oak Grove, Missouri, east of Kansas City. The page has a Reserve It! Truck Parking link.",
+      "sources": [
+        {
+          "label": "TA Oak Grove #0052 location page",
+          "url": "https://www.ta-petro.com/location/mo/ta-oak-grove/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "Petro Oak Grove #0460",
+      "website": "https://www.ta-petro.com/location/mo/petro-oak-grove/",
+      "address": {
+        "street": "301 SW First Street",
+        "locality": "Oak Grove",
+        "region": "MO",
+        "postalCode": "64075-9102"
+      },
+      "phone": "816-690-4455",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-70, Exit 28"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "305 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Reserve-It Parking, CAT Scale, Driver Lounge, Laundry Room, Pet Area, RV Dump"
+        }
+      ],
+      "notes": "Oak Grove, Missouri, east of Kansas City. The page has a Reserve It! Truck Parking link.",
+      "sources": [
+        {
+          "label": "Petro Oak Grove #0460 location page",
+          "url": "https://www.ta-petro.com/location/mo/petro-oak-grove/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "TA Express Kansas City #0478",
+      "website": "https://www.ta-petro.com/location/ks/ta-express-kansas-city/",
+      "address": {
+        "street": "4610 Kansas Ave",
+        "locality": "Kansas City",
+        "region": "KS",
+        "postalCode": "66106"
+      },
+      "phone": "913-359-6767",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "HWY 635, Exit 3"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "28 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "CAT Scale, Laundry Room"
+        }
+      ],
+      "notes": "Kansas City, Kansas. The page has a Reserve It! Truck Parking link.",
+      "sources": [
+        {
+          "label": "TA Express Kansas City #0478 location page",
+          "url": "https://www.ta-petro.com/location/ks/ta-express-kansas-city/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    },
+    {
+      "name": "TA Express Edgerton #0284",
+      "website": "https://www.ta-petro.com/location/ks/ta-express-edgerton/",
+      "address": {
+        "street": "32501 W 200th Street",
+        "locality": "Edgerton",
+        "region": "KS",
+        "postalCode": "66021"
+      },
+      "phone": "913-882-3362",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-35, Exit 205"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "90 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "CAT Scale, Driver Lounge, Laundry Room"
+        }
+      ],
+      "notes": "Edgerton, Kansas, southwest of Kansas City. The page has a Reserve It! Truck Parking link.",
+      "sources": [
+        {
+          "label": "TA Express Edgerton #0284 location page",
+          "url": "https://www.ta-petro.com/location/ks/ta-express-edgerton/"
+        }
+      ],
+      "lastChecked": "2026-12-29"
+    }
+  ],
+  "tips": [
+    "Petro Oak Grove lists 305 truck parking spaces at I-70, Exit 28, the largest count on this page. TA Oak Grove is at the same exit and lists 118.",
+    "Pilot Travel Center #1126 on I-435 in northeast Kansas City lists 15 truck parking spaces in its amenities list, the smallest count on this page.",
+    "Flying J Travel Center #672 in Peculiar lists 165 truck parking spaces in its amenities list, while its parking section lists 146 general parking spaces and 25 Prime Parking spaces."
+  ],
+  "faqs": [
+    {
+      "q": "Where can I park a truck overnight near Kansas City?",
+      "a": "The operator pages checked December 29, 2026 list truck parking at Flying J #768, Pilot #1126 and Love's #786 in Kansas City, Missouri; TA Express Kansas City in Kansas City, Kansas; and stops in Kearney, Peculiar, Bates City, Harrisonville, Oak Grove and Edgerton."
+    },
+    {
+      "q": "Which Kansas City-area stops on the Kansas side list truck parking?",
+      "a": "TA Express Kansas City at 4610 Kansas Ave lists 28 truck parking spaces, and TA Express Edgerton at I-35, Exit 205 lists 90."
+    },
+    {
+      "q": "Which Kansas City-area stops offer reservable truck parking?",
+      "a": "Flying J #768, Pilot #1126, Pilot #252 and Flying J #672 list Prime Parking spaces. TA Oak Grove and Petro Oak Grove list Reserve-It Parking among their amenities."
+    }
+  ]
+}
