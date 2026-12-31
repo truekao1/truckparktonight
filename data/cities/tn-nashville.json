@@ -1,0 +1,453 @@
+{
+  "city": "Nashville",
+  "state": "TN",
+  "stateName": "Tennessee",
+  "citySlug": "nashville",
+  "lastUpdated": "2026-12-30",
+  "metaDescription": "Truck parking around Nashville, TN: 12 TA, Petro, Pilot, Flying J and Love's locations on I-24, I-40, I-65 and I-840, checked December 30, 2026.",
+  "intro": "This page lists 12 truck stops in and around Nashville, Tennessee. One is listed with a Nashville address; the others are in La Vergne, Fairview, Lebanon, Murfreesboro, Dickson, Mt Juliet, White House, Christiana, Antioch, Franklin and Kingston Springs. Counts and Prime Parking prices come from each operator's own page, checked on December 30, 2026; they are not live availability.",
+  "listings": [
+    {
+      "name": "Pilot Travel Center #52 (La Vergne)",
+      "website": "https://pilotcompany.com/locations/us/tn/la-vergne/535-waldron-rd",
+      "address": {
+        "street": "535 Waldron Rd",
+        "locality": "La Vergne",
+        "region": "TN",
+        "postalCode": "37086"
+      },
+      "phone": "(615) 793-0030",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-24, Exit 64"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "15 truck parking spaces (amenities list); the parking section lists 1 general parking space and 14 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "14 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-30"
+        },
+        {
+          "label": "Showers",
+          "value": "4"
+        }
+      ],
+      "notes": "La Vergne, Tennessee, southeast of Nashville. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #52 (La Vergne) location page",
+          "url": "https://pilotcompany.com/locations/us/tn/la-vergne/535-waldron-rd"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Flying J Travel Center #720 (Fairview)",
+      "website": "https://pilotcompany.com/locations/us/tn/fairview/1420-tn-96-n",
+      "address": {
+        "street": "1420 TN-96 N",
+        "locality": "Fairview",
+        "region": "TN",
+        "postalCode": "37062"
+      },
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-40/TN-96, Exit 182"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "150 truck parking spaces (amenities list); the parking section lists 135 general parking spaces and 23 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "23 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-30"
+        },
+        {
+          "label": "Showers",
+          "value": "9"
+        }
+      ],
+      "notes": "Fairview, Tennessee, west of Nashville. Prime Parking availability shown on the page is live and is not recorded here. The page gives different parking counts in its amenities list and parking section; both are shown.",
+      "sources": [
+        {
+          "label": "Flying J Travel Center #720 (Fairview) location page",
+          "url": "https://pilotcompany.com/locations/us/tn/fairview/1420-tn-96-n"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Pilot Travel Center #411 (Lebanon)",
+      "website": "https://pilotcompany.com/locations/us/tn/lebanon/921-murfreesboro-rd",
+      "address": {
+        "street": "921 Murfreesboro Rd",
+        "locality": "Lebanon",
+        "region": "TN",
+        "postalCode": "37090"
+      },
+      "phone": "(833) 260-7867",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-40, Exit 238"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "150 truck parking spaces (amenities list); the parking section lists 112 general parking spaces and 50 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "50 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-30"
+        },
+        {
+          "label": "Showers",
+          "value": "8"
+        }
+      ],
+      "notes": "Lebanon, Tennessee, east of Nashville. Prime Parking availability shown on the page is live and is not recorded here. The page gives different parking counts in its amenities list and parking section; both are shown.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #411 (Lebanon) location page",
+          "url": "https://pilotcompany.com/locations/us/tn/lebanon/921-murfreesboro-rd"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Pilot Travel Center #404 (Murfreesboro)",
+      "website": "https://pilotcompany.com/locations/us/tn/murfreesboro/2441-s-church-st",
+      "address": {
+        "street": "2441 S Church St",
+        "locality": "Murfreesboro",
+        "region": "TN",
+        "postalCode": "37127"
+      },
+      "phone": "(615) 907-9595",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-24, Exit 81"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "65 truck parking spaces (amenities list); the parking section lists 29 general parking spaces and 36 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "36 reservable Prime Parking spaces; semi $23.00, as listed on 2026-12-30"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Murfreesboro, Tennessee, southeast of Nashville. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #404 (Murfreesboro) location page",
+          "url": "https://pilotcompany.com/locations/us/tn/murfreesboro/2441-s-church-st"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Pilot Travel Center #409 (Dickson)",
+      "website": "https://pilotcompany.com/locations/us/tn/dickson/2320-tn-46",
+      "address": {
+        "street": "2320 TN-46",
+        "locality": "Dickson",
+        "region": "TN",
+        "postalCode": "37055"
+      },
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-40, Exit 172"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "43 truck parking spaces (amenities list); the parking section lists 23 general parking spaces and 20 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "20 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-30"
+        },
+        {
+          "label": "Showers",
+          "value": "8"
+        }
+      ],
+      "notes": "Dickson, Tennessee, west of Nashville. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #409 (Dickson) location page",
+          "url": "https://pilotcompany.com/locations/us/tn/dickson/2320-tn-46"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Love's Travel Stop #429 (Nashville)",
+      "website": "https://www.loves.com/locations/tn/nashville/loves-travel-stop-nashville-429",
+      "address": {
+        "street": "130 W. Trinity Lane",
+        "locality": "Nashville",
+        "region": "TN",
+        "postalCode": "37207"
+      },
+      "phone": "(615) 226-6393",
+      "hours": "Open 24-Hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Exit 87 on I-65"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "58 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "4"
+        }
+      ],
+      "notes": "Nashville, Tennessee.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #429 (Nashville) location page",
+          "url": "https://www.loves.com/locations/tn/nashville/loves-travel-stop-nashville-429"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Love's Travel Stop #793 (Mt Juliet)",
+      "website": "https://www.loves.com/locations/tn/mt-juliet/loves-travel-stop-mt-juliet-793",
+      "address": {
+        "street": "150 Couchville Industrial Blvd",
+        "locality": "Mt Juliet",
+        "region": "TN",
+        "postalCode": "37122"
+      },
+      "phone": "(615) 583-3461",
+      "hours": "Open 24-hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Exit 67/Couchville Pike on I-840"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "100 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "9"
+        }
+      ],
+      "notes": "Mt Juliet, Tennessee. The location page says this location has limited services.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #793 (Mt Juliet) location page",
+          "url": "https://www.loves.com/locations/tn/mt-juliet/loves-travel-stop-mt-juliet-793"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Love's Travel Stop #629 (White House)",
+      "website": "https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629",
+      "address": {
+        "street": "1001 Highway 76",
+        "locality": "White House",
+        "region": "TN",
+        "postalCode": "37188"
+      },
+      "phone": "(615) 672-0261",
+      "hours": "Open 24-hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Exit 108 @ Hwy 76 on I-65"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "83 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "White House, Tennessee, north of Nashville.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #629 (White House) location page",
+          "url": "https://www.loves.com/locations/tn/white-house/loves-travel-stop-white-house-629"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Love's Travel Stop #314 (Christiana)",
+      "website": "https://www.loves.com/locations/tn/christiana/loves-travel-stop-christiana-314",
+      "address": {
+        "street": "6137 Epps Mill Rd.",
+        "locality": "Christiana",
+        "region": "TN",
+        "postalCode": "37037"
+      },
+      "phone": "(615) 904-7303",
+      "hours": "Open 24-hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Exit 89 on I-24"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "101 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Christiana, Tennessee, southeast of Nashville.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #314 (Christiana) location page",
+          "url": "https://www.loves.com/locations/tn/christiana/loves-travel-stop-christiana-314"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "TA Antioch #0117",
+      "website": "https://www.ta-petro.com/location/tn/ta-antioch/",
+      "address": {
+        "street": "13011 Old Hickory Blvd.",
+        "locality": "Antioch",
+        "region": "TN",
+        "postalCode": "37013-2412"
+      },
+      "phone": "615-641-6731",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-24, Exit 62"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "122 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Reserve-It Parking, CAT Scale, Driver Lounge, Laundry Room, Pet Area"
+        }
+      ],
+      "notes": "Antioch area, Tennessee. The page has a Reserve It! Truck Parking link.",
+      "sources": [
+        {
+          "label": "TA Antioch #0117 location page",
+          "url": "https://www.ta-petro.com/location/tn/ta-antioch/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "TA Franklin #0544",
+      "website": "https://www.ta-petro.com/location/tn/ta-franklin/",
+      "address": {
+        "street": "4400 Peytonsville Road",
+        "locality": "Franklin",
+        "region": "TN",
+        "postalCode": "37064"
+      },
+      "phone": "615-794-8406",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-65, Exit 61"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "74 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Reserve-It Parking, CAT Scale, Driver Lounge, Laundry Room, Pet Area"
+        }
+      ],
+      "notes": "Franklin area, Tennessee. The page has a Reserve It! Truck Parking link.",
+      "sources": [
+        {
+          "label": "TA Franklin #0544 location page",
+          "url": "https://www.ta-petro.com/location/tn/ta-franklin/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    },
+    {
+      "name": "Petro Kingston Springs #0349",
+      "website": "https://www.ta-petro.com/location/tn/petro-kingston-springs/",
+      "address": {
+        "street": "162 Luyben Hills Road",
+        "locality": "Kingston Springs",
+        "region": "TN",
+        "postalCode": "37082-8903"
+      },
+      "phone": "615-952-3208",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-40, Exit 188 at Luyben Hills Road"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "68 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Reserve-It Parking, CAT Scale, Laundry Room, Pet Area"
+        }
+      ],
+      "notes": "Kingston Springs area, Tennessee. The page has a Reserve It! Truck Parking link.",
+      "sources": [
+        {
+          "label": "Petro Kingston Springs #0349 location page",
+          "url": "https://www.ta-petro.com/location/tn/petro-kingston-springs/"
+        }
+      ],
+      "lastChecked": "2026-12-30"
+    }
+  ],
+  "tips": [
+    "TA Antioch #0117 at I-24, Exit 62 lists 122 truck parking spaces. Nearby on I-24, Pilot Travel Center #52 at Exit 64 in La Vergne lists 15 truck parking spaces in its amenities list.",
+    "For I-65 north of Nashville, Love's Travel Stop #629 in White House is at Exit 108 and lists 83 truck parking spaces. Love's Travel Stop #429 in Nashville is at I-65, Exit 87 and lists 58.",
+    "Flying J #720 in Fairview and Pilot #411 in Lebanon publish different parking counts in different sections of their pages; both figures are shown, so confirm with the location."
+  ],
+  "faqs": [
+    {
+      "q": "Where can I park a truck overnight in Nashville?",
+      "a": "Love's Travel Stop #429 at 130 W. Trinity Lane in Nashville, I-65 Exit 87, lists 58 truck parking spaces. TA Antioch #0117 at I-24, Exit 62 lists 122 truck parking spaces."
+    },
+    {
+      "q": "Which listed Nashville-area truck stops are on I-40?",
+      "a": "West of Nashville, the listed I-40 stops are Pilot #409 in Dickson (Exit 172), Flying J #720 in Fairview (I-40/TN-96, Exit 182) and Petro Kingston Springs (Exit 188). Pilot #411 in Lebanon is at I-40, Exit 238."
+    },
+    {
+      "q": "Which Nashville-area stops offer reservable truck parking?",
+      "a": "Pilot #52, #411, #404 and #409 and Flying J #720 list Prime Parking. TA Antioch, TA Franklin and Petro Kingston Springs list Reserve-It Parking among their amenities."
+    }
+  ]
+}
