@@ -1,3 +1,4 @@
+import { checkPrivacy } from "./privacy.mjs";
 // npm run check: validate city data, build the site, and check the output.
 import fs from "node:fs";
 import path from "node:path";
@@ -112,7 +113,7 @@ for (const cityData of cities) {
   if (!foundList) fail(`${rel}: missing BreadcrumbList JSON-LD`);
 }
 
-if (/Kevin|Oreggio/i.test(htmlFiles.map((f) => fs.readFileSync(f, "utf8")).join(""))) fail("owner name must not appear on the site");
+checkPrivacy(root, fail);
 
 if (errors.length) {
   console.error(`\n${errors.length} problem(s):`);
