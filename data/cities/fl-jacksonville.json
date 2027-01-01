@@ -1,0 +1,419 @@
+{
+  "city": "Jacksonville",
+  "state": "FL",
+  "stateName": "Florida",
+  "citySlug": "jacksonville",
+  "lastUpdated": "2026-12-31",
+  "metaDescription": "Truck parking around Jacksonville, FL: 11 TA, Pilot, Mr. Fuel, Flying J and Love's locations on I-10, I-95 and I-295, checked December 31, 2026.",
+  "intro": "This page lists 11 truck stops in and around Jacksonville, Florida: seven with Jacksonville addresses, plus stops in Saint Johns and Baldwin, Florida; Saint Augustine, Florida, to the south; and Kingsland, Georgia, to the north. Counts and Prime Parking prices come from each operator's own page, checked on December 31, 2026; they are not live availability.",
+  "listings": [
+    {
+      "name": "Pilot Travel Center #1047 (Jacksonville)",
+      "website": "https://pilotcompany.com/locations/us/fl/jacksonville/4075-jones-branch-rd",
+      "address": {
+        "street": "4075 Jones Branch Rd",
+        "locality": "Jacksonville",
+        "region": "FL",
+        "postalCode": "32219"
+      },
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-295, Exit 25"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "65 truck parking spaces (amenities list); the parking section lists 5 general parking spaces and 60 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "60 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-31"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Jacksonville, Florida. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #1047 (Jacksonville) location page",
+          "url": "https://pilotcompany.com/locations/us/fl/jacksonville/4075-jones-branch-rd"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Mr. Fuel Travel Center #1149 (Jacksonville)",
+      "website": "https://pilotcompany.com/locations/us/fl/jacksonville/3515-zoo-pkwy",
+      "address": {
+        "street": "3515 Zoo Pkwy",
+        "locality": "Jacksonville",
+        "region": "FL",
+        "postalCode": "32226"
+      },
+      "phone": "(904) 696-9566",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-295, Exit 41"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "27 truck parking spaces (amenities list); the parking section lists 10 general parking spaces and 17 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "17 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-31"
+        }
+      ],
+      "notes": "Jacksonville, Florida. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Mr. Fuel Travel Center #1149 (Jacksonville) location page",
+          "url": "https://pilotcompany.com/locations/us/fl/jacksonville/3515-zoo-pkwy"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Pilot Travel Center #87 (Jacksonville)",
+      "website": "https://pilotcompany.com/locations/us/fl/jacksonville/1050-us-301-south",
+      "address": {
+        "street": "1050 US 301 South",
+        "locality": "Jacksonville",
+        "region": "FL",
+        "postalCode": "32234"
+      },
+      "phone": "(904) 266-9297",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-10, Exit 343"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "50 truck parking spaces (amenities list); the parking section lists 33 general parking spaces and 17 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "17 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-31"
+        },
+        {
+          "label": "Showers",
+          "value": "5"
+        }
+      ],
+      "notes": "Jacksonville, Florida. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #87 (Jacksonville) location page",
+          "url": "https://pilotcompany.com/locations/us/fl/jacksonville/1050-us-301-south"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Pilot Travel Center #91 (Saint Johns)",
+      "website": "https://pilotcompany.com/locations/us/fl/saint-johns/1625-county-road-210-west",
+      "address": {
+        "street": "1625 County Road 210 West",
+        "locality": "Saint Johns",
+        "region": "FL",
+        "postalCode": "32259"
+      },
+      "phone": "(904) 826-3618",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-95, Exit 329"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "17 truck parking spaces (amenities list); the parking section lists 8 general parking spaces and 9 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "9 reservable Prime Parking spaces; semi $20.00, as listed on 2026-12-31"
+        },
+        {
+          "label": "Showers",
+          "value": "5"
+        }
+      ],
+      "notes": "Saint Johns, Florida, south of Jacksonville. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #91 (Saint Johns) location page",
+          "url": "https://pilotcompany.com/locations/us/fl/saint-johns/1625-county-road-210-west"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Pilot Travel Center #4562 (Kingsland)",
+      "website": "https://pilotcompany.com/locations/us/ga/kingsland/2607-scrubby-bluff-rd",
+      "address": {
+        "street": "2607 Scrubby Bluff Rd",
+        "locality": "Kingsland",
+        "region": "GA",
+        "postalCode": "31548"
+      },
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-95, Exit 1"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "111 truck parking spaces (amenities list); the parking section lists 97 general parking spaces and 14 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "14 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-31"
+        },
+        {
+          "label": "Showers",
+          "value": "8"
+        }
+      ],
+      "notes": "Kingsland, Georgia, north of Jacksonville. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #4562 (Kingsland) location page",
+          "url": "https://pilotcompany.com/locations/us/ga/kingsland/2607-scrubby-bluff-rd"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Flying J Travel Center #626 (Saint Augustine)",
+      "website": "https://pilotcompany.com/locations/us/fl/saint-augustine/950-fl-206-w",
+      "address": {
+        "street": "950 FL-206 W",
+        "locality": "Saint Augustine",
+        "region": "FL",
+        "postalCode": "32086"
+      },
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-95/FL-206, Exit 305"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "99 truck parking spaces (amenities list); the parking section lists 56 general parking spaces and 56 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "56 reservable Prime Parking spaces; semi $18.00, as listed on 2026-12-31"
+        },
+        {
+          "label": "Showers",
+          "value": "9"
+        }
+      ],
+      "notes": "Saint Augustine, Florida, south of Jacksonville. Prime Parking availability shown on the page is live and is not recorded here. The page gives different parking counts in its amenities list and parking section; both are shown.",
+      "sources": [
+        {
+          "label": "Flying J Travel Center #626 (Saint Augustine) location page",
+          "url": "https://pilotcompany.com/locations/us/fl/saint-augustine/950-fl-206-w"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Love's Travel Stop #603 (Jacksonville)",
+      "website": "https://www.loves.com/locations/fl/jacksonville/loves-travel-stop-jacksonville-603",
+      "address": {
+        "street": "400 Pecan Park Road",
+        "locality": "Jacksonville",
+        "region": "FL",
+        "postalCode": "32218"
+      },
+      "phone": "(904) 696-1463",
+      "hours": "Open 24-hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Exit 366 on I-95"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "82 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Jacksonville, Florida.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #603 (Jacksonville) location page",
+          "url": "https://www.loves.com/locations/fl/jacksonville/loves-travel-stop-jacksonville-603"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Love's Travel Stop #761 (Jacksonville)",
+      "website": "https://www.loves.com/locations/fl/jacksonville/loves-travel-stop-jacksonville-761",
+      "address": {
+        "street": "17110 Brandy Branch Rd",
+        "locality": "Jacksonville",
+        "region": "FL",
+        "postalCode": "32234"
+      },
+      "phone": "(470) 768-6532",
+      "hours": "Open 24-hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Exit 343/US Hwy-301 on I-10"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "94 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "9"
+        }
+      ],
+      "notes": "Jacksonville, Florida.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #761 (Jacksonville) location page",
+          "url": "https://www.loves.com/locations/fl/jacksonville/loves-travel-stop-jacksonville-761"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "Love's Travel Stop #828 (Jacksonville)",
+      "website": "https://www.loves.com/locations/fl/jacksonville/loves-travel-stop-jacksonville-828",
+      "address": {
+        "street": "12921 Duval Rd",
+        "locality": "Jacksonville",
+        "region": "FL",
+        "postalCode": "32218"
+      },
+      "phone": "(904) 330-3011",
+      "hours": "Open 24-hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Exit 33/Duval Rd on I-295"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "77 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Jacksonville, Florida.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #828 (Jacksonville) location page",
+          "url": "https://www.loves.com/locations/fl/jacksonville/loves-travel-stop-jacksonville-828"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "TA Baldwin #0247",
+      "website": "https://www.ta-petro.com/location/fl/ta-baldwin/",
+      "address": {
+        "street": "1024 US 301 South",
+        "locality": "Baldwin",
+        "region": "FL",
+        "postalCode": "32234-0198"
+      },
+      "phone": "904-266-4281",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-10, Exit 343"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "90 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Reserve-It Parking, CAT Scale, Driver Lounge, Laundry Room, Pet Area"
+        }
+      ],
+      "notes": "Baldwin, Florida, west of Jacksonville. The page has a Reserve It! Truck Parking link.",
+      "sources": [
+        {
+          "label": "TA Baldwin #0247 location page",
+          "url": "https://www.ta-petro.com/location/fl/ta-baldwin/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    },
+    {
+      "name": "TA Jacksonville South #0248",
+      "website": "https://www.ta-petro.com/location/fl/ta-jacksonville-south/",
+      "address": {
+        "street": "1650 C.R. 210 West",
+        "locality": "Jacksonville",
+        "region": "FL",
+        "postalCode": "32259-2011"
+      },
+      "phone": "904-829-3946",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-95, Exit 329"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "87 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Reserve-It Parking, CAT Scale, Driver Lounge, Laundry Room"
+        }
+      ],
+      "notes": "Jacksonville, Florida, south side. The page has a Reserve It! Truck Parking link.",
+      "sources": [
+        {
+          "label": "TA Jacksonville South #0248 location page",
+          "url": "https://www.ta-petro.com/location/fl/ta-jacksonville-south/"
+        }
+      ],
+      "lastChecked": "2026-12-31"
+    }
+  ],
+  "tips": [
+    "Pilot Travel Center #1047 at I-295, Exit 25 lists 60 reservable Prime Parking spaces but only 5 general parking spaces in its parking section.",
+    "At I-10, Exit 343, three listed stops are close together: Pilot #87 and Love's Travel Stop #761 with Jacksonville addresses, and TA Baldwin #0247.",
+    "Flying J #626 in Saint Augustine publishes 99 truck parking spaces in its amenities list, while its parking section lists 56 general parking spaces and 56 Prime Parking spaces. Confirm parking with the location."
+  ],
+  "faqs": [
+    {
+      "q": "Where can I park a truck overnight in Jacksonville?",
+      "a": "Love's Travel Stop #603 at 400 Pecan Park Road, I-95 Exit 366, lists 82 truck parking spaces. Love's Travel Stop #828 at 12921 Duval Rd, I-295 Exit 33, lists 77."
+    },
+    {
+      "q": "Which listed Jacksonville-area truck stops are on I-10?",
+      "a": "West of central Jacksonville, Pilot #87 at 1050 US 301 South, Love's Travel Stop #761 at 17110 Brandy Branch Rd and TA Baldwin #0247 at 1024 US 301 South are all at I-10, Exit 343."
+    },
+    {
+      "q": "Which listed Jacksonville-area stops offer reservable truck parking?",
+      "a": "The listed TA locations in Baldwin and Jacksonville South list Reserve-It Parking. All six listed Pilot, Mr. Fuel and Flying J locations list Prime Parking."
+    }
+  ]
+}
