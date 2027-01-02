@@ -1,0 +1,346 @@
+{
+  "city": "Cleveland",
+  "state": "OH",
+  "stateName": "Ohio",
+  "citySlug": "cleveland",
+  "lastUpdated": "2027-01-01",
+  "metaDescription": "Truck parking around Cleveland, OH: 9 TA, Pilot and Love's locations on I-71, I-77 and I-90, checked January 1, 2027.",
+  "intro": "This page lists 9 truck stops in the wider area around Cleveland, Ohio: Richfield, Avon, Seville, Burbank and Madison, plus two stops farther southeast in the North Canton and Canton area. Counts and Prime Parking prices come from each operator's own page, checked on January 1, 2027; they are not live availability.",
+  "listings": [
+    {
+      "name": "Pilot Travel Center #130 (Richfield)",
+      "website": "https://pilotcompany.com/locations/us/oh/richfield/5219-brecksville-rd",
+      "address": {
+        "street": "5219 Brecksville Rd",
+        "locality": "Richfield",
+        "region": "OH",
+        "postalCode": "44286"
+      },
+      "phone": "(330) 659-2010",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-77, Exit 146/I-80, Exit 173"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "40 truck parking spaces (amenities list)"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Richfield, Ohio, south of Cleveland.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #130 (Richfield) location page",
+          "url": "https://pilotcompany.com/locations/us/oh/richfield/5219-brecksville-rd"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Pilot Travel Center #4 (Avon)",
+      "website": "https://pilotcompany.com/locations/us/oh/avon/39115-colorado-ave",
+      "address": {
+        "street": "39115 Colorado Ave",
+        "locality": "Avon",
+        "region": "OH",
+        "postalCode": "44011"
+      },
+      "phone": "(440) 934-0110",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-90, Exit 151"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "55 truck parking spaces (amenities list); the parking section lists 35 general parking spaces and 20 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "20 reservable Prime Parking spaces; semi $20.00, as listed on 2027-01-01"
+        },
+        {
+          "label": "Showers",
+          "value": "3"
+        }
+      ],
+      "notes": "Avon, Ohio, west of Cleveland. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #4 (Avon) location page",
+          "url": "https://pilotcompany.com/locations/us/oh/avon/39115-colorado-ave"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Pilot Travel Center #13 (Seville)",
+      "website": "https://pilotcompany.com/locations/us/oh/seville/8924-lake-rd",
+      "address": {
+        "street": "8924 Lake Rd",
+        "locality": "Seville",
+        "region": "OH",
+        "postalCode": "44273"
+      },
+      "phone": "(330) 769-8003",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-71, Exit 209B"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "190 truck parking spaces (amenities list); the parking section lists 165 general parking spaces and 25 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "25 reservable Prime Parking spaces; semi $18.00, as listed on 2027-01-01"
+        },
+        {
+          "label": "Showers",
+          "value": "10"
+        }
+      ],
+      "notes": "Seville, Ohio, south of Cleveland. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #13 (Seville) location page",
+          "url": "https://pilotcompany.com/locations/us/oh/seville/8924-lake-rd"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Pilot Travel Center #287 (Burbank)",
+      "website": "https://pilotcompany.com/locations/us/oh/burbank/10048-avon-lake-rd",
+      "address": {
+        "street": "10048 Avon Lake Rd",
+        "locality": "Burbank",
+        "region": "OH",
+        "postalCode": "44214"
+      },
+      "phone": "(330) 948-4571",
+      "hours": "Open 24 Hours (per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-71/OH-83, Exit 204"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "105 truck parking spaces (amenities list); the parking section lists 87 general parking spaces and 18 Prime Parking spaces"
+        },
+        {
+          "label": "Prime Parking",
+          "value": "18 reservable Prime Parking spaces; semi $18.00, as listed on 2027-01-01"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Burbank, Ohio, southwest of Cleveland. Prime Parking availability shown on the page is live and is not recorded here.",
+      "sources": [
+        {
+          "label": "Pilot Travel Center #287 (Burbank) location page",
+          "url": "https://pilotcompany.com/locations/us/oh/burbank/10048-avon-lake-rd"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Love's Travel Stop #332 (Burbank)",
+      "website": "https://www.loves.com/locations/oh/burbank/loves-travel-stop-burbank-332",
+      "address": {
+        "street": "10145 Avon Lake Rd.",
+        "locality": "Burbank",
+        "region": "OH",
+        "postalCode": "44214"
+      },
+      "phone": "(330) 624-1000",
+      "hours": "Open 24-Hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Exit 204 on I-71"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "120 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "5"
+        }
+      ],
+      "notes": "Burbank, Ohio, southwest of Cleveland.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #332 (Burbank) location page",
+          "url": "https://www.loves.com/locations/oh/burbank/loves-travel-stop-burbank-332"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Love's Travel Stop #813 (North Canton)",
+      "website": "https://www.loves.com/locations/oh/north-canton/loves-travel-stop-north-canton-813",
+      "address": {
+        "street": "4898 Shuffel St NW",
+        "locality": "North Canton",
+        "region": "OH",
+        "postalCode": "44720"
+      },
+      "phone": "(330) 526-7126",
+      "hours": "Open 24-hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Exit 112/Shuffel St on I-77"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "70 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "8"
+        }
+      ],
+      "notes": "North Canton, Ohio, southeast of Cleveland.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #813 (North Canton) location page",
+          "url": "https://www.loves.com/locations/oh/north-canton/loves-travel-stop-north-canton-813"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "Love's Travel Stop #863 (Madison)",
+      "website": "https://www.loves.com/locations/oh/madison/loves-travel-stop-madison-863",
+      "address": {
+        "street": "1601 Great Lakes Way",
+        "locality": "Madison",
+        "region": "OH",
+        "postalCode": "44057"
+      },
+      "phone": "(440) 307-6005",
+      "hours": "Open 24-Hours (store hours per location page)",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "Exit 212/OH Hwy-528 on I-90"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "91 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Showers",
+          "value": "7"
+        }
+      ],
+      "notes": "Madison, Ohio, east of Cleveland.",
+      "sources": [
+        {
+          "label": "Love's Travel Stop #863 (Madison) location page",
+          "url": "https://www.loves.com/locations/oh/madison/loves-travel-stop-madison-863"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "TA Lodi #0015",
+      "website": "https://www.ta-petro.com/location/oh/ta-lodi/",
+      "address": {
+        "street": "8834 Lake Road",
+        "locality": "Seville",
+        "region": "OH",
+        "postalCode": "44273-0125"
+      },
+      "phone": "330-769-2053",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-71 & I-76 at Rt. 224, Exit 209"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "237 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "Reserve-It Parking, CAT Scale, Driver Lounge, Laundry Room, Pet Area"
+        }
+      ],
+      "notes": "Seville, Ohio, south of Cleveland. The page has a Reserve It! Truck Parking link.",
+      "sources": [
+        {
+          "label": "TA Lodi #0015 location page",
+          "url": "https://www.ta-petro.com/location/oh/ta-lodi/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "name": "TA North Canton #0095",
+      "website": "https://www.ta-petro.com/location/oh/ta-north-canton/",
+      "address": {
+        "street": "4450 Portage St. NW",
+        "locality": "Canton",
+        "region": "OH",
+        "postalCode": "44720-7332"
+      },
+      "phone": "330-494-7507",
+      "facts": [
+        {
+          "label": "Highway",
+          "value": "I-77, Exit 111"
+        },
+        {
+          "label": "Truck spaces",
+          "value": "85 truck parking spaces (per location page)"
+        },
+        {
+          "label": "Other amenities",
+          "value": "CAT Scale, Laundry Room, Pet Area"
+        }
+      ],
+      "notes": "Canton, Ohio, southeast of Cleveland. The page has a Reserve It! Truck Parking link.",
+      "sources": [
+        {
+          "label": "TA North Canton #0095 location page",
+          "url": "https://www.ta-petro.com/location/oh/ta-north-canton/"
+        }
+      ],
+      "lastChecked": "2027-01-01"
+    }
+  ],
+  "tips": [
+    "TA Lodi #0015 in Seville lists 237 truck parking spaces, the most of any stop on this page. Pilot Travel Center #13, also on Lake Rd in Seville, lists 190 truck parking spaces in its amenities list.",
+    "At I-71 Exit 204 in Burbank, Love's Travel Stop #332 lists 120 truck parking spaces and Pilot Travel Center #287 lists 105 in its amenities list.",
+    "TA Lodi #0015 lists Reserve-It Parking. Pilot #4 in Avon, Pilot #13 in Seville and Pilot #287 in Burbank list reservable Prime Parking."
+  ],
+  "faqs": [
+    {
+      "q": "Where can I park a truck overnight near Cleveland?",
+      "a": "Pilot Travel Center #130 in Richfield, on I-77 and I-80, lists 40 truck parking spaces. Pilot Travel Center #4 in Avon, at I-90 Exit 151, lists 55 truck parking spaces in its amenities list."
+    },
+    {
+      "q": "Which listed Cleveland-area truck stops are on I-90?",
+      "a": "Pilot Travel Center #4 in Avon, west of Cleveland, is at I-90 Exit 151. Love's Travel Stop #863 in Madison, east of Cleveland, is at I-90 Exit 212."
+    },
+    {
+      "q": "Which listed stops south of Cleveland are on I-77?",
+      "a": "Pilot Travel Center #130 in Richfield lists I-77, Exit 146/I-80, Exit 173. Farther south, Love's Travel Stop #813 in North Canton is at I-77 Exit 112, and TA North Canton #0095 is at I-77 Exit 111."
+    }
+  ]
+}
